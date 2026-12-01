@@ -6,7 +6,7 @@ source_words: 4232
 script_words: 1722
 intro: yes
 voice: male
-status: draft for the owner's approval
+status: approved by the owner (2026-12-01: "Approved ep99 script")
 ---
 
 # What "Conventional" Means
