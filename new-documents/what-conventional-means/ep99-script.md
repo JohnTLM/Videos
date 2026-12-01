@@ -1,6 +1,6 @@
 ---
 chapter: bonus
-title: "What \"Conventional\" Means"
+title: What “Conventional” Means
 source: EBooks Bonus Articles/what-conventional-means/what-conventional-means.md (1 Dec 2026, with the painted rice cake and the three fairness changes)
 source_words: 4232
 script_words: 1722
