@@ -6,7 +6,7 @@ playlist (`PLCph_F1_eo6o`). Page: https://atr-passerby.com/what-conventional-mea
 
 ---
 
-## 1. What "Conventional" Means (ep99, 11:11)
+## 1. What "Conventional" Means (ep99, 11:10)
 
 ### Title
 
