@@ -490,10 +490,10 @@ const FormulaScene: React.FC = () => {
         ["the first making the second be", 960, 420, <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
           <Box c={GOLD} w={240} title="this" ts={34} /><Arrow w={200} c={WARM} /><Box c={GOLD} w={240} title="that" ts={34} />
         </div>, { pop: true, until: plain }],
-        ["the first making the second be", 960, 560, <SK c={WARM} s={28} strikeAt={c(plain, 0)}>two things standing alone, one making the other</SK>, { until: "why nothing is found standing alone" }],
+        ["the first making the second be", 960, 560, <SK c={WARM} s={28} strikeAt={c(plain, 0)}>two things standing alone, one making the other</SK>, { until: "is dependent arising", ud: -0.2 }],
         [plain, 960, 420, <K c={TEAL} s={34}>how things go together: the sentence stands</K>, { pop: true }],
-        ["is dependent arising", 960, 560, <Wd c={GOLD} s={36} serif>that going-together is dependent arising</Wd>],
-        ["why nothing is found standing alone", 960, 680, <Wd c={CHALK} s={30}>which is why nothing is found standing alone</Wd>],
+        ["is dependent arising", 960, 580, <Wd c={GOLD} s={36} serif>that going-together is dependent arising</Wd>, { d: 0.3 }],
+        ["why nothing is found standing alone", 960, 700, <Wd c={CHALK} s={30}>which is why nothing is found standing alone</Wd>],
       ]} />
     </AbsoluteFill>
   );
@@ -614,7 +614,7 @@ const FourScene: React.FC = () => {
         ["The blowing is the wind, all of it", 960, 780, <Wd c={TEAL} s={30}>the blowing is the wind, all of it</Wd>, { until: "A fist can hit hard" }],
       ]} />
       <At x={960} y={430} o={span("A fist can hit hard", "A key opens this lock, and no other")}>
-        <Fist p={ramp(t, c("A fist can hit hard"), 0.8)} close={1 - ramp(t, c("When the hand opens, where did the fist go"), 1.0)} />
+        <div style={{ transform: "scale(1.6)" }}><Fist p={ramp(t, c("A fist can hit hard"), 0.8)} close={1 - ramp(t, c("When the hand opens, where did the fist go"), 1.0) + ramp(t, c("names the hand, clenched"), 0.8)} /></div>
       </At>
       <Items items={[
         ["names the hand, clenched", 960, 720, <Wd c={GOLD} s={32} serif>“fist” names the hand, clenched</Wd>, { until: "A key opens this lock, and no other" }],
