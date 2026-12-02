@@ -6,7 +6,7 @@ source_words: 3119
 script_words: 2021
 intro: yes
 voice: male
-status: draft, waiting for the owner's approval
+status: approved by the owner (2026-12-02: "Approved")
 replaces: ch91 "Isn't Energy the Substrate?" (about 3 minutes, the short text)
 ---
 
