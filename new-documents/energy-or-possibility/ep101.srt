@@ -1,0 +1,1098 @@
+1
+00:00:06,756 --> 00:00:09,031
+Close your eyes and picture energy.
+
+2
+00:00:09,832 --> 00:00:12,392
+Most of us see something
+invisible, flowing.
+
+3
+00:00:12,472 --> 00:00:14,036
+It runs through wires.
+
+4
+00:00:14,116 --> 00:00:15,803
+It sits in batteries.
+
+5
+00:00:15,883 --> 00:00:19,199
+It pours out of the sun and
+fills the whole universe.
+
+6
+00:00:19,279 --> 00:00:21,935
+Some say it even makes up matter itself.
+
+7
+00:00:22,748 --> 00:00:27,197
+That picture tells us something.
+Not about energy. About the mind.
+
+8
+00:00:27,277 --> 00:00:30,417
+It shows how deeply we
+think in terms of substance.
+
+9
+00:00:30,497 --> 00:00:34,615
+Once we give up solid atoms, we look at
+once for a finer stuff to put in their
+
+10
+00:00:34,695 --> 00:00:35,895
+place.
+
+11
+00:00:36,384 --> 00:00:39,732
+If you know some physics,
+the feeling is even stronger.
+
+12
+00:00:39,812 --> 00:00:41,336
+Energy is conserved.
+
+13
+00:00:41,416 --> 00:00:43,999
+It changes form, from chemical into heat,
+
+14
+00:00:44,079 --> 00:00:46,797
+from heat into motion,
+from mass into light.
+
+15
+00:00:46,877 --> 00:00:48,672
+The total stays the same.
+
+16
+00:00:48,752 --> 00:00:52,341
+Surely energy is the something
+that lasts through every change.
+
+17
+00:00:52,421 --> 00:00:54,356
+The modern heir of substance.
+
+18
+00:00:55,156 --> 00:00:57,621
+Physics itself does not treat it so.
+
+19
+00:00:58,424 --> 00:01:01,106
+Richard Feynman told a story about this.
+
+20
+00:01:01,186 --> 00:01:03,416
+A child has twenty-eight blocks.
+
+21
+00:01:03,496 --> 00:01:05,903
+Some days the mother cannot see them all.
+
+22
+00:01:05,983 --> 00:01:08,185
+Some are hidden in a closed box.
+
+23
+00:01:08,265 --> 00:01:10,060
+Some lie under the bathwater.
+
+24
+00:01:10,140 --> 00:01:13,919
+Still, by weighing the box and
+measuring the height of the water,
+
+25
+00:01:13,999 --> 00:01:15,975
+she always gets twenty-eight.
+
+26
+00:01:16,788 --> 00:01:19,593
+She never sees a substance
+called block-ness.
+
+27
+00:01:19,673 --> 00:01:22,315
+She computes a number that stays the same.
+
+28
+00:01:23,128 --> 00:01:24,968
+Then Feynman says it plainly.
+
+29
+00:01:25,048 --> 00:01:28,460
+In physics today, we have no
+knowledge of what energy is.
+
+30
+00:01:28,540 --> 00:01:31,544
+We have no picture of it as
+little blobs of anything.
+
+31
+00:01:31,624 --> 00:01:34,370
+When we add it all together,
+it gives twenty-eight.
+
+32
+00:01:34,450 --> 00:01:36,109
+Always the same number.
+
+33
+00:01:36,189 --> 00:01:37,794
+It is an abstract thing.
+
+34
+00:01:37,874 --> 00:01:39,945
+It does not tell us the mechanism.
+
+35
+00:01:40,748 --> 00:01:43,770
+So energy is more like a
+balance sheet than a stuff.
+
+36
+00:01:43,850 --> 00:01:46,827
+It is a relation across
+measured appearances.
+
+37
+00:01:46,907 --> 00:01:49,997
+Not a dough out of which
+electrons and apples are baked.
+
+38
+00:01:50,808 --> 00:01:53,097
+Three more facts point the same way.
+
+39
+00:01:53,908 --> 00:01:57,528
+First, the amount of energy
+depends on where you measure from.
+
+40
+00:01:57,608 --> 00:02:00,585
+A moving ball has energy
+relative to the ground.
+
+41
+00:02:00,665 --> 00:02:04,321
+Relative to a runner keeping
+pace beside it, it has none.
+
+42
+00:02:04,401 --> 00:02:07,315
+So no amount belongs
+to the ball by itself.
+
+43
+00:02:08,120 --> 00:02:13,235
+Second, energy is conserved because the
+laws of physics do not change over time.
+
+44
+00:02:13,315 --> 00:02:17,052
+The mathematician Emmy
+Noether showed this in 1918.
+
+45
+00:02:17,133 --> 00:02:21,563
+Conservation comes from a symmetry,
+from how regularities hang together.
+
+46
+00:02:21,643 --> 00:02:23,402
+Not from a store of stuff.
+
+47
+00:02:24,204 --> 00:02:29,305
+Third, in an expanding universe,
+light is stretched and loses energy.
+
+48
+00:02:29,385 --> 00:02:32,063
+There, no total is conserved at all.
+
+49
+00:02:32,143 --> 00:02:35,464
+A true substance could
+not simply fail to add up.
+
+50
+00:02:36,280 --> 00:02:40,009
+Light a match. Chemical
+energy becomes heat and light.
+
+51
+00:02:40,089 --> 00:02:41,693
+The sentence is correct.
+
+52
+00:02:41,773 --> 00:02:46,177
+It records one of the most reliable
+regularities we know. But look.
+
+53
+00:02:46,257 --> 00:02:49,900
+Nothing is found leaving the match
+head and travelling into the flame.
+
+54
+00:02:49,980 --> 00:02:53,895
+Conservation is a regularity
+of the highest reliability.
+
+55
+00:02:53,975 --> 00:02:55,706
+It is not a passenger.
+
+56
+00:02:56,516 --> 00:02:58,152
+Energy is not alone.
+
+57
+00:02:58,232 --> 00:03:02,731
+Across modern physics, what we took to be
+a thing's own features keep turning out to
+
+58
+00:03:02,811 --> 00:03:04,420
+depend on relations.
+
+59
+00:03:05,232 --> 00:03:10,492
+In relativity, length, duration and even
+what counts as "at the same time" all
+
+60
+00:03:10,572 --> 00:03:13,010
+depend on the frame from
+which they are measured.
+
+61
+00:03:13,828 --> 00:03:18,639
+In quantum physics, a theorem by Kochen
+and Specker shows that measurement results
+
+62
+00:03:18,719 --> 00:03:22,570
+cannot all be fixed in advance,
+apart from how they are measured.
+
+63
+00:03:22,650 --> 00:03:26,732
+A property is not sitting in the
+object, waiting to be read off.
+
+64
+00:03:27,536 --> 00:03:32,116
+And experiments on Bell's theorem,
+honoured with the 2022 Nobel Prize,
+
+65
+00:03:32,196 --> 00:03:36,111
+have ruled out a picture in which each
+particle carries its own fixed answers
+
+66
+00:03:36,191 --> 00:03:37,391
+with it.
+
+67
+00:03:37,764 --> 00:03:40,170
+So the finding is
+pressed on us by results,
+
+68
+00:03:40,250 --> 00:03:42,213
+not only by philosophers.
+
+69
+00:03:42,293 --> 00:03:46,425
+No characteristic is found to belong
+to a bearer from its own side.
+
+70
+00:03:46,505 --> 00:03:50,736
+What can be said is said in relation,
+by convention, within a frame.
+
+71
+00:03:51,544 --> 00:03:53,832
+This is very close to the Middle Way.
+
+72
+00:03:53,912 --> 00:03:57,637
+Nāgārjuna asked the same
+question two thousand years ago.
+
+73
+00:03:57,717 --> 00:04:00,259
+Can a characteristic
+be found in its bearer,
+
+74
+00:04:00,339 --> 00:04:02,243
+apart from it, or both?
+
+75
+00:04:02,323 --> 00:04:04,027
+He found that it cannot.
+
+76
+00:04:04,820 --> 00:04:06,416
+Then is there nothing at all?
+
+77
+00:04:07,392 --> 00:04:11,094
+No. Nāgārjuna rules
+that out just as firmly.
+
+78
+00:04:11,174 --> 00:04:14,083
+To say "it is" is to grasp at permanence.
+
+79
+00:04:14,163 --> 00:04:17,439
+To say "it is not" is
+the view of annihilation.
+
+80
+00:04:17,519 --> 00:04:19,862
+The wise take their stand on neither.
+
+81
+00:04:20,668 --> 00:04:23,251
+Emptiness means the absence of own-nature,
+
+82
+00:04:23,331 --> 00:04:25,185
+what the texts call svabhāva.
+
+83
+00:04:25,265 --> 00:04:28,595
+It does not mean the absence
+of appearance, or of function.
+
+84
+00:04:28,675 --> 00:04:30,443
+The cup still holds tea.
+
+85
+00:04:30,523 --> 00:04:34,370
+What cannot be found is a cup-essence
+holding the cup's features.
+
+86
+00:04:34,450 --> 00:04:38,609
+"Nothing at all" is just "something
+solid" turned upside down.
+
+87
+00:04:38,689 --> 00:04:41,629
+The same mistake, with its sign reversed.
+
+88
+00:04:42,440 --> 00:04:44,756
+Here science and the Middle Way part.
+
+89
+00:04:44,836 --> 00:04:47,423
+And it helps to be clear about two words.
+
+90
+00:04:48,228 --> 00:04:50,747
+The first is the probability wave.
+
+91
+00:04:50,827 --> 00:04:54,171
+It is a piece of mathematics
+that describes a system.
+
+92
+00:04:54,251 --> 00:04:58,112
+It tells you how likely each
+possible result of a measurement is.
+
+93
+00:04:58,192 --> 00:05:00,516
+Between measurements it changes smoothly.
+
+94
+00:05:00,596 --> 00:05:03,279
+At a measurement, one result appears.
+
+95
+00:05:04,072 --> 00:05:06,211
+The second is Hilbert space.
+
+96
+00:05:06,291 --> 00:05:09,621
+It is an abstract space,
+not space as we know it.
+
+97
+00:05:09,701 --> 00:05:14,363
+In it, each possible state of a
+system is a direction, like an arrow.
+
+98
+00:05:14,443 --> 00:05:17,244
+The probability wave is one such arrow.
+
+99
+00:05:17,324 --> 00:05:21,311
+Hilbert space is a map of all
+the ways a system could turn out.
+
+100
+00:05:22,124 --> 00:05:25,907
+Both are valid, testable
+and astonishingly precise.
+
+101
+00:05:25,987 --> 00:05:28,615
+The same theory runs
+the chips in your phone.
+
+102
+00:05:29,424 --> 00:05:32,242
+Physics looked for the
+essence and found it lacking.
+
+103
+00:05:32,322 --> 00:05:35,843
+Then it modelled that lack,
+as a set of possibilities.
+
+104
+00:05:35,923 --> 00:05:38,796
+And the habit of the mind
+does not let it rest there.
+
+105
+00:05:39,604 --> 00:05:42,404
+If appearances are not fixed, it reasons,
+
+106
+00:05:42,484 --> 00:05:45,575
+something deeper must hold all
+the ways they might appear.
+
+107
+00:05:45,655 --> 00:05:49,664
+So the openness of things is lifted
+out and given a home behind them.
+
+108
+00:05:49,744 --> 00:05:53,686
+A cloud of possibilities, waiting
+behind the detector's click,
+
+109
+00:05:53,766 --> 00:05:58,020
+out of which things come.
+Heisenberg gave it a name. Potentia.
+
+110
+00:05:58,100 --> 00:06:01,924
+A kind of reality halfway
+between a thing and an idea.
+
+111
+00:06:02,720 --> 00:06:05,973
+This is the old substrate
+in its most refined form.
+
+112
+00:06:06,053 --> 00:06:08,446
+Not a substance with fixed properties.
+
+113
+00:06:08,526 --> 00:06:12,391
+A substance made of
+possibilities. Made of not-yet.
+
+114
+00:06:13,188 --> 00:06:15,694
+The Middle Way sees the same openness.
+
+115
+00:06:15,774 --> 00:06:18,647
+But it does not lift the
+lack out into a ground.
+
+116
+00:06:19,456 --> 00:06:22,451
+A potential is not a
+thing waiting backstage.
+
+117
+00:06:22,531 --> 00:06:26,079
+It is named only together with
+its result and its partner.
+
+118
+00:06:26,159 --> 00:06:29,394
+Salt is "soluble" only
+in relation to water.
+
+119
+00:06:29,474 --> 00:06:32,714
+A seed is a seed only in
+relation to the sprout.
+
+120
+00:06:33,524 --> 00:06:37,660
+Nāgārjuna said that for whom
+emptiness fits, everything fits.
+
+121
+00:06:37,740 --> 00:06:40,690
+Things appear in such varied
+ways because they depend.
+
+122
+00:06:40,770 --> 00:06:43,774
+Their openness is not
+drawn from a reservoir.
+
+123
+00:06:43,854 --> 00:06:46,383
+In Dzogchen the word is "unobstructed".
+
+124
+00:06:46,463 --> 00:06:50,314
+Nothing blocks the display, and
+there is no store behind it.
+
+125
+00:06:51,120 --> 00:06:54,514
+Try this. A car passes, and you hear it.
+
+126
+00:06:55,324 --> 00:07:00,140
+Before that, was the sound already
+there somewhere, waiting? In the car?
+
+127
+00:07:00,220 --> 00:07:02,055
+In the air? In your ear?
+
+128
+00:07:02,135 --> 00:07:04,424
+In a space of possible sounds?
+
+129
+00:07:05,240 --> 00:07:07,705
+Look. Nothing is found waiting.
+
+130
+00:07:07,785 --> 00:07:11,333
+When engine, air, ear and
+attention come together,
+
+131
+00:07:11,413 --> 00:07:14,621
+the sound is simply
+there. Vivid. Complete.
+
+132
+00:07:14,701 --> 00:07:16,469
+Not taken out of a store.
+
+133
+00:07:16,549 --> 00:07:21,025
+The "before" is added afterwards,
+when we ask what was there before.
+
+134
+00:07:21,828 --> 00:07:23,953
+This matters more than it seems.
+
+135
+00:07:24,033 --> 00:07:27,423
+Once the store of possibilities
+is made into a ground,
+
+136
+00:07:27,525 --> 00:07:30,819
+every one of Nāgārjuna's
+eight extremes comes back.
+
+137
+00:07:31,624 --> 00:07:33,790
+Arising and ceasing come back.
+
+138
+00:07:33,870 --> 00:07:36,861
+Possibilities cease, and a result arises,
+
+139
+00:07:36,941 --> 00:07:39,392
+as if a thing came into
+being out of something.
+
+140
+00:07:40,196 --> 00:07:41,832
+Coming and going come back.
+
+141
+00:07:41,912 --> 00:07:44,142
+The result seems to come out of the wave,
+
+142
+00:07:44,222 --> 00:07:47,489
+like an actor stepping from
+backstage onto the stage.
+
+143
+00:07:48,288 --> 00:07:50,767
+Permanence and annihilation come back.
+
+144
+00:07:50,847 --> 00:07:53,674
+The wave seems to last
+as a hidden reality,
+
+145
+00:07:53,754 --> 00:07:56,491
+and then be destroyed
+when one result appears.
+
+146
+00:07:57,292 --> 00:07:59,336
+Identity and difference come back.
+
+147
+00:07:59,416 --> 00:08:02,719
+Is the result the same as the
+possibility, or different?
+
+148
+00:08:02,799 --> 00:08:04,961
+If the same, nothing happened.
+
+149
+00:08:05,041 --> 00:08:07,696
+If different, how did
+one produce the other?
+
+150
+00:08:08,504 --> 00:08:11,540
+Without the store, these
+questions lose their grip.
+
+151
+00:08:11,620 --> 00:08:14,194
+The thing they ask about was never found.
+
+152
+00:08:14,988 --> 00:08:17,820
+The deepest point is
+about cause and effect.
+
+153
+00:08:18,640 --> 00:08:23,478
+In Nāgārjuna's time, the Sāṃkhya school
+taught that every effect already exists
+
+154
+00:08:23,558 --> 00:08:27,015
+inside its cause, hidden,
+and only comes out.
+
+155
+00:08:27,095 --> 00:08:30,602
+A store of possibilities,
+taken as what is really there,
+
+156
+00:08:30,682 --> 00:08:32,627
+does exactly the same job.
+
+157
+00:08:32,707 --> 00:08:36,354
+The result is hidden in the
+wave, and then becomes actual.
+
+158
+00:08:37,148 --> 00:08:40,523
+Nāgārjuna's very first verse refuses this.
+
+159
+00:08:40,603 --> 00:08:45,143
+Nothing arises from itself. Nor
+from another. Nor from both.
+
+160
+00:08:45,223 --> 00:08:46,778
+Nor without a cause.
+
+161
+00:08:47,592 --> 00:08:51,153
+The opposite move, "nothing
+is real until it is observed",
+
+162
+00:08:51,233 --> 00:08:53,046
+makes the observer the maker.
+
+163
+00:08:53,126 --> 00:08:56,379
+It is the same "before",
+with its sign reversed.
+
+164
+00:08:57,172 --> 00:08:59,664
+What is left is the
+Buddha's plain formula.
+
+165
+00:08:59,744 --> 00:09:01,499
+When this is, that is.
+
+166
+00:09:01,579 --> 00:09:03,935
+This arising, that arises.
+
+167
+00:09:04,736 --> 00:09:08,709
+Causality is not a power handed from
+a cause-thing to an effect-thing.
+
+168
+00:09:08,789 --> 00:09:11,304
+It is a reliable pattern of dependence.
+
+169
+00:09:11,384 --> 00:09:13,700
+And that is exactly why it works.
+
+170
+00:09:14,508 --> 00:09:16,348
+Two cautions belong here.
+
+171
+00:09:17,152 --> 00:09:19,209
+Physicists do not all agree.
+
+172
+00:09:19,290 --> 00:09:23,843
+Some hold that the wavefunction is
+real, the one thing that truly exists.
+
+173
+00:09:23,923 --> 00:09:26,166
+Others read it as wholly relational.
+
+174
+00:09:26,246 --> 00:09:28,734
+Physics as practised does not settle it.
+
+175
+00:09:28,814 --> 00:09:30,478
+I report it as open.
+
+176
+00:09:31,292 --> 00:09:35,496
+And the answer is not "it's only
+a number, so nothing is there".
+
+177
+00:09:35,576 --> 00:09:37,996
+The equations run the phone in your hand.
+
+178
+00:09:38,076 --> 00:09:42,199
+The Middle Way does not deny
+energy, the wave or causality.
+
+179
+00:09:43,008 --> 00:09:44,807
+Which brings me to the last step.
+
+180
+00:09:44,887 --> 00:09:46,927
+Because it would be easy to stop here.
+
+181
+00:09:47,007 --> 00:09:50,736
+To keep saying no to every
+ground, again and again.
+
+182
+00:09:51,532 --> 00:09:55,763
+That habit has a name. I call it
+the disease of relentless negation.
+
+183
+00:09:55,843 --> 00:09:59,812
+The mistake is to assume that nothing
+remains to be understood once nothing
+
+184
+00:09:59,892 --> 00:10:01,597
+remains to be negated.
+
+185
+00:10:02,408 --> 00:10:05,036
+Negation is a tool, not the goal.
+
+186
+00:10:05,116 --> 00:10:07,577
+It removes one thing, own-nature.
+
+187
+00:10:07,657 --> 00:10:10,281
+When it is kept going
+after its work is done,
+
+188
+00:10:10,361 --> 00:10:13,003
+it starts removing the working world too.
+
+189
+00:10:13,812 --> 00:10:15,707
+So what does the Middle Way add?
+
+190
+00:10:16,504 --> 00:10:19,159
+First, the ground becomes a convention.
+
+191
+00:10:19,239 --> 00:10:21,496
+If nothing can be found of the substrate,
+
+192
+00:10:21,576 --> 00:10:23,385
+it was never a real ground.
+
+193
+00:10:23,465 --> 00:10:28,344
+It is a working convention, a scaffold we
+use as we refine our understanding of the
+
+194
+00:10:28,424 --> 00:10:29,624
+universe.
+
+195
+00:10:30,356 --> 00:10:32,359
+Science already works this way.
+
+196
+00:10:32,439 --> 00:10:34,384
+The ether gave way to fields.
+
+197
+00:10:34,464 --> 00:10:36,639
+Fields gave way to quantum fields.
+
+198
+00:10:36,719 --> 00:10:38,894
+Today's models will give way too.
+
+199
+00:10:38,974 --> 00:10:41,653
+But science swings between two places.
+
+200
+00:10:41,733 --> 00:10:44,411
+Either the model shows
+what is really there.
+
+201
+00:10:44,491 --> 00:10:48,274
+Or it is just a model, with a
+real world hidden behind it.
+
+202
+00:10:49,080 --> 00:10:52,551
+Nāgārjuna gave this a
+home. The two truths.
+
+203
+00:10:52,631 --> 00:10:56,803
+The conventional truth of the world,
+and the truth in the ultimate sense.
+
+204
+00:10:56,883 --> 00:11:00,743
+The conventional is not a poor
+copy of a reality behind it.
+
+205
+00:11:00,823 --> 00:11:02,360
+Nothing is behind it.
+
+206
+00:11:02,440 --> 00:11:04,294
+And it is not arbitrary.
+
+207
+00:11:05,092 --> 00:11:08,223
+Tsongkhapa gave three checks
+for a sound convention.
+
+208
+00:11:08,303 --> 00:11:10,777
+It is known to ordinary experience.
+
+209
+00:11:10,857 --> 00:11:13,970
+It is not overturned by
+another sound experience.
+
+210
+00:11:14,050 --> 00:11:18,010
+And it is not overturned by analysis
+of how things ultimately are.
+
+211
+00:11:18,824 --> 00:11:22,661
+Energy and the wave pass the
+first two with the highest marks.
+
+212
+00:11:22,741 --> 00:11:26,941
+They fail the third only when we make
+them into things that stand on their own.
+
+213
+00:11:27,021 --> 00:11:29,908
+Kept as conventions, they pass all three.
+
+214
+00:11:30,708 --> 00:11:35,619
+Second, we look again at what arising,
+causes and conditions really are.
+
+215
+00:11:36,424 --> 00:11:38,957
+Arising is not a thing switching on.
+
+216
+00:11:39,037 --> 00:11:42,707
+It is conditions coming together,
+named as "this has begun".
+
+217
+00:11:42,787 --> 00:11:45,941
+The click of a detector is
+named together with the setup,
+
+218
+00:11:46,021 --> 00:11:48,060
+the apparatus and the record.
+
+219
+00:11:48,140 --> 00:11:50,696
+It truly arises, as a convention.
+
+220
+00:11:50,776 --> 00:11:53,622
+And no "before" comes forth from anywhere.
+
+221
+00:11:54,428 --> 00:11:57,505
+A seed is a cause only in
+relation to the sprout.
+
+222
+00:11:57,585 --> 00:11:59,737
+A cause is a cause in the meeting.
+
+223
+00:12:00,552 --> 00:12:04,512
+And causality works because things
+are empty, not in spite of it.
+
+224
+00:12:04,592 --> 00:12:08,710
+A cause with a fixed nature of its
+own could never become anything else.
+
+225
+00:12:08,790 --> 00:12:12,691
+Emptiness is not what is left
+after causality is taken away.
+
+226
+00:12:12,771 --> 00:12:15,318
+It is what lets causality work at all.
+
+227
+00:12:16,132 --> 00:12:19,806
+Third, the solidity is
+explained, not fought.
+
+228
+00:12:20,624 --> 00:12:23,397
+A chair feels solid
+because it is reliable,
+
+229
+00:12:23,477 --> 00:12:28,071
+because it is shared, and because habit
+reads that reliability back into a chair
+
+230
+00:12:28,151 --> 00:12:29,652
+standing by itself.
+
+231
+00:12:29,732 --> 00:12:34,720
+Once we see how the reliability forms, the
+solidity no longer needs a thing behind
+
+232
+00:12:34,800 --> 00:12:36,000
+it.
+
+233
+00:12:36,156 --> 00:12:38,988
+The same is true of
+energy, and of the wave.
+
+234
+00:12:39,068 --> 00:12:40,714
+Nothing has to be fought.
+
+235
+00:12:40,794 --> 00:12:42,548
+Nothing is left to negate.
+
+236
+00:12:42,628 --> 00:12:44,654
+Not because everything was negated.
+
+237
+00:12:44,734 --> 00:12:47,036
+Because nothing was ever set up apart.
+
+238
+00:12:47,848 --> 00:12:50,938
+Science has found that no
+essence can be pinned down.
+
+239
+00:12:51,018 --> 00:12:55,109
+The Middle Way adds: do not make
+that finding into a new essence.
+
+240
+00:12:55,189 --> 00:12:57,478
+And do not stop at the finding either.
+
+241
+00:12:58,292 --> 00:13:03,909
+Energy, possibility and causality are
+not lost. They are vivid. They work.
+
+242
+00:13:03,989 --> 00:13:07,406
+And they are empty. Not
+three facts, but one.
+
