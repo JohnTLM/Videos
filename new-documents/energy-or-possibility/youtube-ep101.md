@@ -7,7 +7,7 @@ Page: https://atr-passerby.com/isn-t-energy-the-substrate/
 
 ---
 
-## 1. Is Energy or Possibility the Substrate? (ep101, 13:12)
+## 1. Is Energy or Possibility the Substrate? (ep101, 13:22; corrected 2 Dec 2026)
 
 ### Title
 
@@ -21,7 +21,7 @@ Physics does not treat energy so. Feynman's twenty-eight blocks show it as a num
 
 That does not mean nothing exists. But physics then models the lack as a set of possibilities, the probability wave and Hilbert space, and the mind makes that into a new ground: a store of possibilities behind the detector's click, Heisenberg's potentia. With the store, the eight extremes return, and causality becomes the effect hidden in its cause. Nāgārjuna's first verse refuses it; what is left is "when this is, that is".
 
-The last step goes beyond negation. The substrate becomes a working convention; the two truths give it its place; Tsongkhapa's three checks show energy and the wave as sound conventions; arising and causes are seen again as formation; and solidity is explained rather than fought. Vivid, working and empty: not three facts, but one.
+The last step goes beyond negation. The substrate becomes a working convention; the two truths give it its place; Tsongkhapa's three checks show energy and the wave as sound conventions; arising and causes are seen again as formation, and what works is found empty; and solidity is explained rather than fought. Vivid, working and empty: not three facts, but one.
 
 0:00 Energy pictured as a flowing stuff
 0:36 Conserved: the heir of substance?
@@ -33,17 +33,17 @@ The last step goes beyond negation. The substrate becomes a working convention; 
 4:04 Then is there nothing at all?
 4:42 The probability wave and Hilbert space
 5:29 The lack made into a store
-6:13 Not waiting backstage
-6:51 The passing car
-7:21 The eight extremes come back
-8:14 Cause and effect
-9:14 Two cautions
-9:43 Relentless negation
-10:13 The ground as convention: the two truths
-11:05 Three checks
-11:30 Arising and causes, seen again
-12:16 Solidity explained, not fought
-12:47 Not three facts, but one
+6:14 Not waiting backstage
+6:52 The passing car
+7:23 The eight extremes come back
+8:16 Cause and effect
+9:15 Two cautions
+9:44 Relentless negation
+10:15 The ground as convention: the two truths
+11:06 Three checks
+11:32 Arising and causes, seen again
+12:23 Solidity explained, not fought
+12:58 Not three facts, but one
 
 Read the article: https://atr-passerby.com/isn-t-energy-the-substrate/
 

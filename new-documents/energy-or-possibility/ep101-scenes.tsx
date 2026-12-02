@@ -5,7 +5,7 @@
 // -> the Middle Way's question -> not nothing -> wave and Hilbert space defined -> the lack made into a store ->
 // a potential is not backstage -> the passing car -> the eight extremes return with the store -> causality ->
 // two cautions -> relentless negation -> the ground as convention, the two truths -> three checks -> formation ->
-// solidity explained -> end.
+// solidity explained -> end. (2 Dec 2026: causality reworded to the canon, Heisenberg wording, the gap line.)
 // Stance: nothing is drawn as a ground; a store or substance is drawn only to be struck.
 // Cue phrases avoid respelled names (Nagarjuna, svabhava, Dzogchen, Tsongkhapa, Samkhya, Noether, Kochen, Specker)
 // and hyphenated, quoted or numeric words.
@@ -121,13 +121,15 @@ export const PHRASES = [
   "It is conditions coming together",
   "The click of a detector is named together with the setup, the apparatus and the record",
   "It truly arises, as a convention", "A seed is a cause only in relation to the sprout",
-  "A cause is a cause in the meeting", "And causality works because things are empty, not in spite of it",
-  "A cause with a fixed nature of its own could never become anything else", "It is what lets causality work at all",
+  "A cause is a cause in the meeting", "And causality works, and what works is found empty",
+  "A cause with a fixed nature of its own could never become anything else", "Nor is it a power that makes causality work",
+  "The working and the emptiness are one fact, seen from two sides",
   // solidity
   "Third, the solidity is explained, not fought", "A chair feels solid because it is reliable", "because it is shared",
   "and because habit reads that reliability back into a chair standing by itself",
   "Once we see how the reliability forms", "The same is true of energy, and of the wave", "Nothing has to be fought",
   "Nothing is left to negate", "Not because everything was negated", "Because nothing was ever set up apart",
+  "There was never a gap for a foundation to fill",
   // end
   "Science has found that no essence can be pinned down", "do not make that finding into a new essence",
   "And do not stop at the finding either", "Energy, possibility and causality are not lost", "They are vivid",
@@ -826,10 +828,11 @@ const FormationScene: React.FC = () => {
           {["setup", "apparatus", "record", "click"].map((w, i) => <K key={i} c={i === 3 ? GOLD : ICE} s={26}>{w}</K>)}</div>, { pop: true }],
         ["It truly arises, as a convention", 960, 470, <Wd c={GREEN} s={28}>it truly arises, as a convention</Wd>],
         ["A cause is a cause in the meeting", 1350, 600, <Wd c={GOLD} s={34} serif>a cause is a cause in the meeting</Wd>],
-        ["And causality works because things are empty, not in spite of it", 960, 740, <Wd c={GOLD} s={36} serif>causality works because things are empty</Wd>, { pop: true }],
+        ["And causality works, and what works is found empty", 960, 740, <Wd c={GOLD} s={36} serif>causality works, and what works is found empty</Wd>, { pop: true, until: "The working and the emptiness are one fact, seen from two sides" }],
+        ["The working and the emptiness are one fact, seen from two sides", 960, 740, <Wd c={GOLD} s={36} serif>the working and the emptiness: one fact</Wd>, { pop: true }],
         ["A cause with a fixed nature of its own could never become anything else", 960, 810, <Wd c={DIM} s={24}>a fixed cause could never become anything else</Wd>],
       ]} />
-      <At x={700} y={600} o={ramp(t, c("A seed is a cause only in relation to the sprout"), 0.5) * (1 - ramp(t, c("And causality works because things are empty, not in spite of it"), 0.4))}>
+      <At x={700} y={600} o={ramp(t, c("A seed is a cause only in relation to the sprout"), 0.5) * (1 - ramp(t, c("And causality works, and what works is found empty"), 0.4))}>
         <SeedSprout p={1} sprout={ramp(t, c("A seed is a cause only in relation to the sprout") + 1, 1.4)} />
       </At>
     </AbsoluteFill>
@@ -849,6 +852,7 @@ const SolidScene: React.FC = () => {
         ["The same is true of energy, and of the wave", 1250, 540, <Wd c={CHALK} s={28}>so too energy, and the wave</Wd>],
         ["Nothing is left to negate", 960, 660, <Wd c={GOLD} s={40} serif>Nothing is left to negate</Wd>, { pop: true }],
         ["Because nothing was ever set up apart", 960, 740, <Wd c={TEAL} s={32}>nothing was ever set up apart</Wd>],
+        ["There was never a gap for a foundation to fill", 960, 810, <Wd c={GOLD} s={30} serif>never a gap for a foundation to fill</Wd>],
       ]} />
       <At x={600} y={380}><Chair p={ramp(t, c("A chair feels solid because it is reliable"), 1.2)} glow={ramp(t, c("A chair feels solid because it is reliable"), 1) * (1 - ramp(t, c("Once we see how the reliability forms"), 1.2) * 0.8)} /></At>
     </AbsoluteFill>
