@@ -6,7 +6,7 @@ source_words: 4178
 script_words: 1706
 intro: yes
 voice: male
-status: draft for the owner's approval
+status: approved by the owner (2026-12-02: "Approved and build the video")
 ---
 
 # What Exactly Are Conditions?
