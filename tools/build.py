@@ -558,7 +558,7 @@ def backup_engine():
 
 # ---------------------------------------------------------------- driver
 def chapter_dirs():
-    return sorted(p for p in ROOT.glob(f"{FP}[0-9][0-9]-*") if p.is_dir())
+    return sorted(p for p in ROOT.glob(f"{FP}[0-9][0-9]*-*") if p.is_dir() and p.name[len(FP):].split("-")[0].isdigit())
 
 
 def update_manifest(row):
@@ -577,7 +577,7 @@ def update_manifest(row):
 
 
 def build(chdir, skip_existing=False):
-    nn = chdir.name[2:4]
+    nn = chdir.name[len(FP):].split("-")[0]   # two digits, or three from episode 100
     slug = chdir.name[5:]
     mp4 = chdir / f"{FP}{nn}-{slug}.mp4"
     if skip_existing and mp4.exists():
