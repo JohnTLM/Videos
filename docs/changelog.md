@@ -225,3 +225,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   `publish_youtube.py update` (23 tags read back). The owner's phone had already added it to Bonus Articles
   (`PLCph_F1_eo6o`, position 69), so no second add.
 - Id and "on the website" written into `README-aa70-an-even-taste.md` and `youtube-bonus-aa70.md`. Website: thusness-website PR #1493.
+
+## 2026-12-07: ep102 uploaded and linked (server)
+
+- ep102 (*Med Par Gsal Snang: How the Masters Read It*) is YouTube `F-A5sDnblCg` (Unlisted, *Bonus Articles*),
+  matched to the corrected MP4 by size (103,092,860 bytes). Texts set from `youtube-ep102.md` with
+  `publish_youtube.py update`; Status row in `README-ep102-med-par-gsal-snang-masters.md` records the id. On the site:
+  thusness-website #1619.
