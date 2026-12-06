@@ -6,7 +6,7 @@
 | Source | EBooks `Bonus Articles/an-even-taste/an-even-taste.md` (EBooks PRs #900–#928); live at https://atr-passerby.com/an-even-taste/ (`aa-an-even-taste`) |
 | Files | `aa70-an-even-taste-script.md`, `-narration.txt`, `.srt`, `-scenes.tsx`; YouTube texts `youtube-bonus-aa70.md` |
 | Checks | All 92 cue phrases found in the narration in order; type check passed; two helper reviews (layout; script against the article) applied; the owner's correction applied ("Taste and view go hand in hand, that is y it's a dependent arising": the opening no longer says the taste "was there before I noticed"); 16-frame contact sheet and a full-size frame looked at: no overlaps, no text in the subtitle area, 水升火降 renders |
-| Status | **Draft.** Sent to the owner 2026-12-06 to upload (Unlisted); not yet on the website |
+| Status | **Published.** Uploaded by the owner 2026-12-06 (Unlisted): https://youtu.be/4PRk3iWOmt4, texts applied, in Bonus Articles; on the website (https://atr-passerby.com/an-even-taste/ and Practice and Realisation), 2026-12-06 |
 
 ## Scenes
 

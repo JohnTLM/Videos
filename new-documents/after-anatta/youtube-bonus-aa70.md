@@ -1,6 +1,6 @@
 # YouTube upload: An Even Taste (AA70, 2026-12-06)
 
-Bonus article, a zoom-in of *Practice and Realisation*. Built on 2026-12-06 at 720p on the owner's desktop. To be uploaded by the owner (Unlisted).
+Bonus article, a zoom-in of *Practice and Realisation*. Built on 2026-12-06 at 720p on the owner's desktop. Uploaded by the owner (Unlisted) on 2026-12-06: **https://youtu.be/4PRk3iWOmt4** (id `4PRk3iWOmt4`); texts applied and in the Bonus Articles playlist; on the website (https://atr-passerby.com/an-even-taste/).
 
 Tags shared by every video (the block below adds its own at the front):
 `John Tan, Thusness, Awakening to Reality, Nagarjuna, Madhyamaka, Middle Way, emptiness, sunyata, dependent arising, anatta, no self, Buddhist philosophy`

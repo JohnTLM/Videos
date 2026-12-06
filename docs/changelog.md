@@ -218,3 +218,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   `youtube-bonus-aa65.md --entry 1` (tags needed a second send); Bonus Articles playlist: new AA65 in the old one's
   place after AA64, old item removed (67 videos, no duplicates). The old `8iZ0-hsIvw8` is not deleted; privacy unchanged.
 - New id in the status lines of `youtube-bonus-aa65.md` and the AA65 README (old id noted as replaced). Site PR #1262.
+
+## 2026-12-06: AA70 *An Even Taste* is on YouTube and the website (server)
+
+- The owner's upload is `4PRk3iWOmt4` (10:13, Unlisted). YouTube texts from `youtube-bonus-aa70.md` applied with
+  `publish_youtube.py update` (23 tags read back). The owner's phone had already added it to Bonus Articles
+  (`PLCph_F1_eo6o`, position 69), so no second add.
+- Id and "on the website" written into `README-aa70-an-even-taste.md` and `youtube-bonus-aa70.md`. Website: thusness-website PR #1493.
