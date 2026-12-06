@@ -6,7 +6,7 @@ source_words: 4314
 script_words: 1964
 intro: yes
 voice: male
-status: draft, waiting for the owner's approval
+status: approved by the owner (2026-12-06: "Approved")
 ---
 
 # Med Par Gsal Snang: How the Masters Read It
