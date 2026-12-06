@@ -19,8 +19,8 @@ import {
 export const PHRASES = [
   // bell
   "A bell rings", "The sound is bright and exact", "Look for the bell behind the ringing, and none is found",
-  "I have a short Tibetan phrase for this", "Vividly appearing, and unfindable", "I use it for every experience",
-  "The phrase is mine", "The thought behind it is very old", "what appears so clearly is not found when looked for",
+  "There is a short Tibetan phrase for this", "Vividly appearing, and unfindable", "I use it for every experience",
+  "The phrase is not mine", "The thought behind it is older still", "what appears so clearly is not found when looked for",
   "They do not all say it the same way", "What is the clarity", "And is the appearing something to keep, or something to leave behind",
   "In this video I go through the masters one by one", "Then I say where I stand",
   // words
@@ -52,7 +52,7 @@ export const PHRASES = [
   "defined conventional truth as the appearances of nonexistent things",
   "added that such appearances are true only from the point of view of ignorance",
   "The appearing belongs to the mind that does not see", "For wisdom, it is left behind",
-  "Of all the old readings, this wording is the closest to my phrase", "And here I part, on one point",
+  "Of all the old readings, this wording is the closest to the phrase", "And here I part, on one point",
   "the appearing itself is on the side of the mistake", "For me, the appearing is not the mistake",
   "What is left behind is reading it as standing by itself", "The thing as it works is kept, in full",
   // Longchenpa
@@ -76,7 +76,7 @@ export const PHRASES = [
   "The empty thing and its emptiness cannot be pulled apart", "They are the same appearing", "Once as it shows itself",
   "Once as it is looked into", "It was never apart",
   // clarity
-  "The second half of my phrase", "pairs clarity with emptiness", "The mind is vividly aware, and empty",
+  "The second half of the phrase", "pairs clarity with emptiness", "The mind is vividly aware, and empty",
   "like a rainbow, like a face in a mirror", "Clarity is often explained as a capacity of awareness",
   "Here I choose my words differently, and on purpose", "a knower, or a light, has crept back in behind the appearing",
   "For me, clarity is the appearing itself", "It is not a light behind things",
@@ -285,17 +285,17 @@ const BellScene: React.FC = () => {
   const c = useCue();
   return (
     <AbsoluteFill>
-      <At x={960} y={380} o={1 - ramp(t, c("I have a short Tibetan phrase for this"), 0.8)}>
+      <At x={960} y={380} o={1 - ramp(t, c("There is a short Tibetan phrase for this"), 0.8)}>
         <Bell p={ramp(t, 0.2, 1)} t={t} ring={ramp(t, c("A bell rings"), 0.6)} />
       </At>
       <Items items={[
-        ["The sound is bright and exact", 960, 690, <Wd c={GOLD} s={40} serif>bright and exact</Wd>, { until: "I have a short Tibetan phrase for this" }],
-        ["Look for the bell behind the ringing, and none is found", 960, 770, <SK c={DIM} s={30} strikeAt={c("Look for the bell behind the ringing, and none is found") + 2.2}>a bell behind the ringing</SK>, { until: "I have a short Tibetan phrase for this" }],
-        ["I have a short Tibetan phrase for this", 960, 330, <Wd c={GOLD} s={92} serif>med par gsal snang</Wd>, { pop: true, until: "They do not all say it the same way" }],
+        ["The sound is bright and exact", 960, 690, <Wd c={GOLD} s={40} serif>bright and exact</Wd>, { until: "There is a short Tibetan phrase for this" }],
+        ["Look for the bell behind the ringing, and none is found", 960, 770, <SK c={DIM} s={30} strikeAt={c("Look for the bell behind the ringing, and none is found") + 2.2}>a bell behind the ringing</SK>, { until: "There is a short Tibetan phrase for this" }],
+        ["There is a short Tibetan phrase for this", 960, 330, <Wd c={GOLD} s={92} serif>med par gsal snang</Wd>, { pop: true, until: "They do not all say it the same way" }],
         ["Vividly appearing, and unfindable", 960, 470, <Wd c={CHALK} s={44} serif>vividly appearing, and unfindable</Wd>, { until: "They do not all say it the same way" }],
         ["I use it for every experience", 960, 560, <Wd c={TEAL} s={30}>every experience, when the view is lived</Wd>, { until: "They do not all say it the same way" }],
-        ["The phrase is mine", 560, 680, <K c={GOLD}>the phrase: mine</K>, { pop: true, until: "They do not all say it the same way" }],
-        ["The thought behind it is very old", 1360, 680, <K c={VIOLET}>the thought: very old</K>, { pop: true, until: "They do not all say it the same way" }],
+        ["The phrase is not mine", 560, 680, <K c={GOLD}>the phrase: from Dzogchen</K>, { pop: true, until: "They do not all say it the same way" }],
+        ["The thought behind it is older still", 1360, 680, <K c={VIOLET}>the thought: older still</K>, { pop: true, until: "They do not all say it the same way" }],
         ["They do not all say it the same way", 960, 180, <Wd c={CHALK} s={44} serif>three questions</Wd>, { pop: true }],
         ["They do not all say it the same way", 960, 320, <K c={WARM} s={34}>What does “not existing” deny?</K>, { d: 1.2 }],
         ["What is the clarity", 960, 440, <K c={TEAL} s={34}>What is the clarity?</K>],
@@ -427,7 +427,7 @@ const SakyaScene: React.FC = () => {
         ["defined conventional truth as the appearances of nonexistent things", 960, 290, <Box c={WARM} w={900} title="the appearances of nonexistent things" sub="Sakya Paṇḍita: conventional truth" />, { d: 0.6, until: "And here I part, on one point" }],
         ["added that such appearances are true only from the point of view of ignorance", 960, 470, <K c={DIM} s={30}>Gorampa: true only for ignorance</K>, { until: "And here I part, on one point" }],
         ["For wisdom, it is left behind", 960, 590, <Wd c={WARM} s={32}>for wisdom: left behind</Wd>, { until: "And here I part, on one point" }],
-        ["Of all the old readings, this wording is the closest to my phrase", 960, 720, <Wd c={GOLD} s={30}>the closest old wording to my phrase</Wd>, { until: "And here I part, on one point" }],
+        ["Of all the old readings, this wording is the closest to the phrase", 960, 720, <Wd c={GOLD} s={30}>the closest old wording to the phrase</Wd>, { until: "And here I part, on one point" }],
         ["And here I part, on one point", 960, 160, <Wd c={GOLD} s={44} serif>where I part</Wd>],
         ["the appearing itself is on the side of the mistake", 560, 340, <SK c={DIM} s={30} strikeAt={c("For me, the appearing is not the mistake") + 0.4}>the appearing is the mistake</SK>],
         ["What is left behind is reading it as standing by itself", 1360, 340, <K c={WARM} s={30}>left behind: reading it as standing by itself</K>],
@@ -505,7 +505,7 @@ const ClarityScene: React.FC = () => {
   return (
     <AbsoluteFill>
       <Items items={[
-        ["The second half of my phrase", 960, 130, <Wd c={CHALK} s={40} serif>gsal snang: clarity</Wd>, { until: "Clarity is often explained as a capacity of awareness" }],
+        ["The second half of the phrase", 960, 130, <Wd c={CHALK} s={40} serif>gsal snang: clarity</Wd>, { until: "Clarity is often explained as a capacity of awareness" }],
         ["pairs clarity with emptiness", 600, 260, <K c={GOLD}>clarity · emptiness</K>, { pop: true, until: "Clarity is often explained as a capacity of awareness" }],
         ["pairs clarity with emptiness", 1320, 260, <K c={TEAL}>appearance · emptiness</K>, { d: 1, pop: true, until: "Clarity is often explained as a capacity of awareness" }],
         ["Clarity is often explained as a capacity of awareness", 960, 200, <Box c={DIM} w={780} title="a capacity of awareness" sub="that lets experience arise and be known" dashed />, { until: "For me, clarity is the appearing itself" }],
@@ -634,7 +634,7 @@ export const Body: React.FC = () => {
     ["defined conventional truth as the appearances of nonexistent things", "ember", <SakyaScene />],
     ["wrote three books on finding rest", "jade", <LongchenpaScene />],
     ["gave this view its sharpest form", "indigo", <MiphamScene />],
-    ["The second half of my phrase", "gold", <ClarityScene />],
+    ["The second half of the phrase", "gold", <ClarityScene />],
     ["the mind born together with things is the body of truth", "deep", <GampopaScene />],
     ["Behind all of this sits a question from Buddhist logic", "night", <NegationScene />],
     ["One master read clarity very differently", "ember", <DolpopaScene />],

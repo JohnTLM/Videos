@@ -6,16 +6,16 @@ source_words: 4314
 script_words: 1964
 intro: yes
 voice: male
-status: approved by the owner (2026-12-06: "Approved")
+status: approved by the owner (2026-12-06: "Approved"); corrected 2026-12-06 (owner: "The phrase is not mine. I did not invented it. It was I believe a dozgchen phrase?")
 ---
 
 # Med Par Gsal Snang: How the Masters Read It
 
 A bell rings. The sound is bright and exact. Look for the bell behind the ringing, and none is found.
 
-I have a short Tibetan phrase for this. Med par gsal snang. Vividly appearing, and unfindable. I use it for every experience, when the view is lived and not only held.
+There is a short Tibetan phrase for this. Med par gsal snang. Vividly appearing, and unfindable. I use it for every experience, when the view is lived and not only held.
 
-The phrase is mine. The thought behind it is very old. For more than two thousand years, sūtras, philosophers and meditators have said, in many ways, that what appears so clearly is not found when looked for.
+The phrase is not mine. As far as I know, it comes from Dzogchen. The thought behind it is older still. For more than two thousand years, sūtras, philosophers and meditators have said, in many ways, that what appears so clearly is not found when looked for.
 
 They do not all say it the same way. Each school asks its own question of the same few words. What exactly does "not existing" deny? What is the clarity? And is the appearing something to keep, or something to leave behind?
 
@@ -53,7 +53,7 @@ I am close to this. Med removes own-nature, and nothing else. Where I put it dif
 
 The Sakya masters hear the "not" more strongly. Sakya Paṇḍita defined conventional truth as the appearances of nonexistent things. Gorampa added that such appearances are true only from the point of view of ignorance. The appearing belongs to the mind that does not see. For wisdom, it is left behind.
 
-Of all the old readings, this wording is the closest to my phrase. And here I part, on one point. For the Sakya masters, the appearing itself is on the side of the mistake. For me, the appearing is not the mistake. What is left behind is reading it as standing by itself. The thing as it works is kept, in full.
+Of all the old readings, this wording is the closest to the phrase. And here I part, on one point. For the Sakya masters, the appearing itself is on the side of the mistake. For me, the appearing is not the mistake. What is left behind is reading it as standing by itself. The thing as it works is kept, in full.
 
 Longchenpa, the great master of the Nyingma school, wrote three books on finding rest. The third, Finding Rest in Illusion, is built on the eight similes. His tradition has its own phrase: appearing while not existing.
 
@@ -63,7 +63,7 @@ The practitioner does not push appearances away. Seeing them as illusion-like, a
 
 This is the taste I mean. His rest and my effortlessness point at the same thing. Nothing has to be held, so nothing has to be kept up.
 
-I am careful only with the word "illusion". A mirage does not quench thirst. My phrase does not make water and mirage the same. Water works as water. A mirage works as a mirage. The similes are about how things are found when looked for. They do not say that every appearance deceives.
+I am careful only with the word "illusion". A mirage does not quench thirst. The phrase does not make water and mirage the same. Water works as water. A mirage works as a mirage. The similes are about how things are found when looked for. They do not say that every appearance deceives.
 
 Mipham, a later Nyingma scholar, gave this view its sharpest form. In one short poem he writes that in the way things are, a thing that is empty cannot be separated from its own emptiness. So appearance and emptiness are inseparably united. It cannot be said. It has to be known for oneself.
 
@@ -75,7 +75,7 @@ In the Great Perfection, this same unity has two names. Its emptiness is called 
 
 I stand closest to Mipham. His verse is what I mean when I say "one fact". The empty thing and its emptiness cannot be pulled apart. Med par and gsal snang are not two findings joined by "yet". They are the same appearing. Once as it shows itself. Once as it is looked into. And this unity is not made by putting two things together. It was never apart.
 
-The second half of my phrase, gsal snang, brings in clarity. Dzogchen pairs clarity with emptiness, and appearance with emptiness. The mind is vividly aware, and empty. Things appear vividly, and have no substance of their own, like a rainbow, like a face in a mirror.
+The second half of the phrase, gsal snang, brings in clarity. Dzogchen pairs clarity with emptiness, and appearance with emptiness. The mind is vividly aware, and empty. Things appear vividly, and have no substance of their own, like a rainbow, like a face in a mirror.
 
 Clarity is often explained as a capacity of awareness. The quality that lets experience arise and be known.
 
