@@ -1,0 +1,10 @@
+# EP102: Med Par Gsal Snang: How the Masters Read It
+
+| | |
+|---|---|
+| Status | Script approved (owner, 2026-12-06: "Approved"). Built 2026-12-06 in the cloud: Andrew, 1,964 words, narration 733 s, video 12:23, 213 cues; frames checked. MP4 sent to the owner to upload (Unlisted, *Bonus Articles*). YouTube id: not yet. |
+| Source | EBooks `Bonus Articles/med-par-gsal-snang-the-masters/med-par-gsal-snang-the-masters-own-voice.md` (6 Dec 2026) |
+| Page | https://atr-passerby.com/med-par-gsal-snang-how-the-masters-read-it/ (a zoom-in of *Mind and Consciousness*); companion https://atr-passerby.com/med-par-gsal-snang-vividly-appearing-and-unfindable/ |
+| Length | 1,964 words, about 12 minutes. Section 12 (the translators) and the long quotations are left out; one "where I stand" per master. |
+| Files | `ep102-script.md`, `ep102-narration.txt`, `ep102.srt`, `ep102-scenes.tsx` (drawings `tools/explainer/src/chapters/AE102.tsx`), `pronunciation.json` (the Tibetan phrase, Med, Gsal, Snang, and the school and master names: new, for the owner to check by ear), `youtube-ep102.md` |
+| Next | When the owner gives the YouTube id: a thusness-website task note to put the video on the masters page (and its row in *New*). |
