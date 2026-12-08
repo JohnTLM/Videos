@@ -232,3 +232,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   matched to the corrected MP4 by size (103,092,860 bytes). Texts set from `youtube-ep102.md` with
   `publish_youtube.py update`; Status row in `README-ep102-med-par-gsal-snang-masters.md` records the id. On the site:
   thusness-website #1619.
+
+## 2026-12-08 — AA71 on YouTube (server)
+
+- The owner's upload `QVQZAYul9zM` (756.1 s, 29,064,206 bytes, the 12:36 send file) got the texts from
+  `new-documents/after-anatta/youtube-bonus-aa71.md` (`publish_youtube.py update … --entry 1`); it was already in
+  *Bonus Articles*. Unlisted. Status row of `README-aa71-yogacara-and-buddha-nature.md` updated; video on the page
+  (thusness-website #1659).
