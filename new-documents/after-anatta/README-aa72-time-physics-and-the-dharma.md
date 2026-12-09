@@ -1,0 +1,9 @@
+# AA72: Time, Physics and the Dharma
+
+| | |
+|---|---|
+| Built | 2026-12-09 on the owner's desktop at 720p, on the owner's request ("Create the video", 9 Dec 2026). 18:00 (narration 17:50), Andrew, 2912 words, 324 cues. 52 scenes, 294 cue phrases: `tools/explainer/src/chapters/AA72.tsx` (phrases, order, the seven-phases scene) with the scenes in `aa72/partA.tsx`, `partB.tsx`, `partC.tsx` and `aa72/common.tsx`, drawn by three helpers in parallel. The paragraph on the seven phases was added the same morning from the owner's remark ("It is like how I undergone the 7 phases of insights on Self and luminous clarity but on time…"). |
+| Source | EBooks `Bonus Articles/time-physics-and-the-dharma/time-physics-and-the-dharma.md` (EBooks #994, #996). On the site as `aa-time-physics`, the Explorations topic on time (thusness-website #1682, #1686, #1687), address `/time-physics-and-the-dharma/`. |
+| Files | `aa72-time-physics-and-the-dharma-script.md`, `-narration.txt`, `.srt`, `-scenes.tsx` (the main file; the parts are in the engine); YouTube texts `youtube-bonus-aa72.md`; new name in `tools/series/after-anatta/pronunciation.json` (Leibniz). |
+| Checks | All cue phrases found in the narration in order, none with a respelled or hyphenated word or a number; esbuild bundle clean; no LATE drawings; on-screen text free of "real", "really", "reality", "yet", "despite", "still" (except "objectively real" in quotation marks, as the feeling examined); time, spacetime, mind, the given, a block or an eternal Now drawn only to be struck out or dissolved, and the clocks keep ticking. 30-frame contact sheet and three close sheets looked at: blank frames are only the fades between scenes. Send copy two-pass x264 140k video, 64k audio. |
+| Status | Sent to the owner, 9 Dec 2026; the owner uploads it (Unlisted). |
