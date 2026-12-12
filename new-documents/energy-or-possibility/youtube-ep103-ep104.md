@@ -9,6 +9,8 @@ page. Page: https://atr-passerby.com/isn-t-energy-the-substrate/
 
 ## 1. Part 1: Energy, the Wave and the Store (ep103, 14:01)
 
+YouTube: `7p0A6G7FXkg` (https://youtu.be/7p0A6G7FXkg), texts applied 2026-12-12.
+
 ### Title
 
 Is Energy or Possibility the Substrate? Part 1: Energy, the Wave and the Store | Thusness
@@ -54,6 +56,8 @@ energy, substrate, Feynman, conservation of energy, probability wave, wavefuncti
 ---
 
 ## 2. Part 2: Limitless, Before, and the Pool (ep104, 13:10)
+
+YouTube: `ZedMUI7l-6c` (https://youtu.be/ZedMUI7l-6c), texts applied 2026-12-12.
 
 ### Title
 

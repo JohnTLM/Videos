@@ -248,3 +248,11 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   on the desktop branch `claude/aa73-time-part-1`), applied them with `publish_youtube.py update … --entry 1` and added
   it to *Bonus Articles* (`PLCph_F1_eo6o`). Unlisted. Video on the page `aa-time-1` (thusness-website
   TASK-aa73-time-part-1-video).
+
+## 2026-12-12: Energy two-part video published (server)
+
+- Server task TASK-energy-two-part-video.md: the owner's uploads matched by length and file size, Part 1
+  `7p0A6G7FXkg` (14:01) and Part 2 `ZedMUI7l-6c` (13:10). `publish_youtube.py update` put the texts from
+  `new-documents/energy-or-possibility/youtube-ep103-ep104.md` on both (tags read back: 24 and 23); both already in
+  *Bonus Articles* `PLCph_F1_eo6o`, Part 1 then Part 2 (added by the owner's phone). Ids recorded in the README and
+  the YouTube file.
