@@ -3,10 +3,10 @@ chapter: bonus
 title: "Is Energy or Possibility the Substrate? Part 2: Limitless, Before, and the Pool"
 source: EBooks Bonus Articles/isnt-energy-the-substrate/isnt-energy-the-substrate-own-voice.md (expanded 12 Dec 2026), sections "Is emptiness limitless potential?", "What is there before? Bohr, Barad and Rovelli", "Is the pool necessary?", "The multiverse"
 source_words: 7430
-script_words: 1983
+script_words: 2020
 intro: yes
 voice: male
-status: draft for the owner's approval (2026-12-12)
+status: approved by the owner (2026-12-12: "Approve all")
 ---
 
 # Is Energy or Possibility the Substrate? Part 2: Limitless, Before, and the Pool
@@ -111,7 +111,7 @@ And it is not even everything. Only what the one universal state allows will hap
 
 Emptiness says something else. Not "everything happens". Simply, nothing is fixed. There is no stock of worlds, actual or waiting. There is this appearing, from these conditions, and nothing behind it.
 
-Buddhism speaks of many realms too. But they do not split off from one universal state. They arise together with the beings whose senses enact them. Nothing more basic lies beneath them, not even a mathematical one. If a reading from physics is to sit beside the Middle Way, the closer friend is not many worlds. It is Rovelli's one world of relative facts.
+Buddhism speaks of many realms too. But a world of many dimensions, with nothing given, is not a multiverse. A multiverse starts from a given: one universal state, and the branches that grow from it. The realms do not split off from anything. No world is given first for them to branch from. They arise together with the beings whose senses enact them. Nothing more basic lies beneath them, not even a mathematical one. If a reading from physics is to sit beside the Middle Way, the closer friend is not many worlds. It is Rovelli's one world of relative facts.
 
 Listen to a sound. It is just this sound, vivid and exact. No limit is found in it. No store is found behind it. Its being exactly this is not a cage. And its openness is not a reservoir.
 
