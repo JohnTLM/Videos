@@ -20,3 +20,8 @@ Frames checked. MP4s sent to the owner to upload (Unlisted).
 Files: `ep103-script.md`, `ep103-narration.txt`, `ep103.srt`, `ep103-scenes.tsx` (drawings
 `tools/explainer/src/chapters/AE103.tsx`: AE101 plus `AmpScene`); the same for ep104 (`AE104.tsx`, all new);
 `youtube-ep103-ep104.md`; `pronunciation.json` (`Aage` added, for the owner to check by ear).
+
+**Published (server, 2026-12-12).** Uploaded by the owner as Unlisted, 12:14 pm SGT, matched by length and file size:
+Part 1 `7p0A6G7FXkg` (https://youtu.be/7p0A6G7FXkg, 14:01, 129,757,788 bytes); Part 2 `ZedMUI7l-6c`
+(https://youtu.be/ZedMUI7l-6c, 13:10, 115,250,224 bytes). YouTube texts from `youtube-ep103-ep104.md` on both; both in
+*Bonus Articles* (`PLCph_F1_eo6o`), Part 1 then Part 2. They replace ep101 (`plPqSxuPaNA`, left on YouTube) on the site.
