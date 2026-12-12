@@ -269,3 +269,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   desktop; the parts depend on it. AA72 v2 itself stays unpublished.
 - Files: `new-documents/after-anatta/aa7N-time-series-part-P-*`, `youtube-bonus-aa74.md`–`aa77.md`,
   `README-aa73-aa77-time-series.md`. Server note: thusness-website `server/TASK-time-series-part-2-video.md` to `-part-5-video.md`, thusness-website #1820.
+
+## 2026-12-13 (SGT): AA74 on YouTube (Time, Physics and the Dharma, Part 2)
+
+- The owner's upload is `mb8V9QMNcec` (Unlisted, 2026-12-12 22:46 UTC, 8:54, 28,166,070 bytes, the sent copy). The
+  server applied `youtube-bonus-aa74.md` entry 1 (title, description ending with the disclaimer, 21 tags). It was
+  already in *Bonus Articles* once (no. 73, added from the phone), so it was not added again.
+- The id is now in the texts file's header and in `README-aa73-aa77-time-series.md`.

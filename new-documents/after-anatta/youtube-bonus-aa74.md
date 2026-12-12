@@ -1,8 +1,8 @@
 # YouTube upload: Time, Physics and the Dharma, Part 2: The Brain Builds the Now (AA74, 2026-12-12)
 
 Bonus article, Part 2 of the five-part *Time, Physics and the Dharma* series. Made on the owner's desktop (720p, 8:53;
-MP4 37,423,860 bytes; a 27 MiB copy sent to the owner). The owner uploads it to YouTube as Unlisted; the server finds
-the upload, applies these texts, adds it to the Bonus Articles playlist and puts the video on the page (`aa-time-2`).
+MP4 37,423,860 bytes; a 27 MiB copy sent to the owner). The owner uploaded it to YouTube as Unlisted (id `mb8V9QMNcec`,
+2026-12-12 22:46 UTC); the server applied these texts, it is in the Bonus Articles playlist, and the video is on the page (`aa-time-2`).
 
 Not to be confused with the 24-minute *Time, Physics and the Dharma* (AA72 v2, 24:18).
 
