@@ -25,8 +25,9 @@ Other sessions check with the orchestrating cloud session first, so no video is 
 2. **Drawings and build, in the cloud** (below). Check the frames; commit the text files.
 3. **To the owner:** the MP4 (`SendUserFile`), and a `draft` task note for the server in thusness-website `server/`.
    A task note never asks the server for `build.py`.
-4. **YouTube:** the owner uploads it (Unlisted) and gives its YouTube id; the note gets that id and `ready`.
-5. **The server** puts the YouTube texts on it (`tools/publish/publish_youtube.py`), adds it to the playlist (by id)
+4. **YouTube:** the owner uploads it (Unlisted) and says so; the note becomes `ready`. **Never ask for the YouTube id or
+   link** (owner, 2026-11-08; 2026-12-12): the note gives each video's length and size, and the server finds the uploads.
+5. **The server** finds the uploads, puts the YouTube texts on them (`tools/publish/publish_youtube.py`), adds them to the playlist (by id)
    and puts it on the page.
 
 If the owner wants a video in Drive, they share it into Drive `Inbox` and the server files it.
