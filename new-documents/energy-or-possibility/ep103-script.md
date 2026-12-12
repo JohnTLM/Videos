@@ -6,7 +6,7 @@ source_words: 7430
 script_words: 2144
 intro: yes
 voice: male
-status: draft for the owner's approval (2026-12-12)
+status: approved by the owner (2026-12-12: "Approve all")
 replaces: ep101 (13:22, plPqSxuPaNA): the same script with the superposition and amplitude point added
 ---
 
