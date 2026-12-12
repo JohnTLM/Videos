@@ -256,3 +256,16 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   `new-documents/energy-or-possibility/youtube-ep103-ep104.md` on both (tags read back: 24 and 23); both already in
   *Bonus Articles* `PLCph_F1_eo6o`, Part 1 then Part 2 (added by the owner's phone). Ids recorded in the README and
   the YouTube file.
+
+## 2026-12-12: AA73–AA77, the five-part *Time, Physics and the Dharma* videos (desktop)
+
+- One video per part of the series, built on the owner's desktop at 720p, voice Andrew; scripts not sent for approval
+  (owner, 12 Dec 2026: "For all the parts when I m asleep"). Part 1 AA73 (11:58) is on YouTube (`FCrinqGLV8c`);
+  Part 2 AA74 (8:53), Part 3 AA75 (8:39), Part 4 AA76 (8:30) and Part 5 AA77 (6:54) sent to the owner as 27 MiB copies.
+- Paragraphs kept word for word from the AA72 v2 script reuse its drawings (`aa72/v2b.tsx`–`v2d.tsx`, some drawing
+  helpers now exported); new scenes in `chapters/aa7N/scenes.tsx`, drawn by three helpers in parallel. All cue phrases
+  checked in narration order.
+- Also committed here: the AA72 v2 rebuild of 11 Dec (script, narration, subtitles, scenes), until now only on the
+  desktop; the parts depend on it. AA72 v2 itself stays unpublished.
+- Files: `new-documents/after-anatta/aa7N-time-series-part-P-*`, `youtube-bonus-aa74.md`–`aa77.md`,
+  `README-aa73-aa77-time-series.md`. Server note: thusness-website `server/TASK-time-series-videos.md`.
