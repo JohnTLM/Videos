@@ -20,7 +20,8 @@ rather than read them in full.
 ## Rules that always apply
 
 - **Videos are built in claude.ai cloud sessions, never on the server.** Send the MP4 to the owner (`SendUserFile`);
-  the owner uploads it to YouTube as Unlisted. No Drive copy of new videos.
+  the owner uploads it to YouTube as Unlisted. **Never ask for the YouTube id:** the server finds the uploads (owner,
+  2026-12-12). No Drive copy of new videos.
 - **The owner approves the script** before anything is drawn.
 - **Save the text files here, never the MP4s:** script, narration, drawings, subtitles, YouTube texts, changed series
   settings, a short README per new video. Push and merge without asking (owner, 2026-10-29).
