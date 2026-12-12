@@ -239,3 +239,12 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   `new-documents/after-anatta/youtube-bonus-aa71.md` (`publish_youtube.py update … --entry 1`); it was already in
   *Bonus Articles*. Unlisted. Status row of `README-aa71-yogacara-and-buddha-nature.md` updated; video on the page
   (thusness-website #1659).
+
+## 2026-12-12 — AA73 (Time, Physics and the Dharma, Part 1) on YouTube (server)
+
+- Found the owner's upload `FCrinqGLV8c` (Unlisted, uploaded 2026-12-12 01:05 UTC, 11:59, 27,744,840 bytes: the same
+  size as the 11:58 send file `aa73-time-physics-dharma-part-1-send.mp4`). Saved its texts as
+  `new-documents/after-anatta/youtube-bonus-aa73.md` (from the task note; the script, drawings and subtitles are still
+  on the desktop branch `claude/aa73-time-part-1`), applied them with `publish_youtube.py update … --entry 1` and added
+  it to *Bonus Articles* (`PLCph_F1_eo6o`). Unlisted. Video on the page `aa-time-1` (thusness-website
+  TASK-aa73-time-part-1-video).
