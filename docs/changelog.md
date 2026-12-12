@@ -268,4 +268,4 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
 - Also committed here: the AA72 v2 rebuild of 11 Dec (script, narration, subtitles, scenes), until now only on the
   desktop; the parts depend on it. AA72 v2 itself stays unpublished.
 - Files: `new-documents/after-anatta/aa7N-time-series-part-P-*`, `youtube-bonus-aa74.md`–`aa77.md`,
-  `README-aa73-aa77-time-series.md`. Server note: thusness-website `server/TASK-time-series-videos.md`.
+  `README-aa73-aa77-time-series.md`. Server note: thusness-website `server/TASK-time-series-part-2-video.md` to `-part-5-video.md`, thusness-website #1820.
