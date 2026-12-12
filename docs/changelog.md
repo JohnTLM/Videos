@@ -276,3 +276,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   server applied `youtube-bonus-aa74.md` entry 1 (title, description ending with the disclaimer, 21 tags). It was
   already in *Bonus Articles* once (no. 73, added from the phone), so it was not added again.
 - The id is now in the texts file's header and in `README-aa73-aa77-time-series.md`.
+
+## 2026-12-13 (SGT): AA75 on YouTube (Time, Physics and the Dharma, Part 3)
+
+- The owner's upload is `ZLB-yxuLm4E` (Unlisted, 2026-12-12 22:53 UTC, 8:40, 27,863,991 bytes, the sent copy). The
+  server applied `youtube-bonus-aa75.md` entry 1 (title, description ending with the disclaimer, 21 tags). It was
+  already in *Bonus Articles* once (no. 76, added from the phone), so it was not added again.
+- The id is now in the texts file's header and in `README-aa73-aa77-time-series.md`.

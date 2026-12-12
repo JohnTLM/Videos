@@ -1,8 +1,8 @@
 # YouTube upload: Time, Physics and the Dharma, Part 3: Time Cannot Be Found (AA75, 2026-12-12)
 
 Bonus article, Part 3 of the five-part *Time, Physics and the Dharma* series. Made on the owner's desktop (720p, 8:39;
-MP4 41,740,264 bytes; a 27 MiB copy sent to the owner). The owner uploads it to YouTube as Unlisted; the server finds
-the upload, applies these texts, adds it to the Bonus Articles playlist and puts the video on the page (`aa-time-3`).
+MP4 41,740,264 bytes; a 27 MiB copy sent to the owner). The owner uploaded it to YouTube as Unlisted (id `ZLB-yxuLm4E`,
+2026-12-12 22:53 UTC); the server applied these texts, it is in the Bonus Articles playlist, and the video is on the page (`aa-time-3`).
 
 Not to be confused with the 24-minute *Time, Physics and the Dharma* (AA72 v2, 24:18).
 
