@@ -27,4 +27,4 @@ Send copies: two-pass x264 to about 27 MiB, audio 64k.
 
 **Status.** Parts 2–5 sent to the owner on 12 Dec 2026 to upload as Unlisted. The server then finds the uploads by
 length and size, applies the texts and puts each video on its page (thusness-website
-`server/TASK-time-series-videos.md`).
+`server/TASK-time-series-part-2-video.md` to `-part-5-video.md`, thusness-website #1820).
