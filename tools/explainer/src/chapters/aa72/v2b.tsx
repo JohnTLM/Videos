@@ -86,7 +86,7 @@ export const PHRASES_B: string[] = [
 
 // ---------------------------------------------------------------- drawings
 /** A watch face whose hands keep moving; ph overrides the time that drives the hands (for slowed clocks). */
-const Clock: React.FC<{ size?: number; c?: string; rate?: number; ph?: number; dashed?: boolean }> =
+export const Clock: React.FC<{ size?: number; c?: string; rate?: number; ph?: number; dashed?: boolean }> =
   ({ size = 160, c = ICE, rate = 1, ph, dashed }) => {
     const { t } = useT();
     const s = (ph ?? t) * 36 * rate;
@@ -127,7 +127,7 @@ const River: React.FC<{ w?: number; h?: number; water?: number; bed?: number }> 
 };
 
 /** Water lines flowing: a small river picture. */
-const Waves: React.FC<{ w?: number; c?: string; speed?: number }> = ({ w = 360, c: col = ICE, speed = 2 }) => {
+export const Waves: React.FC<{ w?: number; c?: string; speed?: number }> = ({ w = 360, c: col = ICE, speed = 2 }) => {
   const { t } = useT();
   return (
     <svg width={w} height={110} viewBox={`0 0 ${w} 110`} style={{ overflow: "visible" }}>
@@ -141,7 +141,7 @@ const Waves: React.FC<{ w?: number; c?: string; speed?: number }> = ({ w = 360, 
 };
 
 /** A stick figure. */
-const Person: React.FC<{ c?: string; size?: number; dashed?: boolean }> = ({ c = VIOLET, size = 110, dashed }) => (
+export const Person: React.FC<{ c?: string; size?: number; dashed?: boolean }> = ({ c = VIOLET, size = 110, dashed }) => (
   <svg width={size * 0.6} height={size} viewBox="-30 -10 60 100" style={{ overflow: "visible", filter: `drop-shadow(0 0 6px ${c})` }}>
     <g stroke={c} strokeWidth={4} fill="none" strokeLinecap="round" strokeDasharray={dashed ? "7 7" : undefined}>
       <circle cx={0} cy={6} r={10} /><path d="M 0 16 L 0 52 M -18 30 L 18 30 M 0 52 L -14 86 M 0 52 L 14 86" />
@@ -150,7 +150,7 @@ const Person: React.FC<{ c?: string; size?: number; dashed?: boolean }> = ({ c =
 );
 
 /** A seated figure, cross-legged. */
-const Sitter: React.FC<{ c?: string }> = ({ c = VIOLET }) => (
+export const Sitter: React.FC<{ c?: string }> = ({ c = VIOLET }) => (
   <svg width={120} height={130} viewBox="-60 -10 120 130" style={{ overflow: "visible", filter: `drop-shadow(0 0 6px ${c})` }}>
     <g stroke={c} strokeWidth={4} fill="none" strokeLinecap="round">
       <circle cx={0} cy={8} r={13} /><path d="M 0 21 L 0 72 M 0 38 L -26 62 L -6 76 M 0 38 L 26 62 L 6 76 M -50 100 Q 0 70 50 100 Q 0 90 -50 100" />
@@ -166,7 +166,7 @@ const Sat: React.FC<{ x: number; y: number }> = ({ x, y }) => (
     <rect x={-14} y={-14} width={28} height={28} rx={4} fill="rgba(228,194,122,0.4)" stroke={GOLD} strokeWidth={3} />
   </g>
 );
-const Orbit: React.FC = () => {
+export const Orbit: React.FC = () => {
   const { t } = useT();
   const a = t * 0.5;
   const sx = Math.cos(a) * 300, sy = Math.sin(a) * 110;
@@ -183,13 +183,13 @@ const Orbit: React.FC = () => {
 };
 
 /** A clock on a bench raised by a step above its twin. */
-const Bench: React.FC = () => (
+export const Bench: React.FC = () => (
   <svg width={160} height={100} viewBox="0 0 160 100" style={{ filter: `drop-shadow(0 0 6px ${ICE})` }}>
     <path d="M 4 94 L 156 94 M 84 94 L 84 60 L 156 60 L 156 94" fill="none" stroke={ICE} strokeWidth={4} />
     <circle cx={42} cy={78} r={13} fill="none" stroke={GOLD} strokeWidth={3} /><circle cx={120} cy={44} r={13} fill="none" stroke={GOLD} strokeWidth={3} />
   </svg>
 );
-const Atoms: React.FC<{ jig?: number; c?: string }> = ({ jig = 0, c = ICE }) => {
+export const Atoms: React.FC<{ jig?: number; c?: string }> = ({ jig = 0, c = ICE }) => {
   const { t } = useT();
   return (
     <svg width={130} height={110} viewBox="0 0 130 110" style={{ filter: `drop-shadow(0 0 6px ${c})`, overflow: "visible" }}>
@@ -200,7 +200,7 @@ const Atoms: React.FC<{ jig?: number; c?: string }> = ({ jig = 0, c = ICE }) => 
 
 /** A head in profile, facing right, drawn as an outline (p 0..1); children sit inside it. */
 const HEAD = "M 110 330 L 110 268 C 50 246 26 190 34 132 C 44 62 104 18 176 18 C 248 18 296 70 296 140 C 296 168 306 186 318 204 L 298 214 L 302 246 C 298 262 280 266 258 264 L 254 330";
-const Head: React.FC<{ p: number; c?: string; s?: number; children?: React.ReactNode }> = ({ p, c: col = VIOLET, s = 1, children }) => (
+export const Head: React.FC<{ p: number; c?: string; s?: number; children?: React.ReactNode }> = ({ p, c: col = VIOLET, s = 1, children }) => (
   <div style={{ position: "relative", width: 340 * s, height: 340 * s }}>
     <svg width={340 * s} height={340 * s} viewBox="0 0 340 340" style={{ overflow: "visible" }}>
       <DrawPath d={HEAD} p={p} color={col} width={4} len={1200} />
@@ -210,7 +210,7 @@ const Head: React.FC<{ p: number; c?: string; s?: number; children?: React.React
 );
 
 /** A warm cross drawn over something (p 0..1). */
-const Cross: React.FC<{ p: number; size?: number }> = ({ p, size = 160 }) => (
+export const Cross: React.FC<{ p: number; size?: number }> = ({ p, size = 160 }) => (
   <svg width={size} height={size} viewBox="0 0 100 100" style={{ overflow: "visible" }}>
     <DrawPath d="M 10 10 L 90 90" p={Math.min(1, p * 2)} color={WARM} width={7} len={115} />
     <DrawPath d="M 90 10 L 10 90" p={Math.max(0, p * 2 - 1)} color={WARM} width={7} len={115} />
@@ -218,20 +218,20 @@ const Cross: React.FC<{ p: number; size?: number }> = ({ p, size = 160 }) => (
 );
 
 /** A drop of blood. */
-const Drop: React.FC<{ c?: string }> = ({ c = ROSE }) => (
+export const Drop: React.FC<{ c?: string }> = ({ c = ROSE }) => (
   <svg width={60} height={80} viewBox="0 0 60 80" style={{ filter: `drop-shadow(0 0 6px ${c})` }}>
     <path d="M 30 6 C 42 28 52 40 52 54 C 52 68 42 76 30 76 C 18 76 8 68 8 54 C 8 40 18 28 30 6 Z" fill={`${c}33`} stroke={c} strokeWidth={4} />
   </svg>
 );
 /** A thought cloud. */
-const Thought: React.FC<{ c?: string; w?: number }> = ({ c = VIOLET, w = 120 }) => (
+export const Thought: React.FC<{ c?: string; w?: number }> = ({ c = VIOLET, w = 120 }) => (
   <svg width={w} height={w * 0.75} viewBox="0 0 160 120" style={{ filter: `drop-shadow(0 0 6px ${c})` }}>
     <path d="M40 70 Q15 70 18 50 Q20 28 45 32 Q55 10 82 16 Q105 4 120 26 Q148 28 142 54 Q146 78 118 78 Q100 92 78 80 Q58 90 40 70 Z" fill={`${c}22`} stroke={c} strokeWidth={4} />
     <circle cx={34} cy={96} r={8} fill="none" stroke={c} strokeWidth={3} />
   </svg>
 );
 /** A cup. */
-const Cup: React.FC<{ broken?: boolean }> = ({ broken }) => (
+export const Cup: React.FC<{ broken?: boolean }> = ({ broken }) => (
   <svg width={70} height={60} viewBox="0 0 70 60" style={{ overflow: "visible", filter: `drop-shadow(0 0 6px ${ICE})` }}>
     {broken
       ? <g stroke={ICE} strokeWidth={4} fill="none" strokeLinecap="round"><path d="M 2 56 L 18 44 L 26 56 M 34 56 L 42 40 L 52 56 M 58 56 L 68 48" /></g>
@@ -239,7 +239,7 @@ const Cup: React.FC<{ broken?: boolean }> = ({ broken }) => (
   </svg>
 );
 /** An eye. */
-const Eye: React.FC<{ c?: string }> = ({ c = ICE }) => (
+export const Eye: React.FC<{ c?: string }> = ({ c = ICE }) => (
   <svg width={110} height={60} viewBox="0 0 110 60" style={{ filter: `drop-shadow(0 0 6px ${c})` }}>
     <path d="M 5 30 Q 55 -10 105 30 Q 55 70 5 30 Z" fill={`${c}18`} stroke={c} strokeWidth={4} />
     <circle cx={55} cy={30} r={12} fill={c} />
@@ -268,7 +268,7 @@ const SpaceGrid: React.FC = () => (
 );
 
 /** A spacetime grid in perspective that ripples (stretching and compressing). */
-const Grid: React.FC<{ bend?: number; c?: string }> = ({ bend = 0, c = ICE }) => {
+export const Grid: React.FC<{ bend?: number; c?: string }> = ({ bend = 0, c = ICE }) => {
   const n = 12, W2 = 900, H2 = 380;
   const pt = (i: number, j: number) => {
     const u = i / n - 0.5, v = j / n - 0.5;
