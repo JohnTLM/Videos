@@ -289,3 +289,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
 - Found the owner's upload `fK9rNupCqvM` (Unlisted, 8:31, 27,934,552 bytes, 2026-12-12 22:52 UTC) and applied the texts
   from `youtube-bonus-aa76.md` (entry 1). It was already in *Bonus Articles* (no. 75), so no playlist add. Id recorded
   in the texts file header and `README-aa73-aa77-time-series.md`.
+
+## 2026-12-13: AA77 (Time series Part 5) on YouTube (server)
+
+- Found the owner's upload `WmRmCUq7rC8` (Unlisted, 6:55, 27,947,453 bytes, 414.6 s, 2026-12-12 22:52 UTC; Studio
+  title "13 December 2026") and applied the texts from `youtube-bonus-aa77.md` (entry 1): title, description ending
+  with the disclaimer, 21 tags. It was already in *Bonus Articles* (no. 74), so no playlist add. Id recorded in the
+  texts file header and `README-aa73-aa77-time-series.md`.
