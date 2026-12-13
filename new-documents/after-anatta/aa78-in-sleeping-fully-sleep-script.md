@@ -5,10 +5,10 @@ title: "In Sleeping, Fully Sleep"
 series: "After Anatta · Questions"
 source: companion to AA18 (The Lamp That Does Not Light Itself). EBooks Bonus Articles/the-lamp-that-does-not-light-itself (sections "Keeping the lamp lit day and night", "Not maintenance", "In sleeping, fully sleep"); dogen-firewood-and-ash; total-exertion-huayan; one-flame-lights-another ("Dōgen Against the Senika View"). New items the owner approved on 2026-12-13: Dōgen's Muchū Setsumu, Huayan time in one instant, Zongmi as the contrast.
 source_words: 3400
-script_words: 1688
+script_words: 2158
 intro: yes
 voice: male
-status: draft for the owner's approval
+status: approved by the owner 2026-12-13 ("Generate the video"; new article points added at his yes)
 ---
 
 # In Sleeping, Fully Sleep
@@ -33,6 +33,12 @@ So the aim is the same insight. The danger is only that the practice slides into
 
 The question is how recognition comes about. By keeping something going. Or by seeing something through.
 
+Some teachings go a step further. They say awareness is empty, yet they still try to maintain its light. Is that logical at all? If the light is empty, there is no essence in it to keep.
+
+If there is an undergoing, continually changing state, ask: is each gradation of the light the same light? Bright in waking. Thin in drowsiness. Subtle in falling asleep. If it is the same light, it never changes, and it is not what is met. If each is different, there is no one light to keep unbroken.
+
+And why can't the absence of knowing be an empty condition, as an appearing? When nothing arises, that is not the light failing. Absence is as empty as clarity.
+
 Now Dōgen.
 
 In the Genjōkōan, Dōgen looks at firewood. Firewood becomes ash, and ash cannot turn back into firewood. But, he says, do not think of ash as after and firewood as before.
@@ -48,6 +54,12 @@ Then nothing has to carry awareness across. There is no thread through the night
 Dōgen's two phrases fit Nāgārjuna's two denials. Cut off from before and after: nothing permanent travels from the wood into the ash. With a before and an after: the ash really does come from the wood. It is not cut off.
 
 So it is with the one who sleeps. Nothing travels through the night, carrying a light. And the one who wakes really does come from the one who lay down. She keeps her promises. She knows her friends. Neither carried, nor cut.
+
+I put it once in a few lines.
+
+Summer is summer, winter is winter. Summer comes and summer goes. Summer comes and spring goes. Summer goes and autumn comes. Which comes first, and which comes later?
+
+The continuity and sequence of before and after are merely designated conventionally. Do they exist, or not exist? The seasons turn reliably. But look for the before inside summer, and it is not found. Neither existing from its own side, nor nothing.
 
 Dōgen takes the same image to its end, in a short essay called Shōji, Birth and Death.
 
@@ -66,6 +78,10 @@ Dōgen says this is not the Buddha's teaching. To hold that the mind is permanen
 Look at awareness twenty-four seven in that light. The body falls asleep. The world goes dark. But a mind is supposed to stay lit, watching. That is the Senika view in miniature. Rehearsed every night.
 
 Under it, often, is a fear. The fear that a gap means ending. But only a thing that was there from its own side can be threatened by a gap.
+
+There is fear in letting go. Why? Because letting go still assumes something there to lose. There is no fear in emptiness. Why? For this is understood all along: there is this formation, as never was there any essence.
+
+When the absence is tasted, a new and complete dimension of understanding and tasting opens up fully. Is that annihilation? No. Annihilation needs something that was there from its own side, and then was cut off. What is tasted is the absence of essence, not the absence of appearing.
 
 Dōgen has one more word for us, and it is about dreams.
 
@@ -113,9 +129,17 @@ So here is where Dōgen, Huayan and the Middle Way meet.
 
 No thread runs through the night. Each instant is complete. Each is complete as its dependence. Nothing is carried, and nothing is cut.
 
+Can you see continuity without a carrier, and without any cut? We wanted to say a ground is needed to provide the linkage. Tsongkhapa gave no ground. He provided the mere I instead, the person merely designated, and replaced substance with convention. A great step.
+
+Take it once more. The mere I is itself conventional. So the linkage rests on conventions functioning. With or without the mere I, as long as the conventional framework functions, there is continuity. That is his own move, followed to its end.
+
 And so there is nothing to maintain. To maintain awareness, there must be two. An awareness, and someone keeping it up. However fine the effort, it sets a keeper beside what is kept. The very split that anatta saw through.
 
 Recognition is complete only when the habit of seeing inherently is unbound. Then nothing needs to be held up. The ease is the fruit of the seeing. Not a technique laid on top of it.
+
+That is why I say true natural spontaneity can only come from the right view and understanding. We do not say the view is one thing and the path another, yet the result can come from a deviated view. When we let go of essence, we can see what lack of essence is capable of, without maintenance, and without effort.
+
+So the practice is to replace the habitual view, and experience the taste. By taste I mean the direct experience of what the view reveals, in ordinary moments. Not a special state. Nothing to keep.
 
 And a caution, from experience. Many have suffered enormous sleeplessness and energy imbalances from practices that try to stay aware through sleep. They have to be guided by a qualified master. For the insights of anatta and emptiness, they are not necessary. If sleeplessness goes on, see a doctor as well.
 
