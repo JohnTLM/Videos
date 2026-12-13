@@ -25,6 +25,7 @@ rather than read them in full.
 - **The owner approves the script** before anything is drawn.
 - **Save the text files here, never the MP4s:** script, narration, drawings, subtitles, YouTube texts, changed series
   settings, a short README per new video. Push and merge without asking (owner, 2026-10-29).
+- **Whole-site publish (owner, 2026-12-13: "the whole site must be updated as an eco system and all parts are updated...not here and there").** Every article or video that goes live updates every part of the site together: follow thusness-website [`docs/publish-checklist.md`](https://github.com/JohnTLM/thusness-website/blob/main/docs/publish-checklist.md) (page, links in, glossary, Listen, Ask, notice board, New list and its strip, feed and Tools glow, video box, Drive and `Ebooks for readers`, rebuild), and copy it into the task note. For a video: the page's video box, the notice card and New row ("with a N-minute video").
 - **Every YouTube description ends with the owner's disclaimer** (owner, 2026-11-08): "All views and understanding
   here are my own, from my practice and contemplation. I do not represent any tradition, school or teacher. Where I
   report what a tradition holds, I try to report it fairly; where I part from it, I say so."
