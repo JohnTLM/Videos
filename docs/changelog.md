@@ -296,3 +296,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   title "13 December 2026") and applied the texts from `youtube-bonus-aa77.md` (entry 1): title, description ending
   with the disclaimer, 21 tags. It was already in *Bonus Articles* (no. 74), so no playlist add. Id recorded in the
   texts file header and `README-aa73-aa77-time-series.md`.
+
+## 2026-12-13: AA78 on YouTube (server)
+
+- *In Sleeping, Fully Sleep* (AA78) is on YouTube: `Ssn8JdmP5dw` (Unlisted, 13:49, *Bonus Articles* playlist, which the
+  phone had already added it to). The server applied entry 1 of `youtube-after-anatta-aa78.md` (title, description
+  ending with the disclaimer, 28 tags) and recorded the id in that file and in the AA78 README. Note:
+  thusness-website `server/done/TASK-aa78-in-sleeping-fully-sleep-video.md`.

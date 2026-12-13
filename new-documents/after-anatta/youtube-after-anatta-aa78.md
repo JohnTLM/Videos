@@ -1,5 +1,7 @@
 # YouTube upload: In Sleeping, Fully Sleep (AA78, 2026-12-13)
 
+**On YouTube:** [`Ssn8JdmP5dw`](https://youtu.be/Ssn8JdmP5dw), uploaded 13 Dec 2026 (Unlisted, 13:49, *Bonus Articles* playlist `PLCph_F1_eo6o`). The server applied entry 1 below on 13 Dec 2026.
+
 The companion to AA18 (*The Lamp That Does Not Light Itself*) on "awareness 24/7", with Dōgen and Huayan, and the
 owner's points from the article *In Sleeping, Fully Sleep* (EBooks `Bonus Articles/in-sleeping-fully-sleep`). Made in a
 cloud session and sent to the owner, who uploads it to YouTube as **Unlisted**, like the other After Anatta videos. The
