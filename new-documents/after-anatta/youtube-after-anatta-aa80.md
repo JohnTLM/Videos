@@ -1,8 +1,8 @@
-# YouTube upload: What Elaborations Are (AA80, 2026-12-14)
+# YouTube upload: What Elaborations (Prapañca) Are (AA80, 2026-12-14)
 
 Made in a cloud session and sent to the owner, who uploads it to YouTube as **Unlisted**, like the other After Anatta
 videos. The server then puts these texts on the upload and adds it to the *Bonus Articles* playlist (`PLCph_F1_eo6o`).
-The video goes with the article *What Elaborations Are* (EBooks `Bonus Articles/what-elaborations-are`), on the site as
+The video goes with the article *What Elaborations (Prapañca) Are* (EBooks `Bonus Articles/what-elaborations-are`), on the site as
 https://atr-passerby.com/what-elaborations-are/.
 
 Tags shared by every video (the block below adds its own at the front):
@@ -10,11 +10,11 @@ Tags shared by every video (the block below adds its own at the front):
 
 ---
 
-## 1. What Elaborations Are (AA80, about 13:10)
+## 1. What Elaborations (Prapañca) Are (AA80, about 13:10)
 
 ### Title
 
-What Elaborations Are: Six Questions on Freedom from Elaboration | After Anatta
+What Elaborations (Prapañca) Are: Six Questions on Freedom from Elaboration | After Anatta
 
 ### Description
 
@@ -37,7 +37,7 @@ These questions came up for years in the Awakening to Reality discussions on Fac
 11:16 6. What is left, and can it be described?
 12:29 The thought the threads could not finish
 
-Companion to: What Elaborations Are, https://atr-passerby.com/what-elaborations-are/
+Companion to: What Elaborations (Prapañca) Are, https://atr-passerby.com/what-elaborations-are/
 
 All views and understanding here are my own, from my practice and contemplation. I do not represent any tradition, school or teacher. Where I report what a tradition holds, I try to report it fairly; where I part from it, I say so.
 

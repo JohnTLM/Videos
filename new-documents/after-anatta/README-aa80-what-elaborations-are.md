@@ -1,6 +1,6 @@
-# AA80: What Elaborations Are
+# AA80: What Elaborations (Prapañca) Are
 
-The video for the article *What Elaborations Are* (EBooks `Bonus Articles/what-elaborations-are`), six questions from
+The video for the article *What Elaborations (Prapañca) Are* (EBooks `Bonus Articles/what-elaborations-are`), six questions from
 the Awakening to Reality Facebook threads, completed. The owner asked for it on 2026-12-14 ("And do a video for it").
 
 - Script: `aa80-what-elaborations-are-script.md`, approved 2026-12-14 ("Yes go ahead").
@@ -14,3 +14,5 @@ the Awakening to Reality Facebook threads, completed. The owner asked for it on 
 - Built 2026-12-14 in a cloud session: `aa80-what-elaborations-are.mp4`, **13:10** (790.3 s), **115,519,394 bytes**,
   1080p. Sent to the owner to upload (Unlisted).
 - The article on the site: https://atr-passerby.com/what-elaborations-are/ (`aa-elaborations`).
+- 2026-12-14: at the owner's word, the title became *What Elaborations (Prapañca) Are* (article, page, YouTube
+  title). The video's own title card still reads "What Elaborations Are"; the spoken narration already says prapañca.
