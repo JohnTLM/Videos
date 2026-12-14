@@ -303,3 +303,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   phone had already added it to). The server applied entry 1 of `youtube-after-anatta-aa78.md` (title, description
   ending with the disclaimer, 28 tags) and recorded the id in that file and in the AA78 README. Note:
   thusness-website `server/done/TASK-aa78-in-sleeping-fully-sleep-video.md`.
+
+## 2026-12-14 (server): AA80 on YouTube
+
+- *What Elaborations (Prapañca) Are* (AA80) is on YouTube: `iATWBHvsVto` (Unlisted, 13:11, 115,519,394 bytes, the
+  built file; *Bonus Articles* playlist, added by the server at the end). The server applied entry 1 of
+  `youtube-after-anatta-aa80.md` (title, description ending with the disclaimer, 28 tags) and recorded the id in that
+  file and in the AA80 README. Note: thusness-website `server/done/TASK-aa80-what-elaborations-are-video.md`.

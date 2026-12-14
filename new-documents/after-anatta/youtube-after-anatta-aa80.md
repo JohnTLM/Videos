@@ -1,5 +1,7 @@
 # YouTube upload: What Elaborations (Prapañca) Are (AA80, 2026-12-14)
 
+**On YouTube:** [`iATWBHvsVto`](https://youtu.be/iATWBHvsVto), uploaded 14 Dec 2026 (Unlisted, 13:11, *Bonus Articles* playlist `PLCph_F1_eo6o`). The server applied entry 1 below on 14 Dec 2026.
+
 Made in a cloud session and sent to the owner, who uploads it to YouTube as **Unlisted**, like the other After Anatta
 videos. The server then puts these texts on the upload and adds it to the *Bonus Articles* playlist (`PLCph_F1_eo6o`).
 The video goes with the article *What Elaborations (Prapañca) Are* (EBooks `Bonus Articles/what-elaborations-are`), on the site as
