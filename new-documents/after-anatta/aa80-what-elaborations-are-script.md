@@ -8,7 +8,7 @@ source_words: 11200
 script_words: 2064
 intro: yes
 voice: male
-status: draft for the owner's approval
+status: approved by the owner 2026-12-14 ("Yes go ahead")
 ---
 
 # What Elaborations Are
