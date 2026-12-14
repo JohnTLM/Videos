@@ -16,3 +16,4 @@ the Awakening to Reality Facebook threads, completed. The owner asked for it on 
 - The article on the site: https://atr-passerby.com/what-elaborations-are/ (`aa-elaborations`).
 - 2026-12-14: at the owner's word, the title became *What Elaborations (Prapañca) Are* (article, page, YouTube
   title). The video's own title card still reads "What Elaborations Are"; the spoken narration already says prapañca.
+- **On YouTube, 14 Dec 2026:** [`iATWBHvsVto`](https://youtu.be/iATWBHvsVto) (Unlisted, 13:11, 115,519,394 bytes as built, *Bonus Articles* playlist). Texts from `youtube-after-anatta-aa80.md` applied by the server; on the page https://atr-passerby.com/what-elaborations-are/ (*What Elaborations (Prapañca) Are*).
