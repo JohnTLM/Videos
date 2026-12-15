@@ -8,7 +8,7 @@ source_words: 2329
 script_words: 1696
 intro: yes
 voice: male
-status: draft for the owner's approval
+status: approved by the owner 2026-12-15 ("Yes, generate the video")
 ---
 
 # Why Nāgārjuna Freezes the Modern Mind
