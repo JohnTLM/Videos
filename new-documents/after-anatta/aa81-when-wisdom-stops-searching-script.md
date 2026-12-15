@@ -8,7 +8,7 @@ source_words: 6300
 script_words: 2165
 intro: yes
 voice: male
-status: draft, for the owner's approval
+status: approved by the owner 2026-12-15 ("Yes go ahead")
 ---
 
 # When Wisdom Stops Searching

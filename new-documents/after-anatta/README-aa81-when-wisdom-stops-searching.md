@@ -15,3 +15,5 @@ itself is still a first-cut draft, not on the site.
   for the listener, the mirror under dust (struck), the ladder of candidates ending in "the searching itself", the cup
   that still holds tea, Huineng's lamp and its light, a drawing on water. Subtitles `aa81-when-wisdom-stops-searching.srt`.
 - YouTube texts: `youtube-after-anatta-aa81.md` (for later, when the owner says to publish).
+- Built 2026-12-15 in a cloud session: `aa81-when-wisdom-stops-searching.mp4`, **14:09** (849.2 s), **116107619 bytes**,
+  1080p, 249 subtitle cues. Sent to the owner. Not uploaded; not published.
