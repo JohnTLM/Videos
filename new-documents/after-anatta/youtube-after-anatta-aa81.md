@@ -1,6 +1,6 @@
 # YouTube upload: When Wisdom Stops Searching (AA81, 2026-12-15)
 
-**Not published yet.** The owner asked for the video "but don't publish yet" (2026-12-15). No server task note has been
+**Not published yet.** The owner asked for the video "but don't publish yet" (2026-12-15) and uploaded it to YouTube (Unlisted) the same day, again "don't publish yet". No server task note has been
 written. When the owner says to publish, he uploads it to YouTube as **Unlisted**, like the other After Anatta videos.
 The server then puts these texts on the upload and adds it to the *Bonus Articles* playlist (`PLCph_F1_eo6o`).
 The video goes with the article *When Wisdom Stops Searching* (EBooks `Bonus Articles/when-wisdom-stops-searching`),
