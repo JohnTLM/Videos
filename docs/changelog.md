@@ -317,3 +317,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   built file) found; texts from `youtube-after-anatta-aa82.md` entry 1 applied (title, description, 24 tags), kept
   Unlisted. Already in `PLPlnPvDUj6mE` (now titled *Post Anatta Insights*) and *Bonus Articles* from the phone, so not
   added again. Id recorded in the AA82 README and YouTube texts file; site: thusness-website `server/TASK-freeze-video.md`.
+
+## 2026-12-15: AA81 When Wisdom Stops Searching published (server)
+
+- Owner's "Publish" (thusness-website `TASK-when-wisdom-stops-searching`). Found the upload: `XNyO3vSjqzs`
+  (Unlisted, uploaded 15 Dec 04:52 UTC, 14:10, 116,107,619 bytes, the only match). Applied entry 1 of
+  `youtube-after-anatta-aa81.md` (title, description ending with the disclaimer, 33 tags after a second send). It was
+  already in *Bonus Articles* `PLCph_F1_eo6o`, so not added again. Id recorded in the texts file and the AA81 README.
