@@ -310,3 +310,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   built file; *Bonus Articles* playlist, added by the server at the end). The server applied entry 1 of
   `youtube-after-anatta-aa80.md` (title, description ending with the disclaimer, 28 tags) and recorded the id in that
   file and in the AA80 README. Note: thusness-website `server/done/TASK-aa80-what-elaborations-are-video.md`.
+
+## 2026-12-15 — AA82 on YouTube (server)
+
+- *Why Nāgārjuna Freezes the Modern Mind* (AA82): the owner's upload `nzHMGAUjQ2Q` (10:41, 94,926,606 bytes, exactly the
+  built file) found; texts from `youtube-after-anatta-aa82.md` entry 1 applied (title, description, 24 tags), kept
+  Unlisted. Already in `PLPlnPvDUj6mE` (now titled *Post Anatta Insights*) and *Bonus Articles* from the phone, so not
+  added again. Id recorded in the AA82 README and YouTube texts file; site: thusness-website `server/TASK-freeze-video.md`.
