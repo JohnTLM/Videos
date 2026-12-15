@@ -13,3 +13,4 @@ The owner asked for it on 2026-12-15 ("Yes do a video").
 - YouTube texts: `youtube-after-anatta-aa82.md` (playlist *Logic After Anatta*).
 - Built 2026-12-15 in a cloud session: `aa82-why-nagarjuna-freezes.mp4`, **10:41** (640.9 s), **94926606 bytes**, 1080p, 191 subtitle cues.
   Sent to the owner to upload (Unlisted). Server note: thusness-website `server/TASK-freeze-video.md`.
+- **On YouTube, 15 Dec 2026:** [`nzHMGAUjQ2Q`](https://youtu.be/nzHMGAUjQ2Q) (Unlisted, 10:41, 94,926,606 bytes as built; in playlists `PLPlnPvDUj6mE`, now titled *Post Anatta Insights*, and *Bonus Articles*, both added from the owner's phone). Texts from `youtube-after-anatta-aa82.md` applied by the server; on the page https://atr-passerby.com/why-nagarjuna-freezes-the-modern-mind/.

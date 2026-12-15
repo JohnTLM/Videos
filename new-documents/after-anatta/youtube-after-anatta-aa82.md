@@ -1,5 +1,7 @@
 # YouTube upload: Why Nāgārjuna Freezes the Modern Mind (AA82, 2026-12-15)
 
+**On YouTube:** [`nzHMGAUjQ2Q`](https://youtu.be/nzHMGAUjQ2Q), uploaded 15 Dec 2026 (Unlisted, 10:41, playlist `PLPlnPvDUj6mE` *Post Anatta Insights*, formerly *Logic After Anatta*, and *Bonus Articles* `PLCph_F1_eo6o`). The server applied entry 1 below on 15 Dec 2026.
+
 The owner uploads it to YouTube as **Unlisted**, like the other After Anatta videos. The server finds the upload, puts
 these texts on it, adds it to the *Logic After Anatta* playlist (`PLPlnPvDUj6mE`) and puts it in the video box of the
 page `#aa-freeze` (atr-passerby.com/why-nagarjuna-freezes-the-modern-mind/).
