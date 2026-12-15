@@ -17,3 +17,6 @@ itself is still a first-cut draft, not on the site.
 - YouTube texts: `youtube-after-anatta-aa81.md` (for later, when the owner says to publish).
 - Built 2026-12-15 in a cloud session: `aa81-when-wisdom-stops-searching.mp4`, **14:09** (849.2 s), **116107619 bytes**,
   1080p, 249 subtitle cues. Sent to the owner. Not uploaded; not published.
+- **Uploaded to YouTube by the owner, 15 Dec 2026** (Unlisted). Owner: "Uploaded to YouTube but don't publish yet".
+  Still not published: no server task note, no YouTube texts applied, no website page or video box. When the owner
+  says to publish, write the task note (whole-site publish checklist) with the article.
