@@ -324,3 +324,10 @@ Dated entries for work outside `audiobook/` (that has its own `audiobook/CHANGEL
   (Unlisted, uploaded 15 Dec 04:52 UTC, 14:10, 116,107,619 bytes, the only match). Applied entry 1 of
   `youtube-after-anatta-aa81.md` (title, description ending with the disclaimer, 33 tags after a second send). It was
   already in *Bonus Articles* `PLCph_F1_eo6o`, so not added again. Id recorded in the texts file and the AA81 README.
+
+## 2026-12-17: EP105, The Five Core Logics of the MMK
+
+Owner: "Make a video for it", then "Approved and build the video". Built in the cloud: 1,941 words, 11:57,
+104,401,740 bytes; drawings `AE105.tsx`; texts in `new-documents/five-core-logics-of-the-mmk/`. `anatta` added to the
+anatta-to-emptiness pronunciation map. MP4 sent to the owner to upload (Unlisted). Server note: thusness-website
+`server/TASK-five-core-logics-video.md` (draft until the owner says it is uploaded).
