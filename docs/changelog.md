@@ -331,3 +331,10 @@ Owner: "Make a video for it", then "Approved and build the video". Built in the 
 104,401,740 bytes; drawings `AE105.tsx`; texts in `new-documents/five-core-logics-of-the-mmk/`. `anatta` added to the
 anatta-to-emptiness pronunciation map. MP4 sent to the owner to upload (Unlisted). Server note: thusness-website
 `server/TASK-five-core-logics-video.md` (draft until the owner says it is uploaded).
+
+## 2026-12-17: EP105 version 2, three answers added
+
+Owner: "Approved and rebuild the video". Three spoken passages from the article's added answers: remembering red and
+the camera, the timeless Witness near the speed of light, and two respects (not one contradiction). Three new
+drawings in `AE105.tsx`; `Tsongkhapa` added to the series pronunciation map. Video 13:37 (816.8 s), 117,330,903
+bytes, sent to the owner to replace the first upload. YouTube chapter times updated.

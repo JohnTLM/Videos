@@ -72,6 +72,19 @@ export const PHRASES = [
   "But an eye does not see itself, and a knife does not cut itself", "Red is seen, clear and bright, on its own conditions",
   "The eye, the light and the colour are enough", "is a later naming of that seeing", "It is not a second lamp behind it",
   "This does not deny clarity", "Seeing is vivid", "What falls is a knower standing behind the seeing",
+  // memory and camera (added answer)
+  "Then how do I remember that I saw red, and not just red", "The memory of red arises from the seeing of red",
+  "So it comes as red that was seen", "I saw is named on that memory, as the doer is named with the deed",
+  "Nothing had to watch the seeing while it happened", "And how is seeing different from a camera",
+  "A camera records red, and nothing there sees", "Where red is seen, the seeing is already clear",
+  "That clarity is what seeing is", "It is not something it gets from a lamp",
+  // timeless Witness (added answer)
+  "Physics shows the same from another side", "Near the speed of light, time slows", "Clocks slow",
+  "And thoughts slow with them, and no one inside notices any drag",
+  "One could say a timeless Witness simply watches the slowed frames", "Does its knowing change as the frames change",
+  "If not, it cannot know this frame rather than the last", "It knows nothing in particular",
+  "If it does change, it moves in time with the frames, and slows when they slow", "That is not a timeless Witness",
+  "It is knowing that runs with its conditions, like everything else",
   // logic 5
   "Then the opponent loses patience", "nothing arises or ceases", "There is no path, no practice, no Buddha",
   "This is the fifth logic", "It is what the first four leave standing",
@@ -92,6 +105,13 @@ export const PHRASES = [
   "And its negation puts nothing in place of what it removes", "For years I negated a great deal",
   "Not this, not that", "What was left seemed beyond every question", "It was in fact the one thing I had never looked for",
   "Beyond words means there is nothing further to grasp", "Not something words fail to reach",
+  // two respects (added answer)
+  "Some modern readers say the MMK does break logic, at its limit",
+  "The ultimate cannot be expressed, they say, yet in saying so we have expressed it", "A true contradiction",
+  "answers with a missing qualifier", "The ultimate cannot be found as a thing standing on its own",
+  "That does not mean nothing true can be said of it", "Things have no nature of their own",
+  "That absence is called emptiness", "and emptiness too is only named, in dependence on what is empty",
+  "Two respects", "Not one contradiction",
   // dismissing
   "People put the MMK aside for many reasons", "It is only analysis, and experience is what counts", "It is illogical",
   "It is kindergarten logic", "It is too hard", "I also think each is a serious mistake",
@@ -650,6 +670,110 @@ const LampScene: React.FC = () => {
   );
 };
 
+const Camera: React.FC<{ p: number }> = ({ p }) => (
+  <svg width={260} height={180} viewBox="0 0 260 180" style={{ overflow: "visible" }}>
+    <g opacity={p}>
+      <rect x={20} y={40} width={220} height={130} rx={18} fill="rgba(10,12,30,0.8)" stroke={DIM} strokeWidth={5} />
+      <rect x={70} y={18} width={70} height={30} rx={8} fill="none" stroke={DIM} strokeWidth={5} />
+      <circle cx={130} cy={105} r={44} fill="none" stroke={DIM} strokeWidth={5} />
+      <circle cx={130} cy={105} r={22} fill="rgba(225,45,45,0.7)" />
+    </g>
+  </svg>
+);
+const MemoryScene: React.FC = () => {
+  const { t } = useT();
+  const c = useCue();
+  const cam = ramp(t, c("And how is seeing different from a camera"), 0.6);
+  return (
+    <AbsoluteFill>
+      <At x={960} y={130} o={ramp(t, c("Then how do I remember that I saw red, and not just red"), 0.5) * (1 - cam)}>
+        <Wd c={GOLD} s={40} serif>How do I remember that I saw red?</Wd>
+      </At>
+      <At x={960} y={380} o={ramp(t, c("The memory of red arises from the seeing of red"), 0.5) * (1 - cam)}>
+        <div style={{ display: "flex", alignItems: "center", gap: 40 }}>
+          <div style={{ textAlign: "center" }}>
+            <div style={{ width: 240, height: 140, borderRadius: 20, background: "rgba(225,45,45,0.85)", boxShadow: "0 0 50px rgba(230,70,70,0.7)" }} />
+            <div style={{ marginTop: 14 }}><Wd c={CHALK} s={26}>seeing red</Wd></div>
+          </div>
+          <svg width={140} height={40}><DrawPath d="M10 20 L130 20 M112 8 L130 20 L112 32" p={ramp(t, c("The memory of red arises from the seeing of red") + 0.6, 0.8)} color={CHALK} width={4} len={180} /></svg>
+          <div style={{ opacity: ramp(t, c("So it comes as red that was seen"), 0.5), textAlign: "center" }}>
+            <div style={{ width: 240, height: 140, borderRadius: 20, background: "rgba(225,45,45,0.4)", border: `3px dashed ${CHALK}` }} />
+            <div style={{ marginTop: 14 }}><Wd c={CHALK} s={26}>memory: red that was seen</Wd></div>
+          </div>
+        </div>
+      </At>
+      <Items items={[
+        ["I saw is named on that memory, as the doer is named with the deed", 960, 600, <K c={TEAL} s={28}>"I saw": named on the memory, as the doer with the deed</K>, { until: "And how is seeing different from a camera" }],
+        ["Nothing had to watch the seeing while it happened", 960, 710, <SK c={WARM} s={28} strikeAt={c("Nothing had to watch the seeing while it happened") + 1.4}>a watcher of the seeing</SK>, { until: "And how is seeing different from a camera" }],
+      ]} />
+      <At x={960} y={130} o={cam}><Wd c={GOLD} s={40} serif>And a camera?</Wd></At>
+      <Items items={[
+        ["A camera records red, and nothing there sees", 560, 400, <div style={{ textAlign: "center" }}><Camera p={1} /><div style={{ marginTop: 14 }}><Wd c={DIM} s={26}>records red; nothing sees</Wd></div></div>],
+        ["Where red is seen, the seeing is already clear", 1360, 400, <div style={{ textAlign: "center" }}><div style={{ width: 260, height: 150, borderRadius: 20, background: "rgba(225,45,45,0.9)", boxShadow: "0 0 70px rgba(235,80,80,0.9)" }} /><div style={{ marginTop: 14 }}><Wd c={CHALK} s={26}>red seen: already clear</Wd></div></div>],
+        ["That clarity is what seeing is", 960, 640, <Wd c={GOLD} s={36} serif>That clarity is what seeing is.</Wd>],
+        ["It is not something it gets from a lamp", 960, 740, <SK c={DIM} s={26} strikeAt={c("It is not something it gets from a lamp") + 1.2}>clarity lent by a lamp</SK>],
+      ]} />
+    </AbsoluteFill>
+  );
+};
+
+const Frames: React.FC<{ t: number; speed: number }> = ({ t, speed }) => {
+  const x = (t * 90 * speed) % 200;
+  return (
+    <svg width={1000} height={150} viewBox="0 0 1000 150" style={{ overflow: "hidden" }}>
+      {Array.from({ length: 7 }).map((_, i) => (
+        <rect key={i} x={i * 200 - x - 100} y={20} width={170} height={110} rx={10} fill="rgba(140,180,220,0.12)" stroke={ICE} strokeWidth={4} />
+      ))}
+    </svg>
+  );
+};
+const WitnessScene: React.FC = () => {
+  const { t } = useT();
+  const c = useCue();
+  const ask = ramp(t, c("Does its knowing change as the frames change"), 0.6);
+  const slow = 1 - 0.8 * ramp(t, c("Near the speed of light, time slows"), 2);
+  return (
+    <AbsoluteFill>
+      <At x={960} y={120} o={ramp(t, c("Physics shows the same from another side"), 0.5) * (1 - ask)}><Wd c={GOLD} s={40} serif>Near the speed of light, time slows</Wd></At>
+      <At x={960} y={300} o={ramp(t, c("Near the speed of light, time slows"), 0.5) * (1 - ask)}><Frames t={t} speed={slow} /></At>
+      <Items items={[
+        ["Clocks slow", 640, 460, <K c={ICE} s={28}>clocks slow</K>, { until: "Does its knowing change as the frames change" }],
+        ["And thoughts slow with them, and no one inside notices any drag", 1280, 460, <K c={ICE} s={28}>thoughts slow too: no drag is noticed</K>, { until: "Does its knowing change as the frames change" }],
+        ["One could say a timeless Witness simply watches the slowed frames", 960, 620, <Wd c={WARM} s={30}>"a timeless Witness simply watches the slowed frames"</Wd>, { until: "Does its knowing change as the frames change" }],
+      ]} />
+      <At x={960} y={130} o={ask}><Wd c={GOLD} s={40} serif>Does its knowing change as the frames change?</Wd></At>
+      <Items items={[
+        ["If not, it cannot know this frame rather than the last", 560, 360, <Box c={DIM} w={640} ts={30} title="No" sub="it cannot know this frame rather than the last" />],
+        ["It knows nothing in particular", 560, 520, <Wd c={DIM} s={26}>it knows nothing in particular</Wd>],
+        ["If it does change, it moves in time with the frames, and slows when they slow", 1360, 360, <Box c={ICE} w={640} ts={30} title="Yes" sub="it moves in time with the frames, and slows with them" />],
+        ["That is not a timeless Witness", 960, 650, <SK c={WARM} s={30} strikeAt={c("That is not a timeless Witness") + 0.8}>a timeless Witness</SK>],
+        ["It is knowing that runs with its conditions, like everything else", 960, 760, <Wd c={GREEN} s={32} serif>knowing that runs with its conditions, like everything else</Wd>],
+      ]} />
+    </AbsoluteFill>
+  );
+};
+
+const RespectsScene: React.FC = () => {
+  const { t } = useT();
+  const c = useCue();
+  const two = ramp(t, c("answers with a missing qualifier"), 0.6);
+  return (
+    <AbsoluteFill>
+      <At x={960} y={130} o={ramp(t, c("Some modern readers say the MMK does break logic, at its limit"), 0.5)}><Wd c={GOLD} s={40} serif>Does it break logic at its limit?</Wd></At>
+      <Items items={[
+        ["The ultimate cannot be expressed, they say, yet in saying so we have expressed it", 960, 300, <Wd c={CHALK} s={32}>"The ultimate cannot be expressed" — and we just expressed it</Wd>, { until: "answers with a missing qualifier" }],
+        ["A true contradiction", 960, 440, <SK c={WARM} s={32} strikeAt={c("Two respects") + 0.4}>a true contradiction</SK>],
+      ]} />
+      <Items items={[
+        ["The ultimate cannot be found as a thing standing on its own", 560, 610, <Box c={ICE} w={660} ts={28} title="cannot be found" sub="as a thing standing on its own, by words or anything else" />],
+        ["That does not mean nothing true can be said of it", 1360, 610, <Box c={GOLD} w={660} ts={28} title="can still be said" sub="no nature of their own: that absence is named emptiness" />],
+        ["and emptiness too is only named, in dependence on what is empty", 1360, 770, <Wd c={DIM} s={24}>emptiness too, named in dependence on what is empty</Wd>],
+      ]} />
+      <At x={960} y={250} o={two * ramp(t, c("Two respects"), 0.5)}><Wd c={GOLD} s={44} serif>Two respects. Not one contradiction.</Wd></At>
+    </AbsoluteFill>
+  );
+};
+
 const FifthScene: React.FC = () => {
   const { t } = useT();
   const c = useCue();
@@ -843,9 +967,12 @@ export const Body: React.FC = () => {
     ["For years I kept the eternal Now as a container", "jade", <NowScene />],
     ["The fourth logic asks what holds the", "gold", <MarksScene />],
     ["The opponent answers with an image", "ember", <LampScene />],
+    ["Then how do I remember that I saw red, and not just red", "night", <MemoryScene />],
+    ["Physics shows the same from another side", "indigo", <WitnessScene />],
     ["Then the opponent loses patience", "deep", <FifthScene />],
     ["If there is no I, who practises", "jade", <PracticeScene />],
     ["So why is it a logic", "indigo", <WhyScene />],
+    ["Some modern readers say the MMK does break logic, at its limit", "deep", <RespectsScene />],
     ["People put the MMK aside for many reasons", "gold", <DismissScene />],
     ["One caution", "night", <CautionScene />],
     ["So come back to the bell", "jade", <EndScene />],
