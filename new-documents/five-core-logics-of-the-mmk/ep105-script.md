@@ -6,7 +6,7 @@ source_words: 15579
 script_words: 1941
 intro: yes
 voice: male
-status: draft, for the owner's approval
+status: approved by the owner (2026-12-17: "Approved and build the video")
 ---
 
 # The Five Core Logics of the MMK
