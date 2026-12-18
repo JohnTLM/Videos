@@ -1,0 +1,889 @@
+1
+00:00:08,412 --> 00:00:12,888
+Walk across a room. Behind your foot
+is the floor you have already crossed.
+
+2
+00:00:12,968 --> 00:00:15,755
+Ahead of it is the floor
+you have not crossed yet.
+
+3
+00:00:15,835 --> 00:00:18,653
+Now find the floor you
+are crossing right now.
+
+4
+00:00:19,456 --> 00:00:22,818
+Nāgārjuna asked this nearly
+two thousand years ago.
+
+5
+00:00:22,898 --> 00:00:26,948
+Apart from the path already travelled
+and the path not yet travelled,
+
+6
+00:00:27,028 --> 00:00:30,037
+there is no path that is
+presently being travelled.
+
+7
+00:00:30,836 --> 00:00:35,326
+This is After Anatta: notes by
+John Tan, known as Thusness.
+
+8
+00:00:36,144 --> 00:00:40,498
+In the first part of this talk,
+I set two teachings side by side.
+
+9
+00:00:40,578 --> 00:00:44,764
+The Buddha told Bāhiya: in the
+seen, there will be just the seen.
+
+10
+00:00:44,844 --> 00:00:47,413
+No one behind the eyes, doing the seeing.
+
+11
+00:00:47,493 --> 00:00:51,693
+And Nāgārjuna said: without
+a seer, there is no seen.
+
+12
+00:00:51,773 --> 00:00:54,873
+They seem to contradict
+each other. They do not.
+
+13
+00:00:54,953 --> 00:00:56,775
+One is the direct insight.
+
+14
+00:00:56,855 --> 00:01:01,000
+The other is how the logic of
+dependency expresses that same insight.
+
+15
+00:01:01,080 --> 00:01:04,456
+Here I want to go further,
+into the parts I left out.
+
+16
+00:01:05,260 --> 00:01:08,065
+The teaching to Bāhiya
+does not stop at seeing.
+
+17
+00:01:08,145 --> 00:01:10,986
+Bāhiya had come a long
+way to find the Buddha,
+
+18
+00:01:11,066 --> 00:01:12,847
+and found him on his almsround.
+
+19
+00:01:12,927 --> 00:01:14,899
+He would not wait for a better time.
+
+20
+00:01:14,979 --> 00:01:17,915
+Life is uncertain, he said. Teach me now.
+
+21
+00:01:17,995 --> 00:01:20,035
+The Buddha gave him four lines.
+
+22
+00:01:20,115 --> 00:01:22,168
+In the seen, just the seen.
+
+23
+00:01:22,248 --> 00:01:24,328
+In the heard, just the heard.
+
+24
+00:01:24,408 --> 00:01:26,557
+In the sensed, just the sensed.
+
+25
+00:01:26,637 --> 00:01:29,265
+In the cognised, just the cognised.
+
+26
+00:01:30,080 --> 00:01:33,238
+The heard and the sensed
+are fairly easy to check.
+
+27
+00:01:33,318 --> 00:01:36,621
+The sound of a bus, and no
+listener inside the ear,
+
+28
+00:01:36,701 --> 00:01:38,252
+waiting for it to arrive.
+
+29
+00:01:38,332 --> 00:01:42,414
+The coolness of the floor, and
+no one in the foot, feeling it.
+
+30
+00:01:43,212 --> 00:01:46,289
+The cognised is the hardest,
+because it is thought.
+
+31
+00:01:46,369 --> 00:01:49,631
+"I think" feels like the last
+proof that someone is here.
+
+32
+00:01:49,711 --> 00:01:53,068
+But look at a thought as
+it comes. A friend's face.
+
+33
+00:01:53,148 --> 00:01:54,699
+The words of a plan.
+
+34
+00:01:54,779 --> 00:01:56,397
+A worry about tomorrow.
+
+35
+00:01:56,477 --> 00:02:01,805
+Look for a thinker who made it, and
+stands behind it, watching. None is found.
+
+36
+00:02:01,885 --> 00:02:03,843
+In the thought, just the thought.
+
+37
+00:02:03,923 --> 00:02:07,149
+Thinking is the thinker,
+as the blowing is the wind.
+
+38
+00:02:07,960 --> 00:02:11,172
+Bāhiya heard these lines
+and was freed on the spot.
+
+39
+00:02:11,252 --> 00:02:13,346
+That is how direct this taste can be.
+
+40
+00:02:13,426 --> 00:02:16,295
+And Nāgārjuna ends his
+chapter the same way.
+
+41
+00:02:16,375 --> 00:02:20,928
+Hearing, smelling, tasting, touching and
+thinking are to be understood just as
+
+42
+00:02:21,008 --> 00:02:26,177
+seeing is. The chapter is written about
+the eye, but it is meant for all six.
+
+43
+00:02:26,972 --> 00:02:28,269
+Now, the path.
+
+44
+00:02:28,349 --> 00:02:33,160
+Chapter three of Nāgārjuna's verses leans
+on a test he set out in chapter two.
+
+45
+00:02:33,240 --> 00:02:35,062
+It is the key to the whole thing.
+
+46
+00:02:35,142 --> 00:02:38,051
+What has been gone over
+is not being gone over.
+
+47
+00:02:38,131 --> 00:02:41,543
+What has not been gone over
+is not being gone over either.
+
+48
+00:02:41,623 --> 00:02:44,532
+And apart from the gone
+over and the not gone over,
+
+49
+00:02:44,612 --> 00:02:46,412
+there is no being gone over.
+
+50
+00:02:47,208 --> 00:02:49,279
+So what are we trying to decide here?
+
+51
+00:02:49,359 --> 00:02:51,847
+Not whether people walk. They do.
+
+52
+00:02:51,927 --> 00:02:56,100
+We are deciding what "the path
+presently being travelled" refers to.
+
+53
+00:02:56,180 --> 00:02:59,496
+The logic of substance says
+it is a real stretch of road,
+
+54
+00:02:59,576 --> 00:03:03,668
+a third piece between the other two,
+where the going is happening now.
+
+55
+00:03:03,748 --> 00:03:06,444
+If that is so, we should
+be able to find it.
+
+56
+00:03:07,252 --> 00:03:11,646
+Look for it. If the present stretch
+has any length, it can be divided.
+
+57
+00:03:11,726 --> 00:03:14,051
+Part of it is already behind the foot.
+
+58
+00:03:14,131 --> 00:03:15,750
+Part of it is still ahead.
+
+59
+00:03:15,830 --> 00:03:18,684
+It is the travelled and the
+not yet travelled again.
+
+60
+00:03:18,765 --> 00:03:22,068
+If it has no length at all,
+there is nothing there to travel.
+
+61
+00:03:22,148 --> 00:03:24,735
+Either way, no third stretch is found.
+
+62
+00:03:25,544 --> 00:03:29,735
+So look at the travelled and the not
+yet travelled. That is all there is.
+
+63
+00:03:29,815 --> 00:03:32,466
+"Presently being
+travelled" is just a name.
+
+64
+00:03:32,546 --> 00:03:36,270
+It names the fluid relationship between
+the already travelled and the yet to
+
+65
+00:03:36,350 --> 00:03:40,890
+travel. It points to no third thing
+between them. The name is fine.
+
+66
+00:03:40,970 --> 00:03:42,443
+We use it every day.
+
+67
+00:03:43,236 --> 00:03:47,005
+This is what Nāgārjuna is showing
+us about the present itself.
+
+68
+00:03:47,085 --> 00:03:51,299
+If the present has a duration, it
+can be divided into past and future.
+
+69
+00:03:51,379 --> 00:03:54,220
+A present without a
+duration does not exist.
+
+70
+00:03:54,300 --> 00:03:58,654
+The present is just a name for the
+relationship between past and future.
+
+71
+00:03:59,464 --> 00:04:01,481
+But the clock still tells the time.
+
+72
+00:04:01,561 --> 00:04:04,977
+And we still meet at three
+o'clock. So what is now?
+
+73
+00:04:05,780 --> 00:04:10,609
+From the side of telling the time, "now"
+is named on the basis of coordinating.
+
+74
+00:04:10,689 --> 00:04:14,590
+We align our watches, so that your
+arriving and mine meet when both read
+
+75
+00:04:14,670 --> 00:04:17,715
+three. That aligning is the whole basis.
+
+76
+00:04:17,795 --> 00:04:21,538
+Take it away, and that "now"
+has nothing to stand on.
+
+77
+00:04:22,344 --> 00:04:26,829
+It is the same as the self, named on
+the five aggregates working together:
+
+78
+00:04:26,909 --> 00:04:31,249
+form, feeling, perception,
+formations and consciousness.
+
+79
+00:04:31,329 --> 00:04:34,225
+Look at the aggregates,
+and that is all there is.
+
+80
+00:04:34,305 --> 00:04:37,327
+Apart from the basis,
+nothing more is found.
+
+81
+00:04:38,140 --> 00:04:40,265
+Physics came to the same place.
+
+82
+00:04:40,345 --> 00:04:44,899
+In nineteen oh five, Einstein stopped
+asking what "at the same time" is in
+
+83
+00:04:44,979 --> 00:04:50,374
+itself. He defined it by a procedure:
+synchronising clocks with light signals,
+
+84
+00:04:50,454 --> 00:04:52,045
+sent back and forth.
+
+85
+00:04:52,125 --> 00:04:53,812
+Then came the surprise.
+
+86
+00:04:53,892 --> 00:04:57,100
+Observers moving differently
+synchronise differently.
+
+87
+00:04:57,180 --> 00:05:01,665
+There is no single now, spread across
+the universe, for everyone to share.
+
+88
+00:05:01,745 --> 00:05:04,613
+A now is fixed by how the
+clocks are coordinated.
+
+89
+00:05:04,693 --> 00:05:07,752
+Physics does this for a
+now spread across space.
+
+90
+00:05:07,832 --> 00:05:10,225
+Nāgārjuna's verse goes further.
+
+91
+00:05:10,305 --> 00:05:14,985
+Even here, at one place, a present
+standing on its own is not found.
+
+92
+00:05:15,800 --> 00:05:17,871
+None of this makes the clock a fiction.
+
+93
+00:05:17,951 --> 00:05:21,648
+We cannot align our watches
+any way we like and still meet.
+
+94
+00:05:21,728 --> 00:05:25,629
+The aligning works, because the
+changes it rests on are regular.
+
+95
+00:05:25,709 --> 00:05:28,265
+The name is conventional, not made up.
+
+96
+00:05:28,345 --> 00:05:31,363
+What is not found is a
+present standing on its own,
+
+97
+00:05:31,443 --> 00:05:33,523
+behind the watches and the meeting.
+
+98
+00:05:33,603 --> 00:05:37,396
+And there is no eternal Now that
+everything appears in, either.
+
+99
+00:05:37,476 --> 00:05:40,946
+That is the same container
+again, only made bigger.
+
+100
+00:05:41,748 --> 00:05:43,520
+Now ask the same of seeing.
+
+101
+00:05:43,600 --> 00:05:47,827
+Look at what has been seen, and
+what is yet to be seen. That is all.
+
+102
+00:05:47,907 --> 00:05:52,270
+Look for a seeing going on now,
+in between, a seer at work there.
+
+103
+00:05:52,350 --> 00:05:57,338
+There is none. "Seer" and "seeing"
+are names for the relationship itself,
+
+104
+00:05:57,418 --> 00:06:00,033
+as "wind" is a name for the blowing.
+
+105
+00:06:00,832 --> 00:06:03,909
+The Buddha told Bāhiya
+the same, from the taste.
+
+106
+00:06:03,989 --> 00:06:07,482
+You will be neither here,
+nor there, nor in between.
+
+107
+00:06:07,562 --> 00:06:09,574
+Nāgārjuna gives the logic.
+
+108
+00:06:09,654 --> 00:06:12,672
+There is no "in between"
+for a doer to stand in.
+
+109
+00:06:12,752 --> 00:06:15,761
+There is just the seen,
+as its conditions meet.
+
+110
+00:06:16,556 --> 00:06:20,122
+So what is the anatta insight
+here, and what is its taste?
+
+111
+00:06:20,928 --> 00:06:24,014
+The insight is that the layer
+we always thought was there,
+
+112
+00:06:24,094 --> 00:06:26,966
+a seer behind the seeing, is seen through.
+
+113
+00:06:27,046 --> 00:06:29,480
+It is not a state that comes and goes.
+
+114
+00:06:29,560 --> 00:06:31,722
+It sees that there never was a seer.
+
+115
+00:06:31,802 --> 00:06:35,626
+That is why I say anatta
+is a seal, not a stage.
+
+116
+00:06:36,436 --> 00:06:41,116
+The taste is how appearing is met,
+once this is seen. No distance.
+
+117
+00:06:41,196 --> 00:06:46,537
+No one in the middle, receiving it.
+Sight stays sight. Sound stays sound.
+
+118
+00:06:46,617 --> 00:06:48,602
+Each is vivid and complete.
+
+119
+00:06:48,682 --> 00:06:50,830
+The sound is not in the present.
+
+120
+00:06:50,910 --> 00:06:52,669
+The sound is just this.
+
+121
+00:06:53,480 --> 00:06:56,461
+But anatta does not
+dissolve time by itself.
+
+122
+00:06:56,541 --> 00:06:59,451
+It usually clears the subject side first.
+
+123
+00:06:59,531 --> 00:07:03,133
+The observer has disappeared,
+but the world has not.
+
+124
+00:07:03,213 --> 00:07:07,793
+Things, causes, time and space
+can still be held as solid.
+
+125
+00:07:07,873 --> 00:07:12,086
+The taste of anatta can sit quite
+comfortably inside a Now taken as a
+
+126
+00:07:12,166 --> 00:07:17,032
+container, an eternal present that
+everything appears in. I know this.
+
+127
+00:07:17,112 --> 00:07:18,844
+I kept that Now for years.
+
+128
+00:07:19,644 --> 00:07:22,503
+That is why this verse
+matters after anatta.
+
+129
+00:07:22,583 --> 00:07:25,560
+It does to the present what
+anatta did to the seer.
+
+130
+00:07:25,640 --> 00:07:29,283
+Look at the travelled and the
+not yet travelled. That is all.
+
+131
+00:07:29,363 --> 00:07:33,649
+"Now" is a name on them, and nothing
+is left over to be the container.
+
+132
+00:07:34,456 --> 00:07:39,376
+Nāgārjuna's chapter on the senses opens
+with an argument that makes many readers
+
+133
+00:07:39,456 --> 00:07:42,206
+frown. Seeing does not see itself.
+
+134
+00:07:42,286 --> 00:07:45,879
+And if it does not see itself,
+how will it see anything else?
+
+135
+00:07:46,676 --> 00:07:49,263
+A knife cuts bread without cutting itself.
+
+136
+00:07:49,343 --> 00:07:51,641
+So why should seeing have to see itself?
+
+137
+00:07:51,721 --> 00:07:54,128
+The answer lies in what is being tested.
+
+138
+00:07:54,208 --> 00:07:58,041
+Not the seeing we all know, but
+seeing as the eye's own nature,
+
+139
+00:07:58,121 --> 00:08:00,310
+a power it carries about inside it.
+
+140
+00:08:00,390 --> 00:08:03,516
+A nature a thing has by
+itself would show everywhere.
+
+141
+00:08:03,596 --> 00:08:05,839
+With an object, or without one.
+
+142
+00:08:05,919 --> 00:08:08,829
+Turned outwards, or turned back on itself.
+
+143
+00:08:08,909 --> 00:08:10,527
+It could not switch off.
+
+144
+00:08:10,607 --> 00:08:13,312
+But seeing does not
+show by itself anywhere.
+
+145
+00:08:13,392 --> 00:08:17,524
+It shows only where eye, light,
+object and attention meet.
+
+146
+00:08:17,604 --> 00:08:19,413
+So it is not the eye's own.
+
+147
+00:08:19,493 --> 00:08:21,156
+It belongs to the meeting.
+
+148
+00:08:21,960 --> 00:08:24,085
+The opponent offers an example.
+
+149
+00:08:24,165 --> 00:08:28,094
+A fire burns other things, and
+does not need to burn itself.
+
+150
+00:08:28,174 --> 00:08:30,933
+Nāgārjuna says the example does not help.
+
+151
+00:08:31,013 --> 00:08:34,602
+Fire has already been answered,
+by the test of the path.
+
+152
+00:08:34,682 --> 00:08:38,284
+Look for the burning in what
+is already burnt. It is over.
+
+153
+00:08:38,364 --> 00:08:41,477
+In what is not yet
+burnt. It has not begun.
+
+154
+00:08:41,557 --> 00:08:46,237
+Apart from these, no "being burnt"
+is found for the burning to live in.
+
+155
+00:08:47,044 --> 00:08:49,088
+This matters most for clarity.
+
+156
+00:08:49,168 --> 00:08:53,381
+Once the seer is gone, the mind
+often keeps a light in its place:
+
+157
+00:08:53,461 --> 00:08:56,819
+an awareness that knows
+itself, lights itself first,
+
+158
+00:08:56,899 --> 00:08:58,558
+and then lights everything else.
+
+159
+00:08:58,638 --> 00:09:01,656
+That is the eye that
+sees itself, made grand.
+
+160
+00:09:01,736 --> 00:09:05,487
+Clarity is never missing, because
+whatever appears is clear.
+
+161
+00:09:05,567 --> 00:09:07,512
+But the clarity is empty too.
+
+162
+00:09:07,592 --> 00:09:12,335
+No eye, no light, no form, and
+there is no visual clarity.
+
+163
+00:09:12,415 --> 00:09:16,601
+It needs no second light to know it, and
+it does not shine out of a first light
+
+164
+00:09:16,681 --> 00:09:17,882
+behind it.
+
+165
+00:09:18,536 --> 00:09:20,852
+Why does any of this
+matter outside a book?
+
+166
+00:09:20,932 --> 00:09:23,542
+Nāgārjuna answers in the same chapter.
+
+167
+00:09:23,622 --> 00:09:26,939
+As a child is born in
+dependence on mother and father,
+
+168
+00:09:27,019 --> 00:09:30,892
+consciousness arises in dependence
+on the eye and visible form.
+
+169
+00:09:30,972 --> 00:09:34,507
+In the Buddha's account,
+eye-consciousness leads to contact.
+
+170
+00:09:34,587 --> 00:09:36,314
+Contact leads to feeling.
+
+171
+00:09:36,394 --> 00:09:38,053
+Feeling leads to craving.
+
+172
+00:09:38,133 --> 00:09:40,050
+And craving leads to grasping.
+
+173
+00:09:40,130 --> 00:09:42,690
+This is the chain that
+keeps suffering going.
+
+174
+00:09:43,500 --> 00:09:46,640
+If no seer and no seen are
+found on their own side,
+
+175
+00:09:46,720 --> 00:09:49,987
+the chain has no first
+link that stands by itself.
+
+176
+00:09:50,067 --> 00:09:53,768
+And grasping, at the end of it,
+has nothing solid to hang from.
+
+177
+00:09:54,568 --> 00:09:57,128
+In practice, this is very plain.
+
+178
+00:09:57,208 --> 00:09:58,854
+A harsh word is heard.
+
+179
+00:09:58,934 --> 00:10:02,196
+If there is someone in here,
+struck by a sound out there,
+
+180
+00:10:02,276 --> 00:10:05,077
+the feeling hardens at
+once into "he insulted me".
+
+181
+00:10:05,157 --> 00:10:07,622
+Craving and grasping follow fast.
+
+182
+00:10:08,420 --> 00:10:13,521
+In the heard, just the heard. The
+words are vivid. The sting is felt.
+
+183
+00:10:13,601 --> 00:10:17,067
+And there is no one standing
+behind the ear for them to land on.
+
+184
+00:10:17,147 --> 00:10:18,956
+The feeling is still felt.
+
+185
+00:10:19,036 --> 00:10:22,819
+What finds no foothold is the
+story built around a target.
+
+186
+00:10:23,616 --> 00:10:25,891
+This is good news, not bad.
+
+187
+00:10:25,971 --> 00:10:29,587
+A chain of links that stood by
+themselves could never be broken.
+
+188
+00:10:29,667 --> 00:10:33,717
+A chain whose links arise only in
+dependence can loosen at any point.
+
+189
+00:10:33,797 --> 00:10:36,856
+That is why the Buddha could
+end his words to Bāhiya:
+
+190
+00:10:36,936 --> 00:10:40,012
+this, just this, is the end of suffering.
+
+191
+00:10:40,828 --> 00:10:44,475
+Look at the travelled and the
+not yet travelled. That is all.
+
+192
+00:10:44,555 --> 00:10:46,817
+And in the seen, just the seen.
+
