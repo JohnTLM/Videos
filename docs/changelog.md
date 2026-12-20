@@ -338,3 +338,9 @@ Owner: "Approved and rebuild the video". Three spoken passages from the article'
 the camera, the timeless Witness near the speed of light, and two respects (not one contradiction). Three new
 drawings in `AE105.tsx`; `Tsongkhapa` added to the series pronunciation map. Video 13:37 (816.8 s), 117,330,903
 bytes, sent to the owner to replace the first upload. YouTube chapter times updated.
+
+## 2026-12-20 — EP106 live (server)
+
+- The owner's upload of EP106 (*What Exactly Is "Designation"?*) matched by length and size: YouTube `5dqQS8EULcs`
+  (13:29, 111,641,858 bytes, 1920×1080, 12:17 pm SGT). Texts from `youtube-ep106.md` set, Unlisted, in *Bonus
+  Articles*; on the site's page (thusness-website #2185). Id recorded in `README-ep106-merely-designated.md`.
