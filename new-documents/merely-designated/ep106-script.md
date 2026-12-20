@@ -1,15 +1,15 @@
 ---
 chapter: bonus
-title: Merely Designated
+title: What Exactly Is “Designation”?
 source: EBooks Bonus Articles/merely-designated/merely-designated-own-voice.md (20 Dec 2026, refined for repetition and flow; draft, not yet on the site)
 source_words: 11513
 script_words: 2140
 intro: yes
 voice: male
-status: draft, for the owner's approval
+status: approved by the owner (2026-12-20: "Approved ep106 script"); retitled by the owner the same day
 ---
 
-# Merely Designated
+# What Exactly Is "Designation"?
 
 For years, one word misled me. The word was "designation".
 
