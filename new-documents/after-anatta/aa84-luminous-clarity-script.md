@@ -73,7 +73,7 @@ I follow them on every point of this guard. Consciousness is empty of its own na
 
 Now look at what the lamp is telling us in experience. It is not merely winning a debate. It is saying there is no light apart from the sunlight, the colour, the chirping bird. Stop searching for a source behind experience. Cut the source.
 
-Yet here is precisely what the root text lacks. It delivers the surgical cut, but it never brings the taste on the other side of that cut to the front stage. What it denies is a taste that is found, a mind standing on its own side. It does not deny that the sand is vivid. But its method is negation. The luminous taste is left offstage, taken for granted, never pointed out clearly as the radiance that shines from emptiness itself.
+Yet here is precisely what the root text lacks. It delivers the surgical cut, but it never brings the taste on the other side of that cut to the front stage. What it denies is a taste that is found, a mind standing on its own side. It does not deny that the sand is vivid. But its method is negation. The luminous taste is left offstage, taken for granted, never pointed out clearly as the radiance that shines from emptiness itself. Not because Nāgārjuna did not know it. The text was written to refute inherent nature, not to point the taste out. Yet for a reader who has only that text, the gap is real.
 
 Read only that, and you get a spotless logical fence. The reader can walk away with a dry, conceptual emptiness, never having tasted what the fence protects.
 
