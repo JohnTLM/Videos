@@ -8,7 +8,7 @@ source_words: 10340
 script_words: 2215
 intro: yes
 voice: male
-status: draft, for the owner's approval (2026-12-21)
+status: approved by the owner 2026-12-21 ("yes go ahead")
 ---
 
 # Luminous Clarity: What MMK Lacks
