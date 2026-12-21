@@ -345,193 +345,169 @@ export const Body: React.FC = () => {
       <Bokeh n={18} />
 
       {/* SCENE 1: Where is breath sitting? -> Settle into clay jar */}
-      {between(t, c("Take a moment to notice where your breath is sitting"), c("For thousands of years")) > 0 && (
-        <Scene>
-          <Title at={c("Take a moment to notice where your breath is sitting")} color={ICE}>Where Is Your Breath Sitting Right Now?</Title>
-          <Items items={[
-            ["Is your attention gathered in the head", 960, 320, <W c={ROSE} s={32}>Attention held tightly behind the eyes?</W>, { until: "Now let your jaw unclench" }],
-            ["shallow in the upper chest", 960, 390, <W c={DIM} s={28}>Shallow breath braced in the collarbones</W>, { until: "Now let your jaw unclench" }],
-            ["Now let your jaw unclench", 960, 340, <W c={TEAL} s={36}>Unclench jaw · Drop shoulders</W>],
-            ["settling into the bottom of a round clay jar", 960, 560, <ClayJar size={260} fillLevel={0.8} />],
-            ["the moment the belly takes the weight", 960, 780, <K c={GOLD} s={32}>The head cools the moment the belly takes the weight</K>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={Math.max(0, c("Take a moment to notice where your breath is sitting"))} to={c("For thousands of years")}>
+        <Title at={c("Take a moment to notice where your breath is sitting")} color={ICE}>Where Is Your Breath Sitting Right Now?</Title>
+        <Items items={[
+          ["Is your attention gathered in the head", 960, 320, <W c={ROSE} s={32}>Attention held tightly behind the eyes?</W>, { until: "Now let your jaw unclench" }],
+          ["shallow in the upper chest", 960, 390, <W c={DIM} s={28}>Shallow breath braced in the collarbones</W>, { until: "Now let your jaw unclench" }],
+          ["Now let your jaw unclench", 960, 340, <W c={TEAL} s={36}>Unclench jaw · Drop shoulders</W>],
+          ["settling into the bottom of a round clay jar", 960, 560, <ClayJar size={260} fillLevel={0.8} />],
+          ["the moment the belly takes the weight", 960, 780, <K c={GOLD} s={32}>The head cools the moment the belly takes the weight</K>],
+        ]} />
+      </Scene>
 
       {/* SCENE 2: The Three Ancient Traditions */}
-      {between(t, c("For thousands of years"), c("This video explores what energy practices actually do")) > 0 && (
-        <Scene>
-          <Title at={c("For thousands of years")} color={GOLD}>The Subtle Body Across Asia</Title>
-          <Items items={[
-            ["worked with what they called the subtle body", 960, 240, <W s={32}>Channels, Winds, Drops, and Heat</W>],
-            ["inner alchemy spoke of the elixir fields", 440, 520, <K c={GOLD} s={28}>Taoist Inner Alchemy: Elixir Fields &amp; Heavenly Orbits</K>],
-            ["mapped the central channel", 960, 520, <K c={ICE} s={28}>Indian Tantra: Suṣumnā, Cakras &amp; Kuṇḍalinī</K>],
-            ["channels, winds, and drops", 1480, 520, <K c={TEAL} s={28}>Tibetan Vajrayana: Rtsa, Rlung, Thig Le &amp; Gtum Mo</K>],
-            ["Modern seekers often look at these maps", 960, 680, <W c={DIM} s={30}>Are they literal physical anatomy, or something else?</W>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("For thousands of years")} to={c("This video explores what energy practices actually do")}>
+        <Title at={c("For thousands of years")} color={GOLD}>The Subtle Body Across Asia</Title>
+        <Items items={[
+          ["worked with what they called the subtle body", 960, 240, <W s={32}>Channels, Winds, Drops, and Heat</W>],
+          ["inner alchemy spoke of the elixir fields", 440, 520, <K c={GOLD} s={28}>Taoist Inner Alchemy: Elixir Fields &amp; Heavenly Orbits</K>],
+          ["mapped the central channel", 960, 520, <K c={ICE} s={28}>Indian Tantra: Suṣumnā, Cakras &amp; Kuṇḍalinī</K>],
+          ["channels, winds, and drops", 1480, 520, <K c={TEAL} s={28}>Tibetan Vajrayana: Rtsa, Rlung, Thig Le &amp; Gtum Mo</K>],
+          ["Modern seekers often look at these maps", 960, 680, <W c={DIM} s={30}>Are they literal physical anatomy, or something else?</W>],
+        ]} />
+      </Scene>
 
       {/* SCENE 3: Core Thesis Banner */}
-      {between(t, c("This video explores what energy practices actually do"), c("Let us begin with the maps themselves")) > 0 && (
-        <Scene>
-          <Title at={c("This video explores what energy practices actually do")} color={GOLD}>The Core Hinge</Title>
-          <div style={{ position: "absolute", top: 320, left: 260, width: 1400, padding: "36px 48px", background: "#0b0c1dee", border: `3px solid ${GOLD}`, borderRadius: 16, textAlign: "center", boxShadow: `0 0 35px ${GOLD}44` }}>
-            <div style={{ color: ICE, fontSize: 38, fontFamily: SERIF, fontWeight: 700, lineHeight: 1.4 }}>
-              "Energy practices work on the winds;<br />insight practices work on deconstructing the mind's reifications."
-            </div>
-            <div style={{ color: CHALK, fontSize: 30, fontFamily: SANS, marginTop: 28, lineHeight: 1.4 }}>
-              What liberates is <span style={{ color: GOLD, fontWeight: 700 }}>seeing through the inherent framework</span>, not where the winds go.
-            </div>
+      <Scene from={c("This video explores what energy practices actually do")} to={c("Let us begin with the maps themselves")}>
+        <Title at={c("This video explores what energy practices actually do")} color={GOLD}>The Core Hinge</Title>
+        <div style={{ position: "absolute", top: 320, left: 260, width: 1400, padding: "36px 48px", background: "#0b0c1dee", border: `3px solid ${GOLD}`, borderRadius: 16, textAlign: "center", boxShadow: `0 0 35px ${GOLD}44` }}>
+          <div style={{ color: ICE, fontSize: 38, fontFamily: SERIF, fontWeight: 700, lineHeight: 1.4 }}>
+            "Energy practices work on the winds;<br />insight practices work on deconstructing the mind's reifications."
           </div>
-        </Scene>
-      )}
+          <div style={{ color: CHALK, fontSize: 30, fontFamily: SANS, marginTop: 28, lineHeight: 1.4 }}>
+            What liberates is <span style={{ color: GOLD, fontWeight: 700 }}>seeing through the inherent framework</span>, not where the winds go.
+          </div>
+        </div>
+      </Scene>
 
       {/* SCENE 4: Three Maps Side by Side */}
-      {between(t, c("Let us begin with the maps themselves"), c("Even within a single tradition")) > 0 && (
-        <Scene>
-          <Title at={c("Let us begin with the maps themselves")} color={CHALK}>Three Subtle Body Maps Compared</Title>
-          <div style={{ position: "absolute", top: 220, left: 300, display: "flex", gap: 70 }}>
-            <div style={{ opacity: ramp(t, c("In Taoist inner alchemy, the map is a loop"), 0.5) }}><LoopMap size={240} /></div>
-            <div style={{ opacity: ramp(t, c("In Indian tantra, the map is a vertical column"), 0.5) }}><ColumnMap size={240} /></div>
-            <div style={{ opacity: ramp(t, c("the map converges on the heart"), 0.5) }}><HeartMap size={240} /></div>
-          </div>
-          <Items items={[
-            ["work with the same practical levers", 960, 640, <W c={ICE} s={28}>Shared somatic craft: breath, pelvic floor, spine, attention</W>],
-            ["their blueprints do not match", 960, 700, <W c={GOLD} s={32}>Loop (Reversal) · Column (Reunion) · Heart (Dissolution)</W>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("Let us begin with the maps themselves")} to={c("Even within a single tradition")}>
+        <Title at={c("Let us begin with the maps themselves")} color={CHALK}>Three Subtle Body Maps Compared</Title>
+        <div style={{ position: "absolute", top: 220, left: 300, display: "flex", gap: 70 }}>
+          <div style={{ opacity: ramp(t, c("In Taoist inner alchemy, the map is a loop"), 0.5) }}><LoopMap size={240} /></div>
+          <div style={{ opacity: ramp(t, c("In Indian tantra, the map is a vertical column"), 0.5) }}><ColumnMap size={240} /></div>
+          <div style={{ opacity: ramp(t, c("the map converges on the heart"), 0.5) }}><HeartMap size={240} /></div>
+        </div>
+        <Items items={[
+          ["work with the same practical levers", 960, 640, <W c={ICE} s={28}>Shared somatic craft: breath, pelvic floor, spine, attention</W>],
+          ["their blueprints do not match", 960, 700, <W c={GOLD} s={32}>Loop (Reversal) · Column (Reunion) · Heart (Dissolution)</W>],
+        ]} />
+      </Scene>
 
       {/* SCENE 5: Practice Maps vs Anatomy & Brain Science */}
-      {between(t, c("Even within a single tradition"), c("clear away a modern confusion around the word energy")) > 0 && (
-        <Scene>
-          <Title at={c("Even within a single tradition")} color={ICE}>Practice Maps, Not Physical Anatomy</Title>
-          <Items items={[
-            ["If these maps were physical anatomy", 960, 240, <SK c={DIM} s={32} strikeAt={c("A surgeon's scalpel would have settled")}>Literal vascular anatomy / surgery pipes</SK>],
-            ["The maps are not physical anatomy", 960, 340, <K c={GOLD} s={34}>Contemplative working diagrams for guiding breath and attention</K>],
-            ["warming their fingers and toes", 540, 520, <Chip color={WARM} size={28}>Benson: Gtum mo peripheral warming (+8.3°C)</Chip>],
-            ["modulates the locus coeruleus in the brainstem", 1380, 520, <Chip color={TEAL} size={28}>Neuroscience: Locus Coeruleus noradrenaline tuning</Chip>],
-            ["measure autonomic tone and vascular response", 960, 640, <W c={CHALK} s={30}>Measures autonomic calm and vagal tone, not an indestructible drop</W>],
-            ["Turning contemplative maps into biological plumbing", 960, 720, <W c={ROSE} s={26}>Do not turn attention maps into physical plumbing</W>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("Even within a single tradition")} to={c("clear away a modern confusion around the word energy")}>
+        <Title at={c("Even within a single tradition")} color={ICE}>Practice Maps, Not Physical Anatomy</Title>
+        <Items items={[
+          ["If these maps were physical anatomy", 960, 240, <SK c={DIM} s={32} strikeAt={c("A surgeon's scalpel would have settled")}>Literal vascular anatomy / surgery pipes</SK>],
+          ["The maps are not physical anatomy", 960, 340, <K c={GOLD} s={34}>Contemplative working diagrams for guiding breath and attention</K>],
+          ["warming their fingers and toes", 540, 520, <Chip color={WARM} size={28}>Benson: Gtum mo peripheral warming (+8.3°C)</Chip>],
+          ["modulates the locus coeruleus in the brainstem", 1380, 520, <Chip color={TEAL} size={28}>Neuroscience: Locus Coeruleus noradrenaline tuning</Chip>],
+          ["measure autonomic tone and vascular response", 960, 640, <W c={CHALK} s={30}>Measures autonomic calm and vagal tone, not an indestructible drop</W>],
+          ["Turning contemplative maps into biological plumbing", 960, 720, <W c={ROSE} s={26}>Do not turn attention maps into physical plumbing</W>],
+        ]} />
+      </Scene>
 
       {/* SCENE 6: Energy Is Not a Substrate: The Blowing is the Wind */}
-      {between(t, c("clear away a modern confusion around the word energy"), c("examine the body, they divide this internal movement")) > 0 && (
-        <Scene>
-          <Title at={c("clear away a modern confusion around the word energy")} color={GOLD}>"Energy" Is Not a Substrate</Title>
-          <Items items={[
-            ["everything is really just energy vibrating", 960, 240, <SK c={DIM} s={30} strikeAt={c("This is a mistake from both sides")}>"Matter is just energy frozen into patterns"</SK>],
-            ["energy is a numerical value that stays constant", 960, 340, <K c={ICE} s={32}>Physics: Energy is an invariant calculation (Feynman's blocks)</K>],
-            ["originally meant vapour, steam, and breath", 960, 420, <W c={CHALK} s={30}>Qi = Vapour &amp; Breath · Prāṇa / rLung = Moving Air &amp; Wind</W>],
-            ["there is no wind behind the blowing", 960, 530, <Glow color={GOLD} size={42} serif>The Blowing Is the Wind</Glow>],
-            ["The blowing is the wind", 960, 600, <W c={DIM} s={28}>No entity called "wind" stands apart from the blowing (MMK 2.8)</W>],
-            ["Warmth, pressure, and the rise and fall of the ribs", 960, 700, <AppleQualities />],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("clear away a modern confusion around the word energy")} to={c("examine the body, they divide this internal movement")}>
+        <Title at={c("clear away a modern confusion around the word energy")} color={GOLD}>"Energy" Is Not a Substrate</Title>
+        <Items items={[
+          ["everything is really just energy vibrating", 960, 240, <SK c={DIM} s={30} strikeAt={c("This is a mistake from both sides")}>"Matter is just energy frozen into patterns"</SK>],
+          ["energy is a numerical value that stays constant", 960, 340, <K c={ICE} s={32}>Physics: Energy is an invariant calculation (Feynman's blocks)</K>],
+          ["originally meant vapour, steam, and breath", 960, 420, <W c={CHALK} s={30}>Qi = Vapour &amp; Breath · Prāṇa / rLung = Moving Air &amp; Wind</W>],
+          ["there is no wind behind the blowing", 960, 530, <Glow color={GOLD} size={42} serif>The Blowing Is the Wind</Glow>],
+          ["The blowing is the wind", 960, 600, <W c={DIM} s={28}>No entity called "wind" stands apart from the blowing (MMK 2.8)</W>],
+          ["Warmth, pressure, and the rise and fall of the ribs", 960, 700, <AppleQualities />],
+        ]} />
+      </Scene>
 
       {/* SCENE 7: The Five Primary Winds */}
-      {between(t, c("examine the body, they divide this internal movement"), c("this inward gathering is described with remarkable precision")) > 0 && (
-        <Scene>
-          <Title at={c("examine the body, they divide this internal movement")} color={TEAL}>The Five Primary Winds</Title>
-          <div style={{ position: "absolute", top: 220, left: 640 }}>
-            <FiveWindsBody />
-          </div>
-          <Items items={[
-            ["five breaths returning to the origin", 960, 680, <K c={GOLD} s={30}>Taoist: Five Breaths Returning to Origin (五气朝元)</K>],
-            ["drawing the winds into the central channel", 960, 750, <K c={ICE} s={30}>Tantric: Drawing the winds into the central channel</K>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("examine the body, they divide this internal movement")} to={c("this inward gathering is described with remarkable precision")}>
+        <Title at={c("examine the body, they divide this internal movement")} color={TEAL}>The Five Primary Winds</Title>
+        <div style={{ position: "absolute", top: 220, left: 640 }}>
+          <FiveWindsBody />
+        </div>
+        <Items items={[
+          ["five breaths returning to the origin", 960, 680, <K c={GOLD} s={30}>Taoist: Five Breaths Returning to Origin (五气朝元)</K>],
+          ["drawing the winds into the central channel", 960, 750, <K c={ICE} s={30}>Tantric: Drawing the winds into the central channel</K>],
+        ]} />
+      </Scene>
 
       {/* SCENE 8: Dissolution in the Central Channel & The Four Empties */}
-      {between(t, c("this inward gathering is described with remarkable precision"), c("crucial question: how do the traditions understand this destination")) > 0 && (
-        <Scene>
-          <Title at={c("this inward gathering is described with remarkable precision")} color={GOLD}>Central Channel Dissolution &amp; The Four Empties</Title>
-          <Items items={[
-            ["associated conceptions dissolve into the heart centre", 960, 240, <W c={DIM} s={30}>80 indicative conceptions subside (33 aversion, 40 desire, 7 ignorance)</W>],
-            ["four outer signs and four inner empties", 960, 420, <FourEmptiesBoxes />],
-            ["each stage is called empty because it is emptied", 960, 600, <W c={CHALK} s={30}>"Empty" = emptied of the preceding coarser conceptual appearances</W>],
-            ["manifest as the illusory body", 960, 680, <K c={GOLD} s={32}>Subtle wind and mind manifest as the Illusory Body (sgyu lus)</K>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("this inward gathering is described with remarkable precision")} to={c("crucial question: how do the traditions understand this destination")}>
+        <Title at={c("this inward gathering is described with remarkable precision")} color={GOLD}>Central Channel Dissolution &amp; The Four Empties</Title>
+        <Items items={[
+          ["associated conceptions dissolve into the heart centre", 960, 240, <W c={DIM} s={30}>80 indicative conceptions subside (33 aversion, 40 desire, 7 ignorance)</W>],
+          ["four outer signs and four inner empties", 960, 420, <FourEmptiesBoxes />],
+          ["each stage is called empty because it is emptied", 960, 600, <W c={CHALK} s={30}>"Empty" = emptied of the preceding coarser conceptual appearances</W>],
+          ["manifest as the illusory body", 960, 680, <K c={GOLD} s={32}>Subtle wind and mind manifest as the Illusory Body (sgyu lus)</K>],
+        ]} />
+      </Scene>
 
       {/* SCENE 9: Where Views Part — Four Departures */}
-      {between(t, c("crucial question: how do the traditions understand this destination"), c("consider the primacy of wisdom")) > 0 && (
-        <Scene>
-          <Title at={c("crucial question: how do the traditions understand this destination")} color={GOLD}>Where the View Parts: Four Departures</Title>
-          <div style={{ position: "absolute", top: 200, left: 240, width: 1440, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 32 }}>
-            <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${GOLD}`, borderRadius: 12 }}>
-              <div style={{ color: GOLD, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>1. No Deeper Floor</div>
-              <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Coarse minds were never darkness (MMK 7.9). What dissolves is the knot of reification, not a basket hiding a lamp.</div>
-            </div>
-            <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${ICE}`, borderRadius: 12 }}>
-              <div style={{ color: ICE, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>2. No Carrier Across Death</div>
-              <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Continuity is neither carried nor cut. Conditions condition later fruit directly without needing an indestructible courier.</div>
-            </div>
-            <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${TEAL}`, borderRadius: 12 }}>
-              <div style={{ color: TEAL, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>3. No Night Watchman</div>
-              <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Luminous clarity is uncontrived. Straining to maintain awareness 24/7 through deep sleep is the split.</div>
-            </div>
-            <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${ROSE}`, borderRadius: 12 }}>
-              <div style={{ color: ROSE, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>4. No Substantial Cause Needed</div>
-              <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Form bodies arise through spontaneous presence for beings, without needing subtle wind as raw material.</div>
-            </div>
+      <Scene from={c("crucial question: how do the traditions understand this destination")} to={c("consider the primacy of wisdom")}>
+        <Title at={c("crucial question: how do the traditions understand this destination")} color={GOLD}>Where the View Parts: Four Departures</Title>
+        <div style={{ position: "absolute", top: 200, left: 240, width: 1440, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 32 }}>
+          <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${GOLD}`, borderRadius: 12 }}>
+            <div style={{ color: GOLD, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>1. No Deeper Floor</div>
+            <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Coarse minds were never darkness (MMK 7.9). What dissolves is the knot of reification, not a basket hiding a lamp.</div>
           </div>
-        </Scene>
-      )}
+          <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${ICE}`, borderRadius: 12 }}>
+            <div style={{ color: ICE, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>2. No Carrier Across Death</div>
+            <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Continuity is neither carried nor cut. Conditions condition later fruit directly without needing an indestructible courier.</div>
+          </div>
+          <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${TEAL}`, borderRadius: 12 }}>
+            <div style={{ color: TEAL, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>3. No Night Watchman</div>
+            <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Luminous clarity is uncontrived. Straining to maintain awareness 24/7 through deep sleep is the split.</div>
+          </div>
+          <div style={{ padding: 24, background: "#0e0f22ee", border: `2px solid ${ROSE}`, borderRadius: 12 }}>
+            <div style={{ color: ROSE, fontSize: 24, fontFamily: SERIF, fontWeight: 700 }}>4. No Substantial Cause Needed</div>
+            <div style={{ color: CHALK, fontSize: 18, marginTop: 8 }}>Form bodies arise through spontaneous presence for beings, without needing subtle wind as raw material.</div>
+          </div>
+        </div>
+      </Scene>
 
       {/* SCENE 10: Primacy of Wisdom in Buddhism & Classical Taoism */}
-      {between(t, c("consider the primacy of wisdom"), c("If steering the winds is not what liberates")) > 0 && (
-        <Scene>
-          <Title at={c("consider the primacy of wisdom")} color={GOLD}>The Primacy of Wisdom &amp; Being One with the Dao</Title>
-          <Items items={[
-            ["No school of Buddhism ever places energy practices above", 960, 240, <K c={GOLD} s={34}>Wisdom Realizing Emptiness Is the Sole Antidote</K>],
-            ["sole antidote to cyclic existence", 960, 320, <W c={CHALK} s={30}>Tsongkhapa: Energy practice is only a vehicle; wisdom alone cuts the root</W>],
-            ["winds to untie themselves without forceful manipulation", 960, 390, <W c={TEAL} s={28}>Dzogchen: Trekchö alone liberates; winds self-release (rang sar grol)</W>],
-            ["Even in classical Taoism", 960, 500, <K c={ICE} s={32}>Zhuangzi &amp; Liezi: Being One with the Dao Is Supreme</K>],
-            ["fasting the heart-mind", 960, 580, <W c={CHALK} s={28}>Fasting of the heart-mind (心斋) &amp; True Person breathing from the heels</W>],
-            ["looks down on those who merely puff and pant", 960, 650, <SK c={DIM} s={28} strikeAt={c("mechanical mastery of the breath is a secondary craft")}>Mere breath-gymnastics for longevity (吐故纳新)</SK>],
-            ["wandering freely and being one with", 960, 720, <Glow color={GOLD} size={32} serif>Free Wandering (逍遥游) · One with the Dao</Glow>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("consider the primacy of wisdom")} to={c("If steering the winds is not what liberates")}>
+        <Title at={c("consider the primacy of wisdom")} color={GOLD}>The Primacy of Wisdom &amp; Being One with the Dao</Title>
+        <Items items={[
+          ["No school of Buddhism ever places energy practices above", 960, 240, <K c={GOLD} s={34}>Wisdom Realizing Emptiness Is the Sole Antidote</K>],
+          ["sole antidote to cyclic existence", 960, 320, <W c={CHALK} s={30}>Tsongkhapa: Energy practice is only a vehicle; wisdom alone cuts the root</W>],
+          ["winds to untie themselves without forceful manipulation", 960, 390, <W c={TEAL} s={28}>Dzogchen: Trekchö alone liberates; winds self-release (rang sar grol)</W>],
+          ["Even in classical Taoism", 960, 500, <K c={ICE} s={32}>Zhuangzi &amp; Liezi: Being One with the Dao Is Supreme</K>],
+          ["fasting the heart-mind", 960, 580, <W c={CHALK} s={28}>Fasting of the heart-mind (心斋) &amp; True Person breathing from the heels</W>],
+          ["looks down on those who merely puff and pant", 960, 650, <SK c={DIM} s={28} strikeAt={c("mechanical mastery of the breath is a secondary craft")}>Mere breath-gymnastics for longevity (吐故纳新)</SK>],
+          ["wandering freely and being one with", 960, 720, <Glow color={GOLD} size={32} serif>Free Wandering (逍遥游) · One with the Dao</Glow>],
+        ]} />
+      </Scene>
 
       {/* SCENE 11: Why the Body Matters & Crown Caution */}
-      {between(t, c("If steering the winds is not what liberates"), c("remedy across all traditions is settling, not forcing")) > 0 && (
-        <Scene>
-          <Title at={c("If steering the winds is not what liberates")} color={ROSE}>Why the Body Matters &amp; Crown Warnings</Title>
-          <Items items={[
-            ["reification does not live only in philosophical concepts", 960, 240, <W c={CHALK} s={32}>Reification is held as bodily bracing and guarded breath</W>],
-            ["bound energy begins to release on its own", 960, 320, <K c={GOLD} s={30}>Insight frees bound energy; pliancy lets the view sink into the bones</K>],
-            ["essential practical caution: do not over-focus on the crown", 960, 440, <W c={WARM} s={34}>Caution: Do Not Over-Focus on the Crown or Brow</W>],
-            ["strain to hold attention high in the head", 960, 520, <SK c={DIM} s={28} strikeAt={c("chi-gong deviation")}>Holding attention high like a sentinel on duty</SK>],
-            ["chi-gong deviation", 480, 620, <Chip color={ROSE} size={28}>Qigong deviation (气功偏差)</Chip>],
-            ["disorder of the life-sustaining wind", 960, 620, <Chip color={WARM} size={28}>Srog 'dzin rlung disorder</Chip>],
-            ["Zen sickness", 1440, 620, <Chip color={VIOLET} size={28}>Hakuin's Zen sickness (禅病)</Chip>],
-            ["lungs felt parched, and his legs were like ice", 960, 710, <W c={DIM} s={26}>Symptoms: burning head pressure, heart palpitations, insomnia, ice feet</W>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("If steering the winds is not what liberates")} to={c("remedy across all traditions is settling, not forcing")}>
+        <Title at={c("If steering the winds is not what liberates")} color={ROSE}>Why the Body Matters &amp; Crown Warnings</Title>
+        <Items items={[
+          ["reification does not live only in philosophical concepts", 960, 240, <W c={CHALK} s={32}>Reification is held as bodily bracing and guarded breath</W>],
+          ["bound energy begins to release on its own", 960, 320, <K c={GOLD} s={30}>Insight frees bound energy; pliancy lets the view sink into the bones</K>],
+          ["essential practical caution: do not over-focus on the crown", 960, 440, <W c={WARM} s={34}>Caution: Do Not Over-Focus on the Crown or Brow</W>],
+          ["strain to hold attention high in the head", 960, 520, <SK c={DIM} s={28} strikeAt={c("chi-gong deviation")}>Holding attention high like a sentinel on duty</SK>],
+          ["chi-gong deviation", 480, 620, <Chip color={ROSE} size={28}>Qigong deviation (气功偏差)</Chip>],
+          ["disorder of the life-sustaining wind", 960, 620, <Chip color={WARM} size={28}>Srog 'dzin rlung disorder</Chip>],
+          ["Zen sickness", 1440, 620, <Chip color={VIOLET} size={28}>Hakuin's Zen sickness (禅病)</Chip>],
+          ["lungs felt parched, and his legs were like ice", 960, 710, <W c={DIM} s={26}>Symptoms: burning head pressure, heart palpitations, insomnia, ice feet</W>],
+        ]} />
+      </Scene>
 
       {/* SCENE 12: Safe Balancing & Uncontrived Luminous Clarity */}
-      {between(t, c("remedy across all traditions is settling, not forcing"), c("chest softens, and through it all, there is still no keeper") + 8) > 0 && (
-        <Scene>
-          <Title at={c("remedy across all traditions is settling, not forcing")} color={TEAL}>Settling into the Lower Field &amp; Uncontrived Clarity</Title>
-          <Items items={[
-            ["Drop the watcher in the head", 960, 240, <W c={TEAL} s={32}>Drop the watcher in the head · Settle into lower belly (丹田)</W>],
-            ["round vase, while keeping an unforced upright posture", 960, 310, <K c={GOLD} s={28}>Gentle vase breathing: soft fullness without chest clamping</K>],
-            ["Luminous clarity needs no pump and no watchman", 960, 420, <Glow color={ICE} size={40} serif>Luminous Clarity Needs No Pump and No Watchman</Glow>],
-            ["none of it is waiting for energy to be forced upward", 960, 500, <W c={CHALK} s={30}>Every sound, colour, and sensation is already clear in its very appearing</W>],
-            ["The view frees: it cuts the belief", 960, 610, <K c={GOLD} s={34}>The view frees; somatic balance roots</K>],
-            ["chest softens, and through it all, there is still no keeper", 960, 720, <W c={CHALK} s={32} serif>The breath descends, the chest softens, and through it all, there is still no keeper.</W>],
-          ]} />
-        </Scene>
-      )}
+      <Scene from={c("remedy across all traditions is settling, not forcing")} to={c("chest softens, and through it all, there is still no keeper") + 8}>
+        <Title at={c("remedy across all traditions is settling, not forcing")} color={TEAL}>Settling into the Lower Field &amp; Uncontrived Clarity</Title>
+        <Items items={[
+          ["Drop the watcher in the head", 960, 240, <W c={TEAL} s={32}>Drop the watcher in the head · Settle into lower belly (丹田)</W>],
+          ["round vase, while keeping an unforced upright posture", 960, 310, <K c={GOLD} s={28}>Gentle vase breathing: soft fullness without chest clamping</K>],
+          ["Luminous clarity needs no pump and no watchman", 960, 420, <Glow color={ICE} size={40} serif>Luminous Clarity Needs No Pump and No Watchman</Glow>],
+          ["none of it is waiting for energy to be forced upward", 960, 500, <W c={CHALK} s={30}>Every sound, colour, and sensation is already clear in its very appearing</W>],
+          ["The view frees: it cuts the belief", 960, 610, <K c={GOLD} s={34}>The view frees; somatic balance roots</K>],
+          ["chest softens, and through it all, there is still no keeper", 960, 720, <W c={CHALK} s={32} serif>The breath descends, the chest softens, and through it all, there is still no keeper.</W>],
+        ]} />
+      </Scene>
     </AbsoluteFill>
   );
 };

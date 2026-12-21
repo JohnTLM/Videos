@@ -14,3 +14,4 @@ The video for the page *Luminous Clarity: What MMK Lacks* (atr-passerby.com, `#a
 - Built 2026-12-21 in a cloud session: `aa84-luminous-clarity.mp4`, **14:15** (855.5 s), **116537314 bytes**, 1080p,
   252 subtitle cues. Sent to the owner to upload (Unlisted). Server note: thusness-website
   `server/TASK-luminous-clarity-video.md` (draft).
+- **On YouTube, 21 Dec 2026:** [`wpZj5LMLbNk`](https://youtu.be/wpZj5LMLbNk) (Unlisted, 14:16 on YouTube, 116,537,314 bytes as built; in playlists `PLPlnPvDUj6mE` *Post Anatta Insights* and *Bonus Articles*, both added from the owner's phone). Texts from `youtube-after-anatta-aa84.md` applied by the server; on the page https://atr-passerby.com/luminous-clarity-what-mmk-lacks/.

@@ -1,5 +1,7 @@
 # YouTube upload: Luminous Clarity: What MMK Lacks (AA84, 2026-12-21)
 
+**On YouTube:** [`wpZj5LMLbNk`](https://youtu.be/wpZj5LMLbNk), uploaded 21 Dec 2026 (Unlisted, 14:16, playlist `PLPlnPvDUj6mE` *Post Anatta Insights* and *Bonus Articles* `PLCph_F1_eo6o`). The server applied entry 1 below on 21 Dec 2026.
+
 The owner uploads it to YouTube as **Unlisted**, like the other After Anatta videos. The server finds the upload, puts
 these texts on it, adds it to the *Post Anatta Insights* playlist (`PLPlnPvDUj6mE`) and puts it in the video box of the
 page `#aa-luminous-clarity` (atr-passerby.com/luminous-clarity-what-mmk-lacks/).

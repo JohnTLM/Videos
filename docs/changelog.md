@@ -344,3 +344,10 @@ bytes, sent to the owner to replace the first upload. YouTube chapter times upda
 - The owner's upload of EP106 (*What Exactly Is "Designation"?*) matched by length and size: YouTube `5dqQS8EULcs`
   (13:29, 111,641,858 bytes, 1920×1080, 12:17 pm SGT). Texts from `youtube-ep106.md` set, Unlisted, in *Bonus
   Articles*; on the site's page (thusness-website #2185). Id recorded in `README-ep106-merely-designated.md`.
+
+## 2026-12-21 — AA84 live (server)
+
+- The owner's upload of AA84 (*Luminous Clarity: What MMK Lacks*) matched by length and size: YouTube `wpZj5LMLbNk`
+  (14:16, 116,537,314 bytes, 1920×1080, 4:42 pm SGT). Texts from `youtube-after-anatta-aa84.md` entry 1 set (26 tags
+  read back), Unlisted; already in *Post Anatta Insights* and *Bonus Articles* from the owner's phone. Id recorded in
+  `README-aa84-luminous-clarity.md` and the texts file.
