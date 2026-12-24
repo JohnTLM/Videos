@@ -526,21 +526,22 @@ def build_cinema_mix(chdir, nn, intro, narr, title_sec, total, work, use_ambient
         "aecho=0.85:0.88:22:0.045,"
         "loudnorm=I=-16:TP=-1.5:LRA=11"
     )
+    # The delay comes before the voice filters: placed after loudnorm (with apad + atrim) it is lost and the voice starts at 0.
     delay_body = int(round(title_sec * 1000))
     cmd = [FFMPEG, "-y"]
     if intro:
         delay_intro = int(round(INTRO_START * 1000))
         cmd += ["-i", str(intro), "-i", str(narr)]
         v_chain = (
-            f"[0:a]{voice_fx},aformat=channel_layouts=stereo,adelay={delay_intro}|{delay_intro},apad,atrim=0:{total:.3f}[vi];"
-            f"[1:a]{voice_fx},aformat=channel_layouts=stereo,adelay={delay_body}|{delay_body},apad,atrim=0:{total:.3f}[vb];"
+            f"[0:a]adelay={delay_intro}:all=1,{voice_fx},aformat=channel_layouts=stereo,apad,atrim=0:{total:.3f}[vi];"
+            f"[1:a]adelay={delay_body}:all=1,{voice_fx},aformat=channel_layouts=stereo,apad,atrim=0:{total:.3f}[vb];"
             f"[vi][vb]amix=inputs=2:duration=longest:normalize=0"
         )
         next_idx = 2
     else:
         cmd += ["-i", str(narr)]
         v_chain = (
-            f"[0:a]{voice_fx},aformat=channel_layouts=stereo,adelay={delay_body}|{delay_body},apad,atrim=0:{total:.3f}"
+            f"[0:a]adelay={delay_body}:all=1,{voice_fx},aformat=channel_layouts=stereo,apad,atrim=0:{total:.3f}"
         )
         next_idx = 1
 
