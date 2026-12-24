@@ -20,7 +20,10 @@ export const makeRoot = (mod: ChapterModule): React.FC => {
       height={1080}
       durationInFrames={300}
       defaultProps={empty}
-      calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.durationSec * 30) })}
+      calculateMetadata={({ props }) => {
+        const fps = props.fps ?? (props.style === "cinema" ? 24 : 30);
+        return { fps, durationInFrames: Math.round(props.durationSec * fps) };
+      }}
     />
   );
 };

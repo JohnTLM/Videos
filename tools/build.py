@@ -20,21 +20,23 @@ PREFIX = SERIES.get("drawing_prefix", "Ch")                 # drawings: REMOTION
 INTRO_WORD = SERIES.get("intro_word", "Chapter")            # spoken and shown: "<INTRO_WORD> N. Title."
 MIN_WORDS = SERIES.get("min_words", 450)
 FP = SERIES.get("folder_prefix", "ch")                    # folders and files: <FP>NN-slug/, <FP>NN-script.md
-VOICE, RATE, PITCH = "en-US-AndrewNeural", "-8%", "-2Hz"   # used when a script names a voice directly
-# `voice: male` / `voice: female` in a script's front matter: the most natural-sounding free voices
+VOICE, RATE, PITCH = "en-US-EmmaMultilingualNeural", "+0%", "+0Hz"   # default voice when a script omits `voice:`
+# `voice: female` (default) / `voice: male` / `voice: ava` in a script's front matter: natural free edge-tts voices
 VOICES = {
-    "male": ("en-US-AndrewNeural", "-8%", "-2Hz"),                 # warm, confident (the owner's choice)
-    "female": ("en-US-AvaMultilingualNeural", "-6%", "+0Hz"),      # expressive, caring (the owner's choice)
+    "female": ("en-US-EmmaMultilingualNeural", "+0%", "+0Hz"),     # lively, warm, conversational (owner's default, Dec 2026)
+    "ava": ("en-US-AvaMultilingualNeural", "+2%", "+2Hz"),         # expressive female alternative
+    "male": ("en-US-AndrewNeural", "-8%", "-2Hz"),                 # warm, calm documentary male
 }
 NO_INTRO_LEAD = 0.8    # with `intro: no`, seconds of background before the narration starts
-PARA_GAP = 0.7          # seconds of silence between paragraphs
+PARA_GAP = 0.7          # seconds of silence between normal paragraphs
+ACT_GAP = 1.5           # seconds of contemplative silence at a standalone `---` act break in the script
 TITLE_S, TAIL_S, FADE_S = 5.0, 2.0, 1.5
 INTRO_START = 1.2      # the spoken "Chapter N. Title." starts this far into the title card
 # Remotion project (src/chapters/ChNN.tsx per chapter): REMOTION_DIR if set, else the copy in this repository
 # (tools/explainer in JohnTLM/Videos), else the owner's Windows folder.
 REMOTION = Path(os.environ.get("REMOTION_DIR") or (CODE / "explainer" if (CODE / "explainer" / "package.json").exists()
                                                  else r"C:\dev\video-tools\explainer"))
-W, H, FPS = 1920, 1080, 30
+W, H, FPS, CINEMA_FPS = 1920, 1080, 30, 24
 # libass scales these from a 288-line script to 1080p (x3.75): size 17 ~ 64 px, margin 22 ~ 82 px.
 # Keeps two subtitle lines below y = -2.1 in the scene drawings.
 SUB_STYLE = ("FontName={font},FontSize=17,PrimaryColour=&H00EDEDED,OutlineColour=&H80000000,"
@@ -179,8 +181,16 @@ def read_script(path):
     for line in front.splitlines():
         k, _, v = line.partition(":")
         meta[k.strip()] = v.strip().strip('"')
-    paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
-    return text, meta, paras
+    raw_blocks = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
+    paras, gaps = [], []
+    for blk in raw_blocks:
+        if blk == "---":
+            if gaps:
+                gaps[-1] = ACT_GAP
+        else:
+            paras.append(blk)
+            gaps.append(PARA_GAP)
+    return text, meta, paras, gaps
 
 
 def update_script_words(path, text, paras):
@@ -215,14 +225,25 @@ def reverse_pron(s, pron):
 
 # ---------------------------------------------------------------- TTS
 def resolve_voice(meta):
-    """(voice, rate, pitch) from the script's `voice:` field: male, female, or an exact edge-tts voice name."""
-    v = meta.get("voice", "male").strip()
+    """(voice, rate, pitch) from the script's `voice:` field: female (default: Emma), male (Andrew), ava, or exact edge-tts name."""
+    v = meta.get("voice", "female").strip()
     return VOICES.get(v.lower(), (v, RATE, PITCH))
 
 
 def wants_intro(meta):
     """`intro: no` starts the video without the chapter number and title (no title card, nothing spoken)."""
     return meta.get("intro", "yes").strip().lower() not in ("no", "off", "false", "0")
+
+
+def wants_cinema(meta):
+    """`style: cinema` enables 24 fps, 2.22:1 matte subtitles, PNG film grain, studio voice warmth, and subtle ambient bed."""
+    return meta.get("style", "classic").strip().lower() == "cinema"
+
+
+def wants_ambient(meta):
+    """Ambient score defaults on in cinema mode and off in classic mode; override with `ambient: yes/no`."""
+    default = "yes" if wants_cinema(meta) else "no"
+    return meta.get("ambient", default).strip().lower() not in ("no", "off", "false", "0")
 
 
 async def tts_paragraph(text, mp3_path, voice=(VOICE, RATE, PITCH)):
@@ -272,8 +293,10 @@ def align(tokens, words):
     return out
 
 
-def synthesize(paras_spoken, work, voice=(VOICE, RATE, PITCH)):
-    """TTS each paragraph, join with pauses. Returns raw wav path and aligned tokens."""
+def synthesize(paras_spoken, work, voice=(VOICE, RATE, PITCH), gaps=None):
+    """TTS each paragraph, join with pauses (PARA_GAP, or ACT_GAP at `---`). Returns raw wav path and aligned tokens."""
+    if gaps is None:
+        gaps = [PARA_GAP] * len(paras_spoken)
     timed, parts, t0 = [], [], 0.0
     for n, para in enumerate(paras_spoken):
         mp3 = work / f"p{n:02d}.mp3"
@@ -299,13 +322,13 @@ def synthesize(paras_spoken, work, voice=(VOICE, RATE, PITCH)):
         for tok, s, e in align(para.split(), words):
             timed.append((tok, s + t0, e + t0, n))
         parts.append(mp3)
-        t0 += d + PARA_GAP
+        t0 += d + gaps[n]
     # concat with silences
     cmd, filt, labels = [FFMPEG, "-y"], [], []
     for p in parts:
         cmd += ["-i", str(p)]
     for k in range(len(parts)):
-        filt.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=mono,apad=pad_dur={PARA_GAP}[a{k}]")
+        filt.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=mono,apad=pad_dur={gaps[k]}[a{k}]")
         labels.append(f"[a{k}]")
     filt.append("".join(labels) + f"concat=n={len(parts)}:v=0:a=1[out]")
     raw = work / "raw.wav"
@@ -492,7 +515,78 @@ def speak_intro(chdir, nn, line, pron, work, voice=(VOICE, RATE, PITCH)):
     return out, duration(out)
 
 
-def render_remotion(chdir, nn, slug, label, title, title_sec, intro, narr, total, timed, cues, scenes_tsx, word=None):
+def build_cinema_mix(chdir, nn, intro, narr, title_sec, total, work, use_ambient=True):
+    """Master intro + body voice with subtle studio warmth and (optionally) mix a quiet D-sus2 ambient bed with ducking."""
+    out = work / f"{FP}{nn}-cinema-mix.mp3"
+    voice_fx = (
+        "aresample=48000,"
+        "highpass=f=80,"
+        "equalizer=f=210:t=q:w=1.2:g=1.5,"
+        "equalizer=f=7200:t=q:w=2.0:g=-1.6,"
+        "aecho=0.85:0.88:22:0.045,"
+        "loudnorm=I=-16:TP=-1.5:LRA=11"
+    )
+    delay_body = int(round(title_sec * 1000))
+    cmd = [FFMPEG, "-y"]
+    if intro:
+        delay_intro = int(round(INTRO_START * 1000))
+        cmd += ["-i", str(intro), "-i", str(narr)]
+        v_chain = (
+            f"[0:a]{voice_fx},aformat=channel_layouts=stereo,adelay={delay_intro}|{delay_intro},apad,atrim=0:{total:.3f}[vi];"
+            f"[1:a]{voice_fx},aformat=channel_layouts=stereo,adelay={delay_body}|{delay_body},apad,atrim=0:{total:.3f}[vb];"
+            f"[vi][vb]amix=inputs=2:duration=longest:normalize=0"
+        )
+        next_idx = 2
+    else:
+        cmd += ["-i", str(narr)]
+        v_chain = (
+            f"[0:a]{voice_fx},aformat=channel_layouts=stereo,adelay={delay_body}|{delay_body},apad,atrim=0:{total:.3f}"
+        )
+        next_idx = 1
+
+    if use_ambient:
+        amb_src = ASSETS / "music.mp3"
+        if amb_src.exists():
+            cmd += ["-stream_loop", "-1", "-i", str(amb_src)]
+            amb_chain = (
+                f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=stereo,volume=-26dB,"
+                f"atrim=0:{total:.3f},afade=in:st=0:d=2.2,afade=out:st={max(0, total-2.4):.3f}:d=2.4[amb]"
+            )
+        else:
+            # Built-in copyright-free warm D-sus2 stereo ambient cinema bed (pure FFmpeg, zero extra Python packages)
+            expr_l = (
+                "0.030*(0.75+0.25*sin(2*PI*0.06*t))*(sin(2*PI*73.30*t)+0.24*sin(2*PI*146.60*t))"
+                "+0.022*(0.75+0.25*sin(2*PI*0.075*t+1.2))*(sin(2*PI*109.85*t)+0.18*sin(2*PI*219.70*t))"
+                "+0.015*(0.75+0.25*sin(2*PI*0.088*t+2.1))*sin(2*PI*146.64*t)"
+                "+0.012*(0.75+0.25*sin(2*PI*0.068*t+0.8))*sin(2*PI*164.58*t)"
+            )
+            expr_r = (
+                "0.030*(0.75+0.25*sin(2*PI*0.06*t+0.4))*(sin(2*PI*73.53*t)+0.24*sin(2*PI*147.06*t))"
+                "+0.022*(0.75+0.25*sin(2*PI*0.075*t+1.6))*(sin(2*PI*110.15*t)+0.18*sin(2*PI*220.30*t))"
+                "+0.015*(0.75+0.25*sin(2*PI*0.088*t+2.5))*sin(2*PI*147.02*t)"
+                "+0.012*(0.75+0.25*sin(2*PI*0.068*t+1.2))*sin(2*PI*165.04*t)"
+            )
+            cmd += ["-f", "lavfi", "-i", f"aevalsrc='{expr_l}|{expr_r}':s=48000:d={total:.3f}"]
+            amb_chain = (
+                f"[{next_idx}:a]lowpass=f=480,afade=in:st=0:d=2.2,"
+                f"afade=out:st={max(0, total-2.4):.3f}:d=2.4[amb]"
+            )
+        fc = (
+            f"{v_chain},asplit=2[v_sc][v_mix];"
+            f"{amb_chain};"
+            f"[amb][v_sc]sidechaincompress=threshold=0.025:ratio=2.5:attack=160:release=900[amb_d];"
+            f"[v_mix][amb_d]amix=inputs=2:duration=first:normalize=0,"
+            f"afade=out:st={max(0, total-FADE_S):.3f}:d={FADE_S:.3f}[mix]"
+        )
+    else:
+        fc = f"{v_chain},afade=out:st={max(0, total-FADE_S):.3f}:d={FADE_S:.3f}[mix]"
+
+    run(cmd + ["-filter_complex", fc, "-map", "[mix]", "-ar", "48000", "-ac", "2", "-b:a", "192k", str(out)])
+    return out
+
+
+def render_remotion(chdir, nn, slug, label, title, title_sec, intro, narr, total, timed, cues, scenes_tsx,
+                    word=None, cinema=False, mix_audio=None, title_plate=None):
     """intro: the spoken title mp3, or None for a video that starts without chapter number and title.
     word: a script's own `label:` (e.g. "After Anatta · A koan"), shown on the title card instead of word + number."""
     pub = REMOTION / "public"
@@ -501,13 +595,25 @@ def render_remotion(chdir, nn, slug, label, title, title_sec, intro, narr, total
     if intro:
         shutil.copy(intro, pub / f"{tag}{intro.name}")
     shutil.copy(narr, pub / f"{tag}{narr.name}")
+    mix_name = ""
+    if mix_audio:
+        mix_name = f"{tag}{mix_audio.name}"
+        shutil.copy(mix_audio, pub / mix_name)
+    if cinema and (ASSETS / "grain.png").exists() and not (pub / "grain.png").exists():
+        shutil.copy(ASSETS / "grain.png", pub / "grain.png")
     bonus = label.lower() == "bonus"   # `chapter: bonus` → title card "BONUS", no number
+    fps = CINEMA_FPS if cinema else FPS
     props = {"chapter": int(nn), "chapterLabel": "" if bonus or word else label,
              "labelWord": word or ("Bonus" if bonus else INTRO_WORD),
              "title": title, "titleSec": round(title_sec, 3),
              "showTitle": intro is not None, "introAudio": f"{tag}{intro.name}" if intro else "", "introStart": INTRO_START,
              "narration": f"{tag}{narr.name}", "durationSec": round(total, 3),
-             "words": [list(t) for t in timed], "cues": [{"s": s, "e": e, "lines": lines} for s, e, lines in cues]}
+             "words": [list(t) for t in timed], "cues": [{"s": s, "e": e, "lines": lines} for s, e, lines in cues],
+             "style": "cinema" if cinema else "classic", "fps": fps}
+    if mix_name:
+        props["mixAudio"] = mix_name
+    if title_plate:
+        props["titlePlate"] = title_plate
     pfile = chdir / "_work" / "props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
     # each chapter gets its own entry, so it bundles alone (other chapters' files cannot break it)
@@ -520,11 +626,13 @@ def render_remotion(chdir, nn, slug, label, title, title_sec, intro, narr, total
     browser = [f"--browser-executable={os.environ['REMOTION_BROWSER']}"] if os.environ.get("REMOTION_BROWSER") else []
     # VIDEO_HEIGHT=720: a smaller, faster render (1280x720, a little more compression); the default stays 1080p.
     small = os.environ.get("VIDEO_HEIGHT") == "720"
-    size = ["--scale", str(720 / H), "--crf", "23"] if small else ["--crf", "20"]
-    # REMOTION_CONCURRENCY: frames drawn at once (Remotion's default is half the cores)
+    crf = ("22" if small else "18") if cinema else ("23" if small else "20")
+    size = ["--scale", str(720 / H), "--crf", crf] if small else ["--crf", crf]
+    # REMOTION_CONCURRENCY: frames drawn at once (set 8-10 on a 12-core desktop); REMOTION_GL=angle uses desktop GPU
     conc = ["--concurrency", os.environ["REMOTION_CONCURRENCY"]] if os.environ.get("REMOTION_CONCURRENCY") else []
+    gl = ["--gl", os.environ["REMOTION_GL"]] if os.environ.get("REMOTION_GL") else []
     run(["npx.cmd" if os.name == "nt" else "npx", "remotion", "render", f"src/entries/{name}.ts", "Chapter", str(tmp), f"--props={pfile}", "--codec", "h264",
-         "--audio-bitrate", "192k" if not small else "128k", "--log", "error"] + size + conc + browser, cwd=REMOTION)
+         "--audio-bitrate", "192k" if not small else "128k", "--log", "error"] + size + conc + gl + browser, cwd=REMOTION)
     mp4 = chdir / f"{FP}{nn}-{slug}.mp4"
     shutil.copy(tmp, mp4)
     shutil.copy(scenes_tsx, chdir / f"{FP}{nn}-scenes.tsx")   # keep a copy of the drawings with the book
@@ -547,6 +655,8 @@ def backup_engine():
         shutil.copytree(REMOTION / "src", dest / "explainer" / "src", dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns("entries"))
         shutil.copytree(REMOTION / "public" / "fonts", dest / "explainer" / "public" / "fonts", dirs_exist_ok=True)
+        if (REMOTION / "public" / "grain.png").exists():
+            shutil.copy(REMOTION / "public" / "grain.png", dest / "explainer" / "public" / "grain.png")
         mods = sorted((Path.home() / ".claude" / "dev-mods").glob("*/video-progress"), key=lambda p: p.stat().st_mtime)
         if mods:
             # skip the engine-generated type files under .claude-plugin (large; rewritten on load)
@@ -590,7 +700,7 @@ def build(chdir, skip_existing=False):
     title_path, sub_family = ensure_fonts()
     bg = ensure_background()
     pron = load_pron(chdir)
-    text, meta, paras = read_script(script)
+    text, meta, paras, gaps = read_script(script)
     words = update_script_words(script, text, paras)
 
     spoken = [apply_pron(p, pron) for p in paras]
@@ -602,17 +712,18 @@ def build(chdir, skip_existing=False):
     voice = resolve_voice(meta)
     cache = work / "timed.json"
     cached = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
-    # caches made before voices were switchable were all the old fixed voice
+    # caches made before voices/gaps were switchable used the old defaults
     same_voice = cached.get("voice", [VOICE, RATE, PITCH]) == list(voice)
-    if cached.get("text") == spoken and same_voice and narr.exists():
+    same_gaps = cached.get("gaps", [PARA_GAP] * len(spoken)) == gaps
+    if cached.get("text") == spoken and same_voice and same_gaps and narr.exists():
         timed = [tuple(t) for t in cached["timed"]]
         print(f"{FP}{nn}: narration unchanged, reusing audio")
     else:
         print(f"{FP}{nn}: recording narration with {voice[0]}")
-        raw, timed = synthesize(spoken, work, voice)
+        raw, timed = synthesize(spoken, work, voice, gaps=gaps)
         run([FFMPEG, "-y", "-i", str(raw), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000",
              "-b:a", "192k", str(narr)])
-        cache.write_text(json.dumps({"text": spoken, "voice": list(voice), "timed": timed}, ensure_ascii=False), encoding="utf-8")
+        cache.write_text(json.dumps({"text": spoken, "voice": list(voice), "gaps": gaps, "timed": timed}, ensure_ascii=False), encoding="utf-8")
     narr_dur = duration(narr)
     if os.environ.get("VOICE_ONLY"):   # record (and cache) the narration now; a later run draws and renders
         print(f"{FP}{nn}: voice only, narration {narr_dur:.1f}s")
@@ -634,8 +745,10 @@ def build(chdir, skip_existing=False):
         write_srt(cues, chdir / f"{FP}{nn}.srt")
         problems = check_srt(cues)
         total = title_sec + narr_dur + TAIL_S + FADE_S
+        cinema = wants_cinema(meta)
+        mix_audio = build_cinema_mix(chdir, nn, intro, narr, title_sec, total, work, use_ambient=wants_ambient(meta)) if (cinema or wants_ambient(meta)) else None
         mp4 = render_remotion(chdir, nn, slug, label, meta["title"], title_sec, intro, narr, total, timed, cues, scenes_tsx,
-                             word=meta.get("label"))
+                              word=meta.get("label"), cinema=cinema, mix_audio=mix_audio, title_plate=meta.get("title_plate"))
     else:
         cues = build_cues(timed, pron)
         write_srt(cues, chdir / f"{FP}{nn}.srt")

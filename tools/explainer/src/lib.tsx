@@ -338,3 +338,7 @@ export const Subtitles: React.FC<{ cues: Cue[] }> = ({ cues }) => {
     </div>
   );
 };
+
+// Re-export hybrid cinema + editorial logic diagram components (used by `style: cinema` chapters)
+export * from "./cinema";
+

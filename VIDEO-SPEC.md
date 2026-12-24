@@ -8,8 +8,9 @@ steps, Windows layout, first pilot) is `chapter-builder/VIDEO-SPEC-original.md`.
 
 ## 1. Goal
 
-A calm, documentary-style narrated video: a script (`.md`), its narration (`.mp3`, Andrew), subtitles timed to the
-audio (`.srt`, also burned in), and the video (`.mp4`) with a spoken title and animated drawings.
+A calm, documentary-style narrated video: a script (`.md`), its narration (`.mp3`, default female voice **Emma**),
+subtitles timed to the audio (`.srt`, also burned in cleanly inside the lower cinema matte), and the video (`.mp4`)
+with a spoken title, restrained editorial logic diagrams, and chiaroscuro visual plates.
 
 ## 2. Where files go
 
@@ -23,12 +24,13 @@ video. What is saved in git: `CLAUDE.md`.
 |---|---|
 | Chapter length | **3:00–4:30** of narration (about **450–550 words**) |
 | Bonus-article length | **10–12 min**, longer when the article is rich (about 1,800–2,000 words or more); §3.1 |
-| Voice | edge-tts `en-US-AndrewNeural`, `--rate=-8%`, `--pitch=-2Hz` (free) |
-| Picture | 1920×1080, 30 fps, H.264 `-crf 20` |
-| Audio | AAC 192 kbps, 48 kHz, -16 LUFS |
-| Opening | title card with the spoken "Chapter N. Title." (§7) |
-| Subtitles | burned in, at most 2 lines of 42 characters, 1.2–6 s per cue; the `.srt` kept beside the video |
-| End | 2 s of background after the narration, then a 1.5 s fade to black |
+| Voice (default) | edge-tts `en-US-EmmaMultilingualNeural`, `--rate=+0%`, `--pitch=+0Hz` (free; `voice: male` selects Andrew) |
+| Picture | 1920×1080, **24 fps** (`style: cinema`, `-crf 18`; legacy `style: classic` stays 30 fps, `-crf 20`) |
+| Audio | AAC 192 kbps, 48 kHz, -16 LUFS; studio warmth + quiet sidechain-ducked D-sus2 ambient bed in `style: cinema` |
+| Pauses | `0.7 s` at paragraph breaks; `1.5 s` contemplative act pause at a standalone `---` line in the script |
+| Opening | understated cinema title card with the spoken "Chapter N. Title." (§7) |
+| Subtitles | burned in inside the lower 2.22:1 cinema matte (`style: cinema`), at most 2 lines of 42 characters, 1.2–6 s per cue; `.srt` kept beside the video |
+| End | 2 s of stillness after the narration, then a 1.5 s fade to black |
 
 ### 3.1 Bonus-article videos (owner, 2026-10-24)
 
@@ -47,12 +49,13 @@ title: "<Exact chapter title from the manuscript>"
 source_words: <word count of the original chapter>
 script_words: <word count of the narration body>
 intro: yes          (§7)
-voice: male         (§7)
+voice: female       (§7; default: Emma; male = Andrew)
+style: cinema       (§7; 24 fps, cinema matte, ambient bed, film grain)
 ---
 
 # Chapter 1 — <Title>
 
-<Narration body: plain paragraphs only.>
+<Narration body: plain paragraphs; put a standalone `---` line between major acts for a 1.5 s breath pause.>
 ```
 
 `chNN-narration.txt` is the narration body only (no front matter, no heading): the text sent to the voice after the
@@ -65,7 +68,8 @@ voice: male         (§7)
 - Define a technical term in plain words the first time (*śūnyatā*, *Prāsaṅgika*, *svabhāva*).
 - Prefer concrete, present-moment images (holding a phone, the coldness of ice). Invite the listener to notice their
   own experience, but do not sound like a meditation guide.
-- Paragraph breaks where a pause belongs (the voice pauses there).
+- Paragraph breaks where a pause belongs (`0.7 s`); put a standalone `---` line where a major act break needs a longer
+  `1.5 s` contemplative breath.
 - Open with a line that draws the listener in, not a summary. Close with one quiet line that settles the point; no
   "next time…" teaser.
 
@@ -96,37 +100,43 @@ who checks how it sounds.
 
 ## 6. Audio and subtitles
 
-`build.py` records one paragraph at a time (pausing at paragraph breaks), normalises loudness and times the subtitles
-from the audio (§3). The voice is cached, so a rebuild after a drawing change is quick.
+`build.py` records one paragraph at a time (pausing at paragraph breaks and `---` act breaks), normalises loudness,
+and in `style: cinema` applies light studio vocal warmth and mixes a quiet sidechain-ducked ambient bed. Subtitles are
+timed from the audio (§3). The voice is cached, so a rebuild after a visual change is quick.
 
 ## 7. Visuals
 
 ### Switches (script front matter)
 
 - `intro: yes` = title card and spoken "Chapter N. Title."; `no` = straight into the narration.
-- `voice: male` = Andrew (`en-US-AndrewNeural`); `female` = Ava (`en-US-AvaMultilingualNeural`); or an exact edge-tts
-  name.
+- `voice: female` = **Emma** (`en-US-EmmaMultilingualNeural`, `+0%`, default); `male` = Andrew (`en-US-AndrewNeural`,
+  `-8%`, `-2Hz`); `ava` = Ava (`en-US-AvaMultilingualNeural`, `+2%`, `+2Hz`); or any exact edge-tts name.
+- `style: cinema` = 24 fps, 2.22:1 cinema matte with lower-bar subtitles, fast PNG film grain, studio voice warmth,
+  and quiet ambient bed (`ambient: no` disables the bed; `title_plate: <path-in-public>` puts a chiaroscuro plate
+  behind the title card). Omitting `style:` keeps legacy `classic` mode for existing chapters.
 
-Missing settings mean `intro: yes` and `voice: male`. Changing the voice re-records the narration; changing `intro`
-only re-renders the picture.
+Changing the voice or `---` pauses re-records the narration; changing visuals or `intro` only re-renders the picture.
 
-### Drawings (Remotion; owner's choice, October 2026)
+### Hybrid Cinema + Editorial Logic Diagrams (Remotion; owner's choice, Dec 2026)
 
-Never plain narration: animated drawings explain what is said, **as a teacher explains to a student at a board**.
-Each video has `tools/explainer/src/chapters/<PREFIX>NN.tsx` (registered in `src/Chapter.tsx`): a `PHRASES` list copied
-word for word from the script in order, and a `Body` of scenes; shared parts are in `src/lib.tsx`. `build.py` copies
-it beside the video as `<prefix>NN-scenes.tsx`.
+Never plain narration, and never stacked neon bullet chips. Visuals alternate seamlessly inside one restrained
+**dark-gallery documentary cinema** world (`src/cinema.tsx`, re-exported from `src/lib.tsx`):
 
-- Each drawing waits for its phrase. Phrases must not contain words the pronunciation map respells (Madhyamaka,
-  svabhāva...), because cues are matched on the spoken text.
-- Draw the text's own examples (phone, ice, river, traveller...) and simple diagrams of the argument. One idea on the
-  board at a time; clear it between ideas.
-- **The stance (§4) applies to pictures too:** never draw relation, process or awareness as a ground or base layer;
-  show a "ground" only to remove it.
-- Keep drawings clear of the subtitles at the bottom.
-- Colours: chalk `#ECE7DA`, dim `#8A8475`, gold `#C9B37E` (emphasis), ice `#9CC3D5`, warm `#D9876C` (crossing out).
-  A series may set its own (Anatta to Emptiness: its spec §5).
-- `build.py` reports any drawing that falls behind the narration (`LATE`); fix those.
+- **Chiaroscuro plates (`CinemaPlate`)** for openings, concrete sensory anchors (bird outside a window, beach sand,
+  glass and caustics, brass oil lamp), and quiet landings—with slow Ken Burns motion and generous dark negative space.
+- **Spatial editorial logic diagrams (`CinemaBackdrop`, `EditorialHeader`, `DiagramNode`, `InkArrow`, `TugOfWar`,
+  `SingleStrokeRing`)** for arguments, contrasts, reversals, and dismantling metaphors—clear visual logic without neon
+  glows or stick figures.
+- **No triple text redundancy:** the voice speaks the script and subtitles sit cleanly in the lower cinema matte. Show
+  at most one crisp focal visual or one short Cormorant Garamond phrase on screen at a time; clear it between ideas.
+- **The stance (§4) applies to pictures too:** never draw relation, process, luminosity, or awareness as a ground or
+  base layer; show a "ground" or inherent extreme only to strike or remove it.
+- **Cinema palette (`src/cinema.tsx`):** obsidian `#07080B`, matte `#050608`, warm parchment `#EFE9DC`, stone
+  `#9E9787`, antique gold `#C9A96E`, celadon `#8FAFB8`, terracotta `#C46A52` (crossing out).
+- Each video has `tools/explainer/src/chapters/<PREFIX>NN.tsx`: a `PHRASES` list copied word for word from the script
+  in order (avoiding respelled names from `pronunciation.json`), and a `Body` of scenes. `build.py` copies it beside
+  the video as `<prefix>NN-scenes.tsx` and reports any `LATE` cue.
+- **Desktop speed tip:** on a 12-core desktop, set `REMOTION_CONCURRENCY=8` (or `10`) and `REMOTION_GL=angle`.
 
 ## 8. Assembly
 
