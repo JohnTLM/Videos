@@ -24,3 +24,9 @@ site page** (EBooks `Bonus Articles/no-essence-no-lag/`), so there is no video b
   `loudnorm` (with `apad` + `atrim`), where ffmpeg 9.1 loses it, so the title and the narration both started at 0 and
   the narration ran 12.6 s ahead of the pictures. Fixed in `tools/build.py` (delay first); audio rebuilt and re-attached,
   pictures not re-rendered. Any other `style: cinema` or ambient video built before this fix has the same fault.
+- **Rebuilt 2026-12-24, late evening (owner: "Add the meditation section to the video"; "Use Unobstructed Plasticity and
+  Mipham's Union of Appearances and Emptiness").** New title *No Essence, No Lag: Unobstructed Plasticity and Mipham’s
+  Union of Appearance and Emptiness* ("Appearance" kept singular, as in the article). New act after "dropping even
+  luminous": *Unobstructed plasticity and non-meditation* (scenes S44 to S47), and a fifth *Try it* step. Now 2,391
+  words, **15:30** (929.8 s), **163297809 bytes**, 283 subtitle cues. This replaces the 13:51 build; the owner's first
+  YouTube upload (`PfIeBa14QBU`, a 720p copy of the 13:51 build) is out of date.
