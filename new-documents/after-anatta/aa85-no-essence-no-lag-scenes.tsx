@@ -45,7 +45,12 @@ export const PHRASES = [
   "Right inside the blazing vividness", "You taste it as unobstructed", "Total vividness", "zero weight", "zero edges",
   "zero resistance", "zero core", "Watch what happens as that taste", "Then, slowly", "The bird still calls",
   "The sand is still warm", "The ice is still cold", "But the absence of any fixed nature", "When even",
-  "One releases into an immense", "Not even a jewel", "This brings us to", "His signature teaching",
+  "One releases into an immense", "Not even a jewel",
+  "Let me put the whole", "is not anything at all", "Dependent arising is just", "In experience it is",
+  "A substance, or a foundational", "So the path of such", "in all activities", "That is meditation", "since this negates",
+  "When all activities are meditation", "Meditation is singled out", "When walking, working", "no meditator is found",
+  "So all activities are it", "Two guards here", "Effortless is not careless", "is not a higher state",
+  "This brings us to", "His signature teaching",
   "He rejects the old view", "If seed and sprout were one", "then fire and water", "He also refuses to treat",
   "What appears is empty", "On life and death he says", "A continuum is only a label", "And in a short manual",
   "is still conceptual", "When even that drops", "the all-pervading space", "He closes with a warning",
@@ -53,7 +58,7 @@ export const PHRASES = [
   "Life, death and identity", "Logic that clears the ground", "And the last subtle focus", "Where do I gently part",
   "The doorway is different", "The emphasis is different", "He keeps a pure", "And he points to Secret Mantra",
   "Try it", "Could any single fixed stuff", "Let a sound arrive", "Watch water running",
-  "Then, right inside the vividness", "Every sound, every colour", "No essence", "Totally open",
+  "Then, right inside the vividness", "And carry it into activity", "Every sound, every colour", "No essence", "Totally open",
 ];
 
 // ---------------------------------------------------------------- small parts
@@ -842,6 +847,66 @@ const S33: React.FC<{ a: number }> = ({ a }) => {
   );
 };
 
+const S44: React.FC<{ a: number }> = ({ a }) => {
+  const { c } = useS();
+  return (
+    <>
+      <EditorialHeader eyebrow="View, experience, path" title="Unobstructed plasticity and non-meditation" at={a + 0.2} />
+      <Steps end={1e6} count={false} items={[
+        { at: c("is not anything at all") - 1.6, title: "Appearance is not anything at all", sub: "luminous clarity is the appearing itself, not a thing" },
+        { at: c("Dependent arising is just"), title: "Dependent arising: a valid description", sub: "of how it functions — and that too is empty" },
+        { at: c("In experience it is"), title: "In experience: spontaneous presence", sub: "no substance is needed" },
+        { at: c("A substance, or a foundational"), title: "A substrate only contradicts unobstructed plasticity", sub: "in experience and in analysis" },
+      ]} />
+    </>
+  );
+};
+
+const S45: React.FC<{ a: number }> = ({ a }) => {
+  const { c, r, t } = useS();
+  return (
+    <>
+      <EditorialHeader eyebrow="The path" title="Only this is consistent with the view" at={a + 0.2} />
+      <div style={{ position: "absolute", top: 400, width: "100%", display: "flex", justifyContent: "center" }}>
+        <EditorialReveal text="openness and effortlessness" at={a + 1.4} size={84} />
+      </div>
+      <T y={560} size={21} caps color={STONE} o={r("in all activities")}>in all activities</T>
+      <T y={680} size={46} color={GOLD_BRIGHT} o={r("That is meditation")}>that is meditation</T>
+      <T y={770} size={46} color={PARCHMENT} o={ramp(t, c("That is meditation") + 1.8, 0.8)}>and it is non-meditation</T>
+      <T y={850} size={19} caps color={STONE} o={r("since this negates")}>this negates even meditation</T>
+    </>
+  );
+};
+
+const S46: React.FC<{ a: number }> = ({ a }) => {
+  const { c } = useS();
+  return (
+    <>
+      <EditorialHeader eyebrow="A question" title="Then is there no meditation?" at={a + 0.2} />
+      <Steps end={1e6} count={false} items={[
+        { at: a + 0.8, title: "When all activities are meditation, is there no meditation?" },
+        { at: c("Meditation is singled out"), title: "Singled out only by contrast", sub: "the session · the rest of the day — the one who practises · the practice" },
+        { at: c("When walking, working"), title: "Walking, working, resting: equally open", sub: "nothing is left outside to mark it off" },
+        { at: c("no meditator is found") - 1.0, title: "No meditator. No object. No special state.", sub: "it was never a thing, so it cannot be kept on a cushion" },
+        { at: c("So all activities are it"), title: "All activities are it", sub: "and for the same reason, there is nothing to call it" },
+      ]} />
+    </>
+  );
+};
+
+const S47: React.FC<{ a: number }> = ({ a }) => {
+  const { c } = useS();
+  return (
+    <>
+      <EditorialHeader eyebrow="Two guards" title="What this does not mean" at={a + 0.2} />
+      <Steps end={1e6} items={[
+        { at: c("Effortless is not careless"), title: "Effortless is not careless", sub: "sitting and looking still function, as the river is still called a river" },
+        { at: c("is not a higher state") - 1.2, title: "Non-meditation is not a higher state to maintain", sub: "held that way, the substrate returns as “the one who rests”" },
+      ]} />
+    </>
+  );
+};
+
 const S34: React.FC<{ a: number }> = ({ a }) => {
   const { c, t, r } = useS();
   const sig = c("His signature teaching");
@@ -995,12 +1060,13 @@ const S42: React.FC<{ a: number }> = ({ a }) => {
   const { c } = useS();
   return (
     <>
-      <EditorialHeader eyebrow="Try it" title="Four ways to look" at={a + 0.2} />
+      <EditorialHeader eyebrow="Try it" title="Five ways to look" at={a + 0.2} />
       <Steps end={1e6} items={[
         { at: a + 0.8, title: "Test radical difference", sub: "could any single fixed stuff be all five of these?" },
         { at: c("Let a sound arrive"), title: "Watch for a lag", sub: "any gap between appearing and knowing? any click, any friction?" },
         { at: c("Watch water running"), title: "Look at a flowing identity", sub: "does exactness limit emptiness — or show that nothing is fixed?" },
         { at: c("Then, right inside the vividness"), title: "Taste the malleability", sub: "let even the subtle spotlight on luminosity relax" },
+        { at: c("And carry it into activity"), title: "Carry it into activity", sub: "look for meditation apart from the walking and the washing" },
       ]} />
     </>
   );
@@ -1056,6 +1122,10 @@ const SCENES: Sc[] = [
   { ph: "Right inside the blazing vividness", C: S31, tr: "rack" },
   { ph: "Watch what happens as that taste", C: S32 },
   { ph: "When even", C: S33, tr: "rack" },
+  { ph: "Let me put the whole", C: S44, tr: "dip" },
+  { ph: "So the path of such", C: S45, tr: "rack" },
+  { ph: "When all activities are meditation", C: S46 },
+  { ph: "Two guards here", C: S47 },
   { ph: "This brings us to", C: S34, tr: "dip" },
   { ph: "He rejects the old view", C: S35 },
   { ph: "He also refuses to treat", C: S36 },
