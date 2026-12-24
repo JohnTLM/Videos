@@ -1,0 +1,22 @@
+# AA85: No Essence, No Lag
+
+The video for the owner's article *No Essence, No Lag: Radical Plasticity, Boundless Openness, and Mipham’s Union of
+Appearance and Emptiness* (PDF, 17 pages, given on 2026-12-24: "Do a video for the above pdf"). The article is **not a
+site page** (EBooks `Bonus Articles/no-essence-no-lag/`), so there is no video box and no server task note yet.
+
+- Script: `aa85-no-essence-no-lag-script.md`, 2,132 words. **Built straight from the PDF at the owner's request; the
+  script has not had the usual line-by-line approval.** Mipham and Tsongkhapa are paraphrased, not quoted at length.
+- Narration: `aa85-no-essence-no-lag-narration.txt`, voice **Emma** (`en-US-EmmaMultilingualNeural`, the default since
+  2026-12-24). No new pronunciations (Mipham, Nyingma, Tsongkhapa, svabhāva were already in the maps).
+- Drawings: `tools/explainer/src/chapters/AA85.tsx` (copy: `aa85-no-essence-no-lag-scenes.tsx`), the first chapter in
+  `style: cinema`. 43 scenes: the six appearances drawn as themselves (sound, scenery, fragrance, ice, fire, thought);
+  a ground, a clay, a fixed "me", a knower and a ceiling on emptiness drawn only to be struck; river, candle flame,
+  Tsongkhapa's reversal, the tug-of-war, the fading focus on "luminous", Mipham side by side. No image plates (none
+  exist yet), so every picture is drawn in code. Subtitles `aa85-no-essence-no-lag.srt` (250 cues).
+- YouTube texts: `youtube-after-anatta-aa85.md`.
+- Built 2026-12-24 on the owner's Windows desktop (not a cloud session): `aa85-no-essence-no-lag.mp4`, **13:51**
+  (831.0 s), **147465790 bytes**, 1080p, 24 fps, -16.2 LUFS. Given to the owner to upload (Unlisted).
+- Speed note: one Remotion render used only about 40% of the 12 cores (about 6–7 frames a second). Four parallel
+  renders of frame ranges (`--frames`, `--muted`, 4 workers each), joined with `ffmpeg -f concat -c:v copy` and the
+  cinema mix, took 33 minutes instead of about 50. The cinema audio mix (`aevalsrc` ambient bed) is single-core and
+  takes about 7 minutes for a 14-minute video.
