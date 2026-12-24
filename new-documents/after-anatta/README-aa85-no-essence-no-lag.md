@@ -15,8 +15,12 @@ site page** (EBooks `Bonus Articles/no-essence-no-lag/`), so there is no video b
   exist yet), so every picture is drawn in code. Subtitles `aa85-no-essence-no-lag.srt` (250 cues).
 - YouTube texts: `youtube-after-anatta-aa85.md`.
 - Built 2026-12-24 on the owner's Windows desktop (not a cloud session): `aa85-no-essence-no-lag.mp4`, **13:51**
-  (831.0 s), **147465790 bytes**, 1080p, 24 fps, -16.2 LUFS. Given to the owner to upload (Unlisted).
+  (831.0 s), **147463174 bytes**, 1080p, 24 fps, -16.2 LUFS. Given to the owner to upload (Unlisted).
 - Speed note: one Remotion render used only about 40% of the 12 cores (about 6–7 frames a second). Four parallel
   renders of frame ranges (`--frames`, `--muted`, 4 workers each), joined with `ffmpeg -f concat -c:v copy` and the
   cinema mix, took 33 minutes instead of about 50. The cinema audio mix (`aevalsrc` ambient bed) is single-core and
   takes about 7 minutes for a 14-minute video.
+- Fault found by the owner on the first build: two voices at the start. In `build_cinema_mix` the delay sat after
+  `loudnorm` (with `apad` + `atrim`), where ffmpeg 9.1 loses it, so the title and the narration both started at 0 and
+  the narration ran 12.6 s ahead of the pictures. Fixed in `tools/build.py` (delay first); audio rebuilt and re-attached,
+  pictures not re-rendered. Any other `style: cinema` or ambient video built before this fix has the same fault.
