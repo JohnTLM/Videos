@@ -4,7 +4,7 @@ label: Bonus article
 title: "Dōgen's Total Exertion: The Taste of One Step"
 source: EBooks Bonus Articles/dogen-total-exertion-taste/dogen-total-exertion-taste.md (40-page version of 2026-12-26, EBooks #1363)
 source_words: 17395
-script_words: 1934
+script_words: 1996
 intro: yes
 voice: male
 status: draft, waiting for the owner's approval
@@ -25,6 +25,8 @@ First, how it found me.
 Total exertion found me shortly after anatta, the insight that there is no self behind experience. Never before, in all my years with awareness and non-dual practices, did I meet it. So I would say the absence of self is key. Together with contemplating the inter-penetration of dependent arising. Each thing arising only with all its conditions. Not a whole packed into each part.
 
 I never saw experience this way until I met dependent arising. Short of any single condition, appearances do not manifest.
+
+The taste became strong again when I watched a talk by Tom Chi, called Everything is Connected. That is how I became aware that contemplating inter-connectivity somehow lets the I dissolve in a different flavour. Another dimension of anatta, reached in a different way. It is non-dual. It relinquishes self and Self, not by negation, but more by formation and inter-penetration.
 
 Take the breath. When we breathe, it is not the nose that breathes. Not the lungs. But the heart, the hair, the skin, and beyond the body, the air and the sun. The whole of body, mind and environment, exhausting everything. That is why it is often said that the universe is doing the breathing.
 
