@@ -1,5 +1,5 @@
 ---
-chapter: 84
+chapter: 86
 label: Bonus article
 title: "Dōgen's Total Exertion: The Taste of One Step"
 source: EBooks Bonus Articles/dogen-total-exertion-taste/dogen-total-exertion-taste.md (40-page version of 2026-12-26, EBooks #1363)
@@ -7,7 +7,8 @@ source_words: 17395
 script_words: 1996
 intro: yes
 voice: male
-status: draft, waiting for the owner's approval
+style: cinema
+status: approved by the owner 2026-12-26 ("Approved, build the video")
 ---
 
 # Dōgen's Total Exertion: The Taste of One Step
