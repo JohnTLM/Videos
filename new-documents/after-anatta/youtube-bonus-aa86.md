@@ -5,6 +5,9 @@ server finds the upload by itself (length and size in the README), applies these
 Articles** playlist (`PLCph_F1_eo6o`) and puts it in the page's video box (`aa-dogen-total-exertion-taste`):
 thusness-website `server/TASK-dogen-total-exertion-taste-video.md`.
 
+**On YouTube:** [`bplKFLopCiM`](https://youtu.be/bplKFLopCiM), uploaded 26 Dec 2026 (Unlisted, 12:23, playlist
+*Bonus Articles* `PLCph_F1_eo6o`). The server applied the texts below on 26 Dec 2026.
+
 Tags shared by every video (the block below adds its own at the front):
 `John Tan, Thusness, Awakening to Reality, Nagarjuna, Madhyamaka, Middle Way, emptiness, sunyata, dependent arising, anatta, no self, Buddhist philosophy`
 

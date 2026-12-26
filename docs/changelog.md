@@ -351,3 +351,10 @@ bytes, sent to the owner to replace the first upload. YouTube chapter times upda
   (14:16, 116,537,314 bytes, 1920×1080, 4:42 pm SGT). Texts from `youtube-after-anatta-aa84.md` entry 1 set (26 tags
   read back), Unlisted; already in *Post Anatta Insights* and *Bonus Articles* from the owner's phone. Id recorded in
   `README-aa84-luminous-clarity.md` and the texts file.
+
+## 2026-12-26: AA86 on YouTube (server)
+
+*Dōgen's Total Exertion: The Taste of One Step* (AA86): the owner's upload `bplKFLopCiM` was found by length (12:23)
+and size (126,796,872 bytes, exact). The server put on the texts from `youtube-bonus-aa86.md` (28 tags, read back);
+it is once in *Bonus Articles* (`PLCph_F1_eo6o`, position 87). Id recorded in the AA86 README and the texts file.
+thusness-website `server/done/TASK-dogen-total-exertion-taste-video.md`.

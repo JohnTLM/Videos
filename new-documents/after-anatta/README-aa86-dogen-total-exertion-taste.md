@@ -24,3 +24,7 @@ on the site and do a video for it").
   `server/TASK-dogen-total-exertion-taste-video.md`.
 - The free voice service dropped most first tries this time (NoAudioReceived); the build's retries got every paragraph
   through, at about 1.4 minutes a paragraph.
+- **On YouTube, 26 Dec 2026:** [`bplKFLopCiM`](https://youtu.be/bplKFLopCiM) (Unlisted, 12:23 on YouTube,
+  126,796,872 bytes, exact match; uploaded 10:41 am SGT; in playlist *Bonus Articles* `PLCph_F1_eo6o`, added from the
+  owner's phone). Texts from `youtube-bonus-aa86.md` applied by the server; on the page
+  https://atr-passerby.com/dogen-s-total-exertion-the-taste-of-one-step/.
