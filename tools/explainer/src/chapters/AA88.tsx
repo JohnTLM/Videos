@@ -481,7 +481,7 @@ const S14: React.FC<{ a: number }> = ({ a }) => {
   return (
     <>
       <Num n="1" title="The things come first" a={a} />
-      <Web o={r("Listen to the image of the net") * (1 - 0.75 * pick)} jewel />
+      <Web o={r("Listen to the image of the net") * (1 - 0.9 * pick)} jewel />
       <T y={860} size={24} caps color={STONE} o={r("is still a jewel in its own right") * (1 - pick)}>each jewel, still a jewel in its own right</T>
       <T y={520} size={54} italic color={GOLD_BRIGHT} o={pick}>picked out only in dependence</T>
       <T y={640} size={28} caps color={STONE} o={r("A thing is not first there")}>not first there, and then dependent</T>
@@ -566,7 +566,7 @@ const S20: React.FC<{ a: number }> = ({ a }) => {
       <Num n="3" title="A gathering that makes" a={a} />
       {ing.map((l, i) => <T key={l} x={420} y={400 + i * 100} w={300} size={34} italic o={r("But flour, water, yeast and heat")}>{l}</T>)}
       <Stage>{ing.map((_, i) => <Ln key={i} x1={540} y1={400 + i * 100} x2={1080} y2={550} p={r("only because there is bread", 0.9) * (1 - 0.7 * before)} color={GOLD} dash={before > 0.5 ? "6 8" : undefined} />)}</Stage>
-      <DiagramNode x={1300} y={550} w={320} title="bread" opacity={r("only because there is bread") * (1 - 0.85 * before)} />
+      <DiagramNode x={1300} y={550} w={320} title="bread" opacity={r("only because there is bread") * (1 - before)} />
       <T x={1300} y={550} w={600} size={44} italic color={GOLD_BRIGHT} o={before}>a gathering … of what?</T>
     </>
   );
@@ -610,7 +610,7 @@ const S23: React.FC<{ a: number }> = ({ a }) => {
   return (
     <>
       <Num n="4" title="The web as the new floor" a={a} />
-      <Web o={r("The things cannot be found") * (1 - 0.7 * ins)} xd={r("The things cannot be found", 1.2)} xl={x} />
+      <Web o={r("The things cannot be found") * (1 - ins)} xd={r("The things cannot be found", 1.2)} xl={x} />
       <T y={860} size={26} caps color={STONE} o={r("what is there is not things but relations") * (1 - x)}>“not things, but relations”</T>
       <T y={860} size={26} caps color={STONE} o={x * (1 - ins)}>the line, as unfindable as the dot</T>
       <T y={520} size={54} italic color={GOLD_BRIGHT} o={ins}>an instrument that shows emptiness</T>
