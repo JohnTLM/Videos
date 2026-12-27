@@ -19,4 +19,8 @@ The owner asked for it on 2026-12-27 ("Do a video and I think the video is now u
 - Built 2026-12-27 in a cloud session: `aa87-appearances-exhaustion-suchness.mp4`, **13:03** (782.7 s), **140613435 bytes**,
   1080p, 24 fps. The free voice service was slow (about 18 paragraphs in the first 80 minutes); the build's retries got
   every paragraph through. Sent to the owner to upload (Unlisted). Server note: thusness-website
-  `server/TASK-appearances-video.md` (draft until the owner says it is uploaded).
+  `server/done/TASK-appearances-video.md`.
+- **On YouTube, 27 Dec 2026:** [`f7j31Hrspm8`](https://youtu.be/f7j31Hrspm8) (Unlisted, 13:03 on YouTube,
+  140,613,435 bytes, exact match; uploaded 4:13 pm SGT; in playlist *Bonus Articles* `PLCph_F1_eo6o`, added from the
+  owner's phone). Texts from `youtube-bonus-aa87.md` applied by the server; on the page
+  https://atr-passerby.com/appearances-exhaustion-and-suchness/.
