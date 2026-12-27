@@ -14,6 +14,7 @@ site page** (EBooks `Bonus Articles/no-essence-no-lag/`), so there is no video b
   Tsongkhapa's reversal, the tug-of-war, the fading focus on "luminous", Mipham side by side. No image plates (none
   exist yet), so every picture is drawn in code. Subtitles `aa85-no-essence-no-lag.srt` (250 cues).
 - YouTube texts: `youtube-after-anatta-aa85.md`.
+- **On YouTube, 27 Dec 2026:** [`gKnPwdN7mo0`](https://youtu.be/gKnPwdN7mo0) (Unlisted, 15:30, the rebuilt video). It is a 720p upload (1280×720, 23,427,096 bytes), the owner's choice ("Keep the 720p upload", 2026-12-27); the 1080p file (163,297,809 bytes) stays in Drive *Large Video*. In playlists *Post Anatta Insights* and *Bonus Articles* (added by the owner). Texts from `youtube-after-anatta-aa85.md` entry 1 applied by the server on 27 Dec 2026. Not on the site until thusness-website `TASK-no-essence-no-lag.md` (31 Dec 2026).
 - Built 2026-12-24 on the owner's Windows desktop (not a cloud session): `aa85-no-essence-no-lag.mp4`, **13:51**
   (831.0 s), **147463174 bytes**, 1080p, 24 fps, -16.2 LUFS. Given to the owner to upload (Unlisted).
 - Speed note: one Remotion render used only about 40% of the 12 cores (about 6–7 frames a second). Four parallel

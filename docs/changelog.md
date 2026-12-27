@@ -358,3 +358,12 @@ bytes, sent to the owner to replace the first upload. YouTube chapter times upda
 and size (126,796,872 bytes, exact). The server put on the texts from `youtube-bonus-aa86.md` (28 tags, read back);
 it is once in *Bonus Articles* (`PLCph_F1_eo6o`, position 87). Id recorded in the AA86 README and the texts file.
 thusness-website `server/done/TASK-dogen-total-exertion-taste-video.md`.
+
+## 2026-12-27: AA85 texts on YouTube (server)
+
+*No Essence, No Lag* (AA85): the owner's upload of the rebuilt video is `gKnPwdN7mo0` (15:30, Unlisted; a 720p upload,
+1280×720, 23,427,096 bytes, kept by the owner's choice; the 1080p file stays in Drive *Large Video*). The server put on
+the texts from `youtube-after-anatta-aa85.md` entry 1 (new title, description ending with the disclaimer, 28 tags, all
+read back). Privacy and playlists not touched: it was already in *Post Anatta Insights* and *Bonus Articles*. Id
+recorded in the AA85 README and the texts file. The earlier upload `PfIeBa14QBU` (13:51 build) is out of date.
+Nothing on the site yet: thusness-website `server/TASK-no-essence-no-lag.md` (31 Dec 2026).

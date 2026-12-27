@@ -1,5 +1,7 @@
 # YouTube upload: No Essence, No Lag (AA85, 2026-12-24; rebuilt the same evening with a new title and section)
 
+**On YouTube:** [`gKnPwdN7mo0`](https://youtu.be/gKnPwdN7mo0), uploaded by the owner on 27 Dec 2026 (Unlisted, 15:30, a 720p upload, 1280×720, 23,427,096 bytes: the owner's choice, "Keep the 720p upload"; the 1080p file stays in Drive *Large Video*). Already in the playlists *Post Anatta Insights* and *Bonus Articles*. The server applied entry 1 below on 27 Dec 2026 (28 tags read back). The earlier upload `PfIeBa14QBU` (the 13:51 build) is out of date. The article is still not on the site; thusness-website `server/TASK-no-essence-no-lag.md` (31 Dec 2026) uses this id for the video box.
+
 The owner uploads it to YouTube as **Unlisted**, like the other After Anatta videos. The article is **not a site page**
 (thusness-website `server/done/TASK-openness-not-capped.md`: `Bonus Articles/no-essence-no-lag/` has no page, link or
 card), so there is no video box to fill and no server task note. If the owner later publishes the article, add the
