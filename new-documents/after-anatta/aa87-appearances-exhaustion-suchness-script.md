@@ -4,11 +4,11 @@ label: Bonus article
 title: "Appearances, Exhaustion, and Suchness"
 source: EBooks Bonus Articles/appearances-and-phenomena/appearances-and-phenomena-own-voice.md (24-page version of 2026-12-27, EBooks #1370)
 source_words: 9450
-script_words: 2015
+script_words: 2002
 intro: yes
 voice: female
 style: cinema
-status: draft for the owner's approval
+status: approved by the owner 2026-12-27 ("Approved the video script")
 ---
 
 # Appearances, Exhaustion, and Suchness
