@@ -3,7 +3,10 @@
 Bonus article video. Built in a cloud session and sent to the owner, who uploads it to YouTube as **Unlisted**. The
 server finds the upload by itself (length and size in the README), applies these texts, adds it to the **Bonus
 Articles** playlist (`PLCph_F1_eo6o`) and puts it in the page's video box (`aa-not-built-not-born`):
-thusness-website `server/TASK-not-built-not-born-video.md`.
+thusness-website `server/done/TASK-not-built-not-born-video.md`.
+
+**On YouTube:** [`YnVcIM4cPBs`](https://youtu.be/YnVcIM4cPBs), uploaded 28 Dec 2026 (Unlisted, 12:57, playlist
+*Bonus Articles* `PLCph_F1_eo6o`). The server applied the texts below on 28 Dec 2026.
 
 Tags shared by every video (the block below adds its own at the front):
 `John Tan, Thusness, Awakening to Reality, Nagarjuna, Madhyamaka, Middle Way, emptiness, sunyata, dependent arising, anatta, no self, Buddhist philosophy`
