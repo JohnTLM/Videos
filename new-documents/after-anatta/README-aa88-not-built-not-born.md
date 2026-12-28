@@ -20,5 +20,9 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
 - YouTube texts: `youtube-bonus-aa88.md` (playlist *Bonus Articles*).
 - Built 2026-12-28 in a cloud session: `aa88-not-built-not-born.mp4`, **12:56** (776.1 s), **137624118 bytes**, 1080p,
   24 fps. One test frame per scene was checked before the full render, and twelve frames of the finished file after.
-  Sent to the owner to upload (Unlisted). Server note: thusness-website `server/TASK-not-built-not-born-video.md`
-  (`draft` until the owner says it is uploaded).
+  Sent to the owner to upload (Unlisted). Server note: thusness-website
+  `server/done/TASK-not-built-not-born-video.md`.
+- **On YouTube, 28 Dec 2026:** [`YnVcIM4cPBs`](https://youtu.be/YnVcIM4cPBs) (Unlisted, 12:57 on YouTube,
+  137,624,118 bytes, exact match; uploaded 8:27 am SGT; in playlist *Bonus Articles* `PLCph_F1_eo6o`, added from the
+  owner's phone). Texts from `youtube-bonus-aa88.md` applied by the server; on the page
+  https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/.

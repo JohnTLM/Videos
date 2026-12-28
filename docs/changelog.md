@@ -13,3 +13,11 @@ Fresh start on **2026-12-27** (earlier history is preserved in git log). Append 
 read back; the tags only showed once YouTube had finished processing the upload); it is once in *Bonus Articles*
 (`PLCph_F1_eo6o`, position 88, added from the owner's phone). Id recorded in the AA87 README and the texts file.
 thusness-website `server/done/TASK-appearances-video.md`.
+
+## 2026-12-28: AA88 on YouTube (server)
+
+*Not Built, Not Born: Dependent Arising as Non-Arising* (AA88): the owner's upload `YnVcIM4cPBs` was found by size
+(137,624,118 bytes, exact) and length (12:57 on YouTube; uploaded 8:27 am SGT). The server put on the texts from
+`youtube-bonus-aa88.md` (28 tags, read back); it is once in *Bonus Articles* (`PLCph_F1_eo6o`, last place, added from
+the owner's phone). Id recorded in the AA88 README and the texts file. thusness-website
+`server/done/TASK-not-built-not-born-video.md`.
