@@ -8,7 +8,7 @@ script_words: 2060
 intro: yes
 voice: female
 style: cinema
-status: draft, waiting for the owner's approval (asked for on 2026-12-28: "Create a video for it")
+status: approved by the owner 2026-12-28 ("Approved the video script")
 ---
 
 # Not Built, Not Born: Dependent Arising as Non-Arising
