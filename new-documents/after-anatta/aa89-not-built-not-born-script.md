@@ -8,7 +8,7 @@ script_words: 2689
 intro: yes
 voice: female
 style: cinema
-status: draft, waiting for the owner's approval (sent 2026-12-29)
+status: approved by the owner 2026-12-29 ("Approved the script")
 ---
 
 # Not Built, Not Born: Dependent Arising as Non-Arising
