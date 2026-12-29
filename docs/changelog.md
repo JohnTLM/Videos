@@ -40,3 +40,12 @@ server put on the texts from `youtube-bonus-aa89.md` (28 tags, read back); it is
 (`PLCph_F1_eo6o`, last place, added from the owner's phone). AA88 (`YnVcIM4cPBs`) was taken out of the playlist; it
 stays on YouTube, Unlisted, and is no longer linked on the page. Id recorded in the AA89 README and the texts file.
 thusness-website `server/done/TASK-not-built-not-born-video-aa89.md`.
+
+## 2026-12-29: AA90 on YouTube (server)
+
+*Ten Fetters, Ten Grounds* (AA90): the owner's upload `75gCVEPatek` was found by size (132,348,992 bytes, exact) and
+length (12:18 on YouTube; uploaded 3:30 pm SGT). The server put on the texts from `youtube-bonus-aa90.md` (27 tags,
+read back; privacy still Unlisted). It is once in *Bonus Articles* (`PLCph_F1_eo6o`, last place, added from the
+owner's phone, so the server did not add it again). Id recorded in the AA90 README and the texts file. The page is
+not on the site yet: its video box comes with thusness-website `server/TASK-ten-fetters-ten-grounds.md` on 3 Jan 2027.
+thusness-website `server/done/TASK-ten-fetters-video-aa90.md`.
