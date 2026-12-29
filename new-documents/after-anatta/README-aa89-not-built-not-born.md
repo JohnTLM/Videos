@@ -37,3 +37,9 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   42 characters. Sound runs the whole length (audio stream 1023.8 s, no gap of 3 seconds or more). The builder's
   status line says "check: words 2689 / narration 1012s": that is only its length rule for the short After Anatta
   pages, which a bonus article video does not follow. Sent to the owner to upload (Unlisted).
+- **On YouTube, 29 Dec 2026:** [`GJ_4f-aHgc4`](https://youtu.be/GJ_4f-aHgc4) (Unlisted, 17:04 on YouTube,
+  193,168,229 bytes, exact match; uploaded 9:23 am SGT; in playlist *Bonus Articles* `PLCph_F1_eo6o`, last place, added
+  from the owner's phone). Texts from `youtube-bonus-aa89.md` applied by the server; on the page
+  https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/. AA88 (`YnVcIM4cPBs`) was taken out of
+  the playlist; it stays on YouTube, Unlisted. Server note: thusness-website
+  `server/done/TASK-not-built-not-born-video-aa89.md`.
