@@ -29,3 +29,5 @@ the owner's phone). Id recorded in the AA88 README and the texts file. thusness-
 **193168229 bytes**, 1080p, 24 fps, 316 subtitle cues. Drawings `tools/explainer/src/chapters/AA89.tsx`; text files in
 `new-documents/after-anatta/` (`aa89-not-built-not-born-*`, `youtube-bonus-aa89.md`, `README-aa89-not-built-not-born.md`).
 It replaces AA88 on the page once the owner has uploaded it.
+
+- **2026-12-29 (SGT):** AA90 *Ten Fetters, Ten Grounds* built in a cloud session (12:18, 132348992 bytes, voice Emma, 50 scenes, 228 cues) and sent to the owner to upload (Unlisted). Script approved by the owner ("Approved the script"). New pronunciations: bhūmis, Khemaka. Text files in `new-documents/after-anatta/` (`README-aa90-ten-fetters-ten-grounds.md`).

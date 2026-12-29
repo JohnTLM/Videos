@@ -8,7 +8,7 @@ script_words: 1935
 intro: yes
 voice: female
 style: cinema
-status: draft, waiting for the owner's approval
+status: approved by the owner 2026-12-29 ("Approved the script")
 ---
 
 # Ten Fetters, Ten Grounds
