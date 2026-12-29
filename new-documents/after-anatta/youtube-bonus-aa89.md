@@ -5,6 +5,9 @@ YouTube as **Unlisted**. The server finds the upload by itself (length and size 
 adds it to the **Bonus Articles** playlist (`PLCph_F1_eo6o`) and puts it in the page's video box
 (`aa-not-built-not-born`). It replaces AA88 (`YnVcIM4cPBs`), which narrates the old version of the article.
 
+**On YouTube:** [`GJ_4f-aHgc4`](https://youtu.be/GJ_4f-aHgc4), uploaded 29 Dec 2026 (Unlisted, 17:04, playlist
+*Bonus Articles* `PLCph_F1_eo6o`). The server applied the texts below on 29 Dec 2026.
+
 Tags shared by every video (the block below adds its own at the front):
 `John Tan, Thusness, Awakening to Reality, Nagarjuna, Madhyamaka, Middle Way, emptiness, sunyata, dependent arising, anatta, no self, Buddhist philosophy`
 
