@@ -5,6 +5,9 @@ server finds the upload by itself (length and size in the README), applies these
 Articles** playlist (`PLCph_F1_eo6o`) and puts it in the page's video box (`aa-ten-fetters-ten-grounds`). The page
 goes on the site on 3 Jan 2027 (thusness-website `server/TASK-ten-fetters-ten-grounds.md`).
 
+**On YouTube:** [`75gCVEPatek`](https://youtu.be/75gCVEPatek), uploaded 29 Dec 2026 (Unlisted, 12:18, playlist
+*Bonus Articles* `PLCph_F1_eo6o`). The server applied the texts below on 29 Dec 2026.
+
 Tags shared by every video (the block below adds its own at the front):
 `John Tan, Thusness, Awakening to Reality, Nagarjuna, Madhyamaka, Middle Way, emptiness, sunyata, dependent arising, anatta, no self, Buddhist philosophy`
 
