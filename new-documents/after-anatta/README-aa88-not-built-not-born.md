@@ -26,3 +26,5 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   137,624,118 bytes, exact match; uploaded 8:27 am SGT; in playlist *Bonus Articles* `PLCph_F1_eo6o`, added from the
   owner's phone). Texts from `youtube-bonus-aa88.md` applied by the server; on the page
   https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/.
+- **29 Dec 2026:** replaced on the page by AA89 (`GJ_4f-aHgc4`), the video of the rewritten article. This video
+  was taken out of the *Bonus Articles* playlist; it stays on YouTube, Unlisted, and is not linked on the site.
