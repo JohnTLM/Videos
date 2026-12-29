@@ -21,3 +21,11 @@ thusness-website `server/done/TASK-appearances-video.md`.
 `youtube-bonus-aa88.md` (28 tags, read back); it is once in *Bonus Articles* (`PLCph_F1_eo6o`, last place, added from
 the owner's phone). Id recorded in the AA88 README and the texts file. thusness-website
 `server/done/TASK-not-built-not-born-video.md`.
+
+## 2026-12-29: AA89 built (cloud)
+
+*Not Built, Not Born: Dependent Arising as Non-Arising*, the rewritten article (AA89): the owner approved the script
+("Approved the script"). Built in a cloud session: 58 scenes, Emma, cinema style, **17:03** (1023.8 s),
+**193168229 bytes**, 1080p, 24 fps, 316 subtitle cues. Drawings `tools/explainer/src/chapters/AA89.tsx`; text files in
+`new-documents/after-anatta/` (`aa89-not-built-not-born-*`, `youtube-bonus-aa89.md`, `README-aa89-not-built-not-born.md`).
+It replaces AA88 on the page once the owner has uploaded it.
