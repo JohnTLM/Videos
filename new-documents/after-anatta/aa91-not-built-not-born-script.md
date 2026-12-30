@@ -1,5 +1,5 @@
 ---
-chapter: 90
+chapter: 91
 label: Bonus article
 title: "Not Built, Not Born: Dependent Arising as Non-Arising"
 source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (41-page version of 2026-12-30, EBooks #1524)
@@ -7,7 +7,7 @@ script_words: 3471
 intro: yes
 voice: female
 style: cinema
-status: DRAFT for the owner to read. Not approved. Nothing drawn. Revises the AA89 script (approved 2026-12-29) with the article's additions of 29 and 30 Dec.
+status: approved by the owner 2026-12-30 ("Approved the script"). Revises the AA89 script (approved 2026-12-29) with the article's additions of 29 and 30 Dec.
 ---
 
 # Not Built, Not Born: Dependent Arising as Non-Arising
