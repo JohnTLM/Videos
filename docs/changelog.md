@@ -49,3 +49,7 @@ read back; privacy still Unlisted). It is once in *Bonus Articles* (`PLCph_F1_eo
 owner's phone, so the server did not add it again). Id recorded in the AA90 README and the texts file. The page is
 not on the site yet: its video box comes with thusness-website `server/TASK-ten-fetters-ten-grounds.md` on 3 Jan 2027.
 thusness-website `server/done/TASK-ten-fetters-video-aa90.md`.
+
+## 2026-12-31: AA85 *No Essence, No Lag*: "Read it" line (server, thusness-website TASK-no-essence-no-lag)
+
+- The article is on the site since 31 Dec 2026 (https://atr-passerby.com/no-essence-no-lag/). `new-documents/after-anatta/youtube-after-anatta-aa85.md`: "Read it" line added above "Related:", the "not a site page" paragraph removed. `publish_youtube.py update gKnPwdN7mo0 --entry 1` run; read back: description 2,365 characters with the line, 28 tags, still Unlisted (privacy not touched).
