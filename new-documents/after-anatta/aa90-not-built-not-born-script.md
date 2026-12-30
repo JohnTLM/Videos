@@ -3,11 +3,29 @@ chapter: 90
 label: Bonus article
 title: "Not Built, Not Born: Dependent Arising as Non-Arising"
 source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (41-page version of 2026-12-30, EBooks #1524)
-script_words: 3237
+script_words: 3471
 intro: yes
 voice: female
 style: cinema
 status: DRAFT for the owner to read. Not approved. Nothing drawn. Revises the AA89 script (approved 2026-12-29) with the article's additions of 29 and 30 Dec.
+---
+
+# Not Built, Not Born: Dependent Arising as Non-Arising
+
+Plant an acorn. Twenty years later, an oak stands in the field.
+
+The mind says at once: there was no tree. Now there is a tree. One day there will be no tree.
+
+It feels like a plain report of what happened. A thing was non-existent. Then it was born, and became existent. Then it ceased, and became non-existent again.
+
+Where does that idea come from? Not from seeing. No one has ever seen a non-existence. And no one has ever watched a thing step out of one.
+
+I am John Tan, known as Thusness. These are my own notes, from my own practice and contemplation. I do not speak for any tradition, school or teacher.
+
+This is not a side question. I was born. I am the same person, growing old. I will die. The first sentence is a claim of production. The second, of identity and continuity. The third, of cessation. If I have never examined what those words mean, I do not know what I am afraid of.
+
+Nāgārjuna's Root Verses on the Middle Way negate all of these. Production, connection, identity, continuity. But the verses do not stop to show how we came to be confused about them in the first place. Without that, the negations seem to attack ordinary life, or to be clever arguments about words. So I begin there, with the acorn, the field and the tree.
+
 ---
 
 The idea is made in four moves, so fast that they feel like one plain look.
