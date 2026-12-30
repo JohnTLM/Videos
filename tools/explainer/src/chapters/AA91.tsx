@@ -101,6 +101,11 @@ export const PHRASES = [
   "Later it goes out of existence",
   "No one observed these crossings",
   "They are required by the two states",
+  "Recall from move three",
+  "Between no tree and tree there is no blank",
+  "There are countless events",
+  "The crossing is a short cut",
+  "One line drawn from the first snapshot",
   "Lay the two snapshots side by side",
   "In the first there is an acorn",
   "In the second there is a tree",
@@ -1673,6 +1678,27 @@ const S58: React.FC<{ a: number }> = ({ a }) => {
 };
 
 // ---------------------------------------------------------------- scenes added for AA91
+const N10: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd, t } = useS();
+  const ev = r("There are countless events", 1.2);
+  const line = r("One line drawn from the first snapshot", 1.4);
+  return (
+    <>
+      <T y={240} size={26} caps color={GOLD} o={ramp(t, a + 0.3, 0.8)}>recall move three</T>
+      <Box x={400} y={470} w={360} h={150} label="no tree" sub="first snapshot" dash size={40} o={ramp(t, a + 0.5, 0.8)} />
+      <Box x={1520} y={470} w={360} h={150} label="tree" sub="second snapshot" dash size={40} o={ramp(t, a + 0.5, 0.8)} />
+      <T y={340} size={40} italic o={r("Between no tree and tree there is no blank")}>between them there is no blank</T>
+      <Stage o={ev * (1 - line * 0.65)}>
+        {[...Array(27)].map((_, i) => <circle key={i} cx={640 + i * 25} cy={470 + [0, -16, 12, -6, 18, -12, 6][i % 7]} r={4} fill={PARCHMENT} opacity={0.8} />)}
+      </Stage>
+      <T y={600} size={20} caps color={STONE} o={ev}>countless events · all left out by the two snapshots</T>
+      <Stage o={line}><Arrow x1={600} x2={1320} y={470} p={line} color={TERRA} /></Stage>
+      <T y={690} size={50} italic color={GOLD_BRIGHT} o={r("The crossing is a short cut")}>The crossing is a short cut.</T>
+      <T y={800} size={24} caps color={STONE} o={rd("One line drawn from the first snapshot", 1.2)}>one line, in place of everything that happened between them</T>
+    </>
+  );
+};
+
 const N1: React.FC<{ a: number }> = ({ a }) => {
   const { r, rd, c, t } = useS();
   return (
@@ -1835,6 +1861,7 @@ const SCENES: SceneDef[] = [
   { ph: "Move three", C: S10, tr: "rack" },
   { ph: "Non-existence is not something found", C: S11 },
   { ph: "Move four", C: S12, tr: "rack" },
+  { ph: "Recall from move three", C: N10 },
   { ph: "Lay the two snapshots side by side", C: S13 },
   { ph: "And what happened between the two snapshots", C: S14 },
   { ph: "A comparison helps here", C: S15, tr: "dip" },
