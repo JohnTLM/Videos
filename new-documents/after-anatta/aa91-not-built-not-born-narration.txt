@@ -1,17 +1,3 @@
----
-chapter: 90
-label: Bonus article
-title: "Not Built, Not Born: Dependent Arising as Non-Arising"
-source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (41-page version of 2026-12-30, EBooks #1524)
-script_words: 3471
-intro: yes
-voice: female
-style: cinema
-status: DRAFT for the owner to read. Not approved. Nothing drawn. Revises the AA89 script (approved 2026-12-29) with the article's additions of 29 and 30 Dec.
----
-
-# Not Built, Not Born: Dependent Arising as Non-Arising
-
 Plant an acorn. Twenty years later, an oak stands in the field.
 
 The mind says at once: there was no tree. Now there is a tree. One day there will be no tree.
@@ -24,9 +10,7 @@ I am John Tan, known as Thusness. These are my own notes, from my own practice a
 
 This is not a side question. I was born. I am the same person, growing old. I will die. The first sentence is a claim of production. The second, of identity and continuity. The third, of cessation. If I have never examined what those words mean, I do not know what I am afraid of.
 
-Nāgārjuna's Root Verses on the Middle Way negate all of these. Production, connection, identity, continuity. But the verses do not stop to show how we came to be confused about them in the first place. Without that, the negations seem to attack ordinary life, or to be clever arguments about words. So I begin there, with the acorn, the field and the tree.
-
----
+Nah-gar-joo-nah's Root Verses on the Middle Way negate all of these. Production, connection, identity, continuity. But the verses do not stop to show how we came to be confused about them in the first place. Without that, the negations seem to attack ordinary life, or to be clever arguments about words. So I begin there, with the acorn, the field and the tree.
 
 The idea is made in four moves, so fast that they feel like one plain look.
 
@@ -38,15 +22,13 @@ Carved out from what? From vivid appearing. And vivid empty appearing is not any
 
 This is why the two truths are important. They tell us how to understand the world if there is no thinghood. Conventionally designated. Ultimately empty. Used this way, the two truths are not recited. They do the work that thinghood was asked to do.
 
-Move three. Once there is a self-standing tree, its absence changes meaning. What was in the field twenty years ago? An acorn, soil, rain, air. Not a blank. What will be there when the oak has fallen and rotted? Soil, fungus, beetles, saplings. Not a blank either. But with a self-standing tree in mind, these are read as the tree's non-existence. A tree-shaped hole, thrown backward to before the planting, and forward to after the fall. Non-existence is not something found. It is the existent, negated. Nāgārjuna says exactly this. If an existing thing is not established, a non-existing thing is not established either.
+Move three. Once there is a self-standing tree, its absence changes meaning. What was in the field twenty years ago? An acorn, soil, rain, air. Not a blank. What will be there when the oak has fallen and rotted? Soil, fungus, beetles, saplings. Not a blank either. But with a self-standing tree in mind, these are read as the tree's non-existence. A tree-shaped hole, thrown backward to before the planting, and forward to after the fall. Non-existence is not something found. It is the existent, negated. Nah-gar-joo-nah says exactly this. If an existing thing is not established, a non-existing thing is not established either.
 
-Move four. Now one and the same tree has two states that contradict each other. Its non-existence, and its existence. The mind needs a passage between them. So the tree came into existence. In between, it stays. Later it goes out of existence. No one observed these crossings. They are required by the two states.
+Move four. Now one and the same tree has two states that contradict each other. Its non-existence, and its existence. The mind needs a passage between them. So the tree came into existence. In between, it stays. Later it goes out of existence. No one observed these crossings. They are required by the two states. Recall from move three. Between no tree and tree there is no blank. There are countless events, and the two snapshots leave all of them out. The crossing is a short cut to make up for what was left out. One line drawn from the first snapshot to the second, in place of everything that happened between them.
 
 Lay the two snapshots side by side. In the first there is an acorn, and no tree. In the second there is a tree. A still picture cannot show growing. All that two stills can show is: not there, then there. From nothing, something. That feeling is the correct reading of two stills. The mistake is one step earlier. Taking the stills for the field.
 
 And what happened between the two snapshots? Countless minute events and conditions, as fine as I care to look. At none of them does a tree step in.
-
----
 
 A comparison helps here. Donald Hoffman speaks of a file icon on a screen. It is a small blue square. It hides the circuits and the voltages, and because it hides them, I can work. A designation is like that icon. Simple, stable, usable. The mistake is to believe that the file itself is small, blue and square.
 
@@ -55,8 +37,6 @@ Here I part from Hoffman. He keeps a hidden world behind the icons. That is what
 Another example. Scroll a long page on a phone. It seems there are many pages, and the screen is a small window passing over them. Something above, something below, already laid out. But is there? No page lies above the glass, and none below it. What shows is drawn afresh each moment, in dependence on the finger, the program, the stored data and the power. With the tree, what is not showing is read as non-existent. With the page, it is read as there, out of view. It is the same move.
 
 We will not be used to this view at first. When it is plain that there never was any thinghood, and that no foundation was ever needed, I call this the turning point. It is the release of the need for a base to anchor essence.
-
----
 
 The same pattern makes the other three confusions.
 
@@ -72,9 +52,7 @@ Notice what the mind keeps doing. Each time, it wants to make something concrete
 
 Is the fault, then, in concepts? No. Singling out and naming is move one, and nothing is wrong with it. The confusion is the reifying. And the reifying is not a thought. It is how things show up before I think anything, and it is still there when the thinking stops. So a quiet, wordless mind does not end it. What ends it is seeing. The concepts stay, and work. What ends is the reifying.
 
----
-
-Now the verses can be read. As I see it, Nāgārjuna is showing that the logic we build on self-standing things is illogical, and full of contradictions. He is not refuting the vivid happening, or its regularities. Strike a match and there is a flame, every time the conditions are there.
+Now the verses can be read. As I see it, Nah-gar-joo-nah is showing that the logic we build on self-standing things is illogical, and full of contradictions. He is not refuting the vivid happening, or its regularities. Strike a match and there is a flame, every time the conditions are there.
 
 His way is to examine the flame that we already take to exist from its own side. We say that it was not there before, and then came into existence when the match was struck. But what exactly is this flame that supposedly crossed from non-existence into existence?
 
@@ -94,11 +72,9 @@ These verses can be cryptic. If you feel puzzled by them, you are not alone. I w
 
 And what does this mean in direct experience? Listen to one sound now. Where exactly is it? What is it made of? Could it ring without the ear, the air and the attention? The sound stays bright, and nothing is found. Only hearing, vivid and complete. Vivid, and not found.
 
----
-
 When production gives way, the mind takes its next refuge. Fine. Nothing is produced alone. Things interact. Everything is connected.
 
-Nāgārjuna examines connection itself. Contact needs two. A hand touches a table only if hand and table are two. So where is the otherness? Take a cup and a plate. I think of their difference as a fact sitting inside the cup. Now take the plate away entirely. Other than what? The cup's otherness depends on the plate. The two are already tied together, by the very difference that was meant to seal them apart.
+Nah-gar-joo-nah examines connection itself. Contact needs two. A hand touches a table only if hand and table are two. So where is the otherness? Take a cup and a plate. I think of their difference as a fact sitting inside the cup. Now take the plate away entirely. Other than what? The cup's otherness depends on the plate. The two are already tied together, by the very difference that was meant to seal them apart.
 
 And this does not make all things One. "The same" is only said against "other". When otherness from its own side goes, sameness goes with it.
 
@@ -108,11 +84,9 @@ My hand does touch the table, and nothing here denies it. What is not found is t
 
 Strike a bell softly, and there is a soft ring. Strike it hard, a loud ring. A cracked bell, a dull clank. With this, that. Nothing is handed across. This and that are designated as if there were two parts. There are no two parts. Each is one whole sounding.
 
----
-
 Now the hardest case again. A few grams of acorn, and ten tons of oak. How come a seed can become a tree?
 
-Nāgārjuna's opponents threw this at him. If nothing is truly produced, seeds cannot grow. He turns it straight back. If things had their own nature, the world would be unborn, unceasing, and fixed like an anvil.
+Nah-gar-joo-nah's opponents threw this at him. If nothing is truly produced, seeds cannot grow. He turns it straight back. If things had their own nature, the world would be unborn, unceasing, and fixed like an anvil.
 
 Take it slowly. A thing has its own nature if what it is, is settled by that thing alone. Suppose that were so of the acorn. Then water could lie against it, but could not make it swell. Warmth could surround it, but could not wake it. It would stay exactly that seed, whatever was done to it.
 
@@ -124,21 +98,17 @@ So empty, and able to grow, are one fact. Emptiness is not a force that makes th
 
 This is not about trees. If suffering existed by its own nature, it could not cease. The same emptiness that lets the acorn grow is why suffering can end.
 
----
-
 Then the mind falls back once more. No fixed seed, no fixed tree. Just one unbroken flow. And I am that flow.
 
-Nāgārjuna presses the one join that matters most to us, between dying and being born. If the last moment has wholly ceased, there is nothing for the next to follow from. If it has not ceased, the next has not begun. A stream made of self-standing moments is the snapshots again, only thinner, and more of them.
+Nah-gar-joo-nah presses the one join that matters most to us, between dying and being born. If the last moment has wholly ceased, there is nothing for the next to follow from. If it has not ceased, the next has not begun. A stream made of self-standing moments is the snapshots again, only thinner, and more of them.
 
-Dōgen says the same with one image. Firewood becomes ash; it can never go back to being firewood. Nevertheless, we should not take the view that ash is its future and firewood is its past. No hidden carrier travels from firewood into ash, from acorn into oak, or from childhood into old age.
+Doh-gen says the same with one image. Firewood becomes ash; it can never go back to being firewood. Nevertheless, we should not take the view that ash is its future and firewood is its past. No hidden carrier travels from firewood into ash, from acorn into oak, or from childhood into old age.
 
 So how does continuity come about? It needs a designation, to link two designated events. Link sprout, sapling and canopy, and there is "this oak". Link yesterday's promise, today's breathing body and tomorrow's plan, and that is how the mere-I comes about. The person, designated on body and mind.
 
 That sentence can be heard two ways. One keeps solid moments and calls the link a fiction. It ends in no one at all. The other puts a carrier underneath. It ends in the one who never dies. Neither is needed. The events are designated. The link is designated. And all of them function. The mere-I remembers yesterday, keeps its promises, and repays the debt.
 
 Then what is it that is reborn? The question looks for a carrier. But "dependent on this, that is" needs no bridge. A bridge is needed only when this and that are first taken as two finished things, with a gap between them. To ask what carries over is to ask again for a base.
-
----
 
 When it is seen that essence was never needed, the mind asks: then what?
 
@@ -150,11 +120,7 @@ And Awareness is no exception. I know that taste. Before 1997, Presence was that
 
 What I refute is Awareness taken as a ground. I do not refute luminous clarity. It is the vivid appearing itself, and it is empty like everything else. The taste is kept. Only the floor is removed.
 
----
-
 One more thing. "Only conventional" is a realist's phrase. "Only" needs something more solid behind convention, for convention to fall short of. Look for that something, and it is not found. So cause and effect, the promise I keep, the person in front of me: all of it is there, and nowhere else. Emptiness does not make convention weightless. It leaves it everything.
-
----
 
 So back to the three sentences.
 
