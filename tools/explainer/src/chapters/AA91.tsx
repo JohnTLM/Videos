@@ -1,4 +1,4 @@
-// After Anatta video: Not Built, Not Born: Dependent Arising as Non-Arising, revised to match the 41-page article (AA91).
+// After Anatta video: Not Built, Not Born: Dependent Arising as Non-Arising, revised to match the article with Step 8, the taste (AA91).
 // `style: cinema`. (Script: new-documents/after-anatta/aa91-not-built-not-born-script.md; approved by the owner
 // 2026-12-30: "Approved the script".) Replaces AA89, which narrates the 37-page version of 29 Dec.
 // Stance: by the article's own rule, "draw, then undo the drawing". What is designated (a snapshot, a name, a
@@ -392,6 +392,45 @@ export const PHRASES = [
   "Non-arising takes away nothing that appears",
   "What is examined is only the entity",
   "and the entity that was supposed to survive",
+  "One more step",
+  "Hit a bell, and look for the sound",
+  "It is vivid",
+  "It is not in the bell",
+  "arising and ceasing, coming and going",
+  "They are not refuted one by one",
+  "They do not get started",
+  "The words stay",
+  "a wet match does not light",
+  "This is the two truths",
+  "ultimately empty",
+  "conventionally designated",
+  "I see two modes of practice",
+  "In the first, luminous clarity is in front",
+  "In the second, the lack of essence is in front",
+  "but it is secondary",
+  "It is seen in how appearance can shift",
+  "The difference matters for the path",
+  "then concepts stand in the way",
+  "the path becomes subtraction",
+  "I thought so too at first",
+  "If the lack of essence is in front",
+  "nothing has to be removed",
+  "A thing is picked out",
+  "What ends is the reifying",
+  "And a wordless perception is not a given either",
+  "It depends on its conditions",
+  "are not two layers",
+  "They are finer than that",
+  "There is no down",
+  "Over time the taste evens out",
+  "A thought is as essenceless as a sound",
+  "Mind or matter",
+  "Both are light",
+  "there is a taste of unfathomable depth",
+  "What has an essence has a bottom",
+  "What has none has no bottom to reach",
+  "Even this depth is a taste",
+  "It is not a ground",
   "The acorn still grows",
   "The debt is still repaid",
   "The body still ages",
@@ -1845,6 +1884,107 @@ const N9: React.FC<{ a: number }> = ({ a }) => {
   );
 };
 
+// ---------------------------------------------------------------- scenes added for Step 8 (the taste), 1 Jan 2027
+const P1: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd, bt } = useS();
+  const o = bt("One more step", "Hit a bell, and look for the sound");
+  return (
+    <>
+      <T y={430} size={24} caps color={STONE} o={o}>one more step</T>
+      <T y={540} size={84} italic color={GOLD_BRIGHT} o={o}>The taste</T>
+      <T y={660} size={40} italic o={o}>what the practice leans on</T>
+      <T y={190} size={22} caps color={STONE} o={r("Hit a bell, and look for the sound")}>hit a bell, and look for the sound</T>
+      <T y={300} size={64} italic color={GOLD_BRIGHT} o={r("It is vivid")}>It is vivid.</T>
+      <T y={400} size={38} italic o={r("It is not in the bell")}>not in the bell · the air · the ear · the mind</T>
+      <Box x={960} y={570} w={1100} h={120} label="arising · ceasing · coming · going" sub="said of an “it”" size={40} o={r("arising and ceasing, coming and going")} cross={rd("They are not refuted one by one", 0.2)} dim={rd("They are not refuted one by one", 0.2)} />
+      <T y={740} size={36} italic color={STONE} o={r("They are not refuted one by one")}>not refuted one by one</T>
+      <T y={850} size={60} italic color={GOLD_BRIGHT} o={r("They do not get started")}>They do not get started.</T>
+    </>
+  );
+};
+
+const P2: React.FC<{ a: number }> = ({ a }) => {
+  const { r } = useS();
+  return (
+    <>
+      <T y={190} size={52} italic o={r("The words stay")}>The words stay.</T>
+      <T y={280} size={34} italic color={STONE} o={r("a wet match does not light")}>the bell still rings · a wet match does not light</T>
+      <T y={410} size={22} caps color={GOLD} o={r("This is the two truths")}>the two truths, with nothing added</T>
+      <Box x={540} y={610} w={720} h={170} dash label="No “it” is found" sub="ultimately empty" size={40} o={r("ultimately empty")} />
+      <Box x={1380} y={610} w={720} h={170} dash label="The word still works" sub="conventionally designated" size={40} o={r("conventionally designated")} />
+    </>
+  );
+};
+
+const P3: React.FC<{ a: number }> = ({ a }) => {
+  const { r } = useS();
+  return (
+    <>
+      <EditorialHeader eyebrow="one view" title="Two modes of practice" at={a + 0.2} />
+      <T x={520} y={400} w={760} size={22} caps color={STONE} o={r("In the first, luminous clarity is in front")}>the first</T>
+      <T x={520} y={500} w={760} size={48} italic o={r("In the first, luminous clarity is in front")}>luminous clarity in front</T>
+      <T x={520} y={590} w={760} size={30} italic color={STONE} o={r("In the first, luminous clarity is in front")}>the brightness and vividness of what appears</T>
+      <T x={1400} y={400} w={760} size={22} caps color={GOLD} o={r("In the second, the lack of essence is in front")}>the second</T>
+      <T x={1400} y={500} w={760} size={48} italic color={GOLD_BRIGHT} o={r("In the second, the lack of essence is in front")}>the lack of essence in front</T>
+      <T x={1400} y={590} w={760} size={30} italic color={STONE} o={r("but it is secondary")}>luminous clarity: important, but secondary</T>
+      <T y={800} size={36} italic o={r("It is seen in how appearance can shift")}>seen in how appearance can shift, open and respond</T>
+    </>
+  );
+};
+
+const P4: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd, bt } = useS();
+  const o1 = bt("The difference matters for the path", "If the lack of essence is in front");
+  return (
+    <>
+      <T y={180} size={22} caps color={STONE} o={o1}>if the wordless, luminous nature matters most</T>
+      <Box x={960} y={370} w={900} h={130} label="concepts: a layer that stands in the way" size={38} o={o1 * r("then concepts stand in the way")} cross={rd("I thought so too at first", 2.2)} dim={rd("I thought so too at first", 2.2)} />
+      <T y={560} size={54} italic o={o1 * r("the path becomes subtraction")}>The path becomes subtraction.</T>
+      <T y={720} size={38} italic color={STONE} o={o1 * r("I thought so too at first")}>I thought so too at first.</T>
+      <T y={180} size={22} caps color={GOLD} o={r("If the lack of essence is in front")}>if the lack of essence is in front</T>
+      <T y={330} size={60} italic color={GOLD_BRIGHT} o={r("nothing has to be removed")}>Nothing has to be removed.</T>
+      <T y={500} size={40} italic o={r("A thing is picked out")}>a thing is picked out · it works · it is not found</T>
+      <T y={700} size={52} italic color={GOLD_BRIGHT} o={r("What ends is the reifying")}>What ends is the reifying, not the naming.</T>
+    </>
+  );
+};
+
+const P5: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd } = useS();
+  const x = rd("are not two layers", 0.6);
+  return (
+    <>
+      <T y={170} size={44} italic o={r("And a wordless perception is not a given either")}>A wordless perception is not a given either.</T>
+      <T y={250} size={30} italic color={STONE} o={r("It depends on its conditions")}>it depends on its conditions, as a thought does</T>
+      <Box x={960} y={420} w={760} h={100} label="concepts: an overlay" size={36} o={r("are not two layers")} cross={x} dim={x} />
+      <Box x={960} y={550} w={760} h={100} label="wordless perception: a base" size={36} o={r("are not two layers")} cross={x} dim={x} />
+      <T y={700} size={44} italic o={r("They are finer than that")}>finer than that, and seamless</T>
+      <T y={840} size={72} italic color={GOLD_BRIGHT} o={r("There is no down")}>There is no down.</T>
+    </>
+  );
+};
+
+const P6: React.FC<{ a: number }> = ({ a }) => {
+  const { r, bt } = useS();
+  const o1 = bt("Over time the taste evens out", "there is a taste of unfathomable depth");
+  const o2 = bt("there is a taste of unfathomable depth", "Even this depth is a taste");
+  return (
+    <>
+      <T y={220} size={60} italic color={GOLD_BRIGHT} o={o1}>Over time the taste evens out.</T>
+      <T y={400} size={42} italic o={o1 * r("A thought is as essenceless as a sound")}>a thought is as essenceless as a sound</T>
+      <T y={520} size={42} italic o={o1 * r("Mind or matter")}>mind or matter: it does not matter</T>
+      <T y={680} size={52} italic color={GOLD_BRIGHT} o={o1 * r("Both are light")}>light · weightless · malleable</T>
+      <T y={230} size={22} caps color={STONE} o={o2}>and yet, ironically</T>
+      <T y={360} size={62} italic color={GOLD_BRIGHT} o={o2}>a taste of unfathomable depth</T>
+      <T y={460} size={36} italic o={o2}>full and immeasurable</T>
+      <T y={640} size={38} italic color={STONE} o={o2 * r("What has an essence has a bottom")}>what has an essence has a bottom</T>
+      <T y={760} size={44} italic o={o2 * r("What has none has no bottom to reach")}>what has none: no bottom to reach, no edge where it stops</T>
+      <T y={430} size={66} italic o={r("Even this depth is a taste")}>Even this depth is a taste.</T>
+      <T y={580} size={66} italic color={GOLD_BRIGHT} o={r("It is not a ground")}>It is not a ground.</T>
+    </>
+  );
+};
+
 type SceneDef = { ph: string; lead?: number; C: React.FC<{ a: number }>; tr?: "dissolve" | "rack" | "dip" };
 const SCENES: SceneDef[] = [
   { ph: "Plant an acorn", lead: 0.4, C: S01 },
@@ -1915,6 +2055,12 @@ const SCENES: SceneDef[] = [
   { ph: "The first is cognitive", C: S55 },
   { ph: "A me from its own side", lead: 1.5, C: S56 },
   { ph: "I do not want to make any of this cheap", C: S57 },
+  { ph: "One more step", C: P1, tr: "dip" },
+  { ph: "The words stay", C: P2 },
+  { ph: "I see two modes of practice", lead: 1.6, C: P3, tr: "rack" },
+  { ph: "The difference matters for the path", C: P4 },
+  { ph: "And a wordless perception is not a given either", C: P5, tr: "rack" },
+  { ph: "Over time the taste evens out", C: P6, tr: "rack" },
   { ph: "The acorn still grows", C: S58, tr: "rack" },
 ];
 

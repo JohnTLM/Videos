@@ -7,7 +7,7 @@ script_words: 3889
 intro: yes
 voice: female
 style: cinema
-status: DRAFT, waiting for the owner's approval of the new Step 8 passage (added 2027-01-01 on his request: "Update the AA91 video script to include Step 8"). The rest was approved 2026-12-30 ("Approved the script").
+status: approved by the owner 2026-12-30 ("Approved the script"); the Step 8 passage approved 2027-01-01 ("Approved the Step 8 passage for the video script").
 ---
 
 # Not Built, Not Born: Dependent Arising as Non-Arising
