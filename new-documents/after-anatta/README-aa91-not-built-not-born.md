@@ -56,3 +56,9 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   479 cues. Checked: all 446 cue phrases found in order; 9 test frames of the new scenes before the render; 17 frames
   of the finished file after; sound runs the whole length (no gap of 3 seconds or more); no `LATE` cue. **This file
   replaces the 24:18 file for upload.** Sent to the owner about 5:50 pm SGT. It matches the owner's final text (v80).
+- **On YouTube, 1 Jan 2027:** [`QD1_AWj1LCU`](https://youtu.be/QD1_AWj1LCU) (Unlisted, 26:00 on YouTube,
+  291576343 bytes, exact match with the 25:59 file; uploaded 9:42 pm SGT; once in playlist *Bonus Articles*
+  `PLCph_F1_eo6o`, last place, added from the owner's phone). Texts from `youtube-bonus-aa91.md` applied by the
+  server (28 tags, read back). In the video box of the page `aa-not-built-not-born` (owner only until 12 Jan 2027).
+  AA89 (`GJ_4f-aHgc4`) was taken out of the playlist; it stays on YouTube, Unlisted. The 22:05 and 24:18 files are
+  not on the channel. Server note: thusness-website `server/done/TASK-not-built-not-born-video-aa91.md`.
