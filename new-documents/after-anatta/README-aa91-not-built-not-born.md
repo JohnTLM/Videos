@@ -28,7 +28,7 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   "everything is empty, except the conditions", a carrier and a bridge between two finished things, Awareness taken
   as a ground, something more solid behind convention. Nothing is drawn as a ground, and no web, flow, Awareness,
   luminous clarity or emptiness is left standing as what is finally there. Subtitles
-  `aa91-not-built-not-born.srt` (447 cues).
+  `aa91-not-built-not-born.srt` (479 cues).
 - YouTube texts: `youtube-bonus-aa91.md` (playlist *Bonus Articles*).
 - Built 2026-12-30 in a cloud session: `aa91-not-built-not-born.mp4`, **22:05** (1324.6 s), **250390417 bytes**, 1080p,
   24 fps. Checked: 30 test frames of the new and changed scenes before the full render (one crowded scene and one
@@ -48,3 +48,11 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   render (one late cross fixed); 13 frames of the finished file after; sound runs the whole length (1457.7 s, no
   gap of 3 seconds or more). **This file replaces the 22:05 file of 30 Dec for upload.** Sent to the owner about
   2:27 pm SGT.
+- **Rebuilt again 2027-01-01 with the twelve links** (article Step 8; owner: "Update the video to include the twelve
+  links step", then "approved the twelve-links passage"): about 256 words between birth and death and "One more
+  step", and four new scenes (Q1 to Q4: the twelve links forward and in reverse; the machine of solid boxes, crossed;
+  contact as three boxes, crossed, then "the reifying, now"; why release is possible, "What ends is the grasping, not
+  the world"). `aa91-not-built-not-born.mp4`, **25:59** (1559.3 s), **291576343 bytes**, 1080p, 24 fps; 4,145 words;
+  479 cues. Checked: all 446 cue phrases found in order; 9 test frames of the new scenes before the render; 17 frames
+  of the finished file after; sound runs the whole length (no gap of 3 seconds or more); no `LATE` cue. **This file
+  replaces the 24:18 file for upload.** Sent to the owner about 5:50 pm SGT. It matches the owner's final text (v80).
