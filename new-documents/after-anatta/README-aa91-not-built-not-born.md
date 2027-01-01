@@ -28,7 +28,7 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   "everything is empty, except the conditions", a carrier and a bridge between two finished things, Awareness taken
   as a ground, something more solid behind convention. Nothing is drawn as a ground, and no web, flow, Awareness,
   luminous clarity or emptiness is left standing as what is finally there. Subtitles
-  `aa91-not-built-not-born.srt` (408 cues).
+  `aa91-not-built-not-born.srt` (447 cues).
 - YouTube texts: `youtube-bonus-aa91.md` (playlist *Bonus Articles*).
 - Built 2026-12-30 in a cloud session: `aa91-not-built-not-born.mp4`, **22:05** (1324.6 s), **250390417 bytes**, 1080p,
   24 fps. Checked: 30 test frames of the new and changed scenes before the full render (one crowded scene and one
@@ -37,3 +37,14 @@ https://atr-passerby.com/not-built-not-born-dependent-arising-as-non-arising/). 
   seconds or more). The builder's status line ("check: words 3529 / narration 1313s; cue 191 length 1.02s; cue 208
   length 1.06s") is its length rule for short After Anatta pages and two short subtitle cues; neither is a fault.
   Sent to the owner to upload (Unlisted).
+- **Rebuilt 2027-01-01 with Step 8, "The taste"** (owner: "Update the AA91 video script to include Step 8", then
+  "Approved the Step 8 passage for the video script"): about 360 words before the closing lines, and six new scenes
+  (P1 to P6: the taste and the eight extremes that "do not get started"; the two truths; two modes of practice;
+  subtraction against "nothing has to be removed"; the base-and-overlay pair crossed, "There is no down"; the even
+  taste, "Even this depth is a taste. It is not a ground."). What is reified is drawn solid and crossed (the eight
+  said of an "it", concepts as a layer in the way, base and overlay); nothing is drawn as a ground.
+  `aa91-not-built-not-born.mp4`, **24:18** (1457.7 s), **273834887 bytes**, 1080p, 24 fps; 3,889 words; 447 cues.
+  Checked: all 421 cue phrases found in order, none used but unlisted; 11 test frames of the new scenes before the
+  render (one late cross fixed); 13 frames of the finished file after; sound runs the whole length (1457.7 s, no
+  gap of 3 seconds or more). **This file replaces the 22:05 file of 30 Dec for upload.** Sent to the owner about
+  2:27 pm SGT.

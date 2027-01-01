@@ -11,7 +11,7 @@ Tags shared by every video (the block below adds its own at the front):
 
 ---
 
-## Not Built, Not Born: Dependent Arising as Non-Arising (AA91, 22:05)
+## Not Built, Not Born: Dependent Arising as Non-Arising (AA91, 24:18)
 
 ### Title
 
@@ -50,7 +50,8 @@ Read the article: https://atr-passerby.com/not-built-not-born-dependent-arising-
 19:26 Awareness is no exception
 20:01 "Only conventional"
 20:27 Back to the three sentences
-21:50 Not built. Not born.
+21:51 The taste: what the practice leans on
+24:03 Not built. Not born.
 
 All views and understanding here are my own, from my practice and contemplation. I do not represent any tradition, school or teacher. Where I report what a tradition holds, I try to report it fairly; where I part from it, I say so.
 
