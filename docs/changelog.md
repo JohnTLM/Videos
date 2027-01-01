@@ -53,3 +53,13 @@ thusness-website `server/done/TASK-ten-fetters-video-aa90.md`.
 ## 2026-12-31: AA85 *No Essence, No Lag*: "Read it" line (server, thusness-website TASK-no-essence-no-lag)
 
 - The article is on the site since 31 Dec 2026 (https://atr-passerby.com/no-essence-no-lag/). `new-documents/after-anatta/youtube-after-anatta-aa85.md`: "Read it" line added above "Related:", the "not a site page" paragraph removed. `publish_youtube.py update gKnPwdN7mo0 --entry 1` run; read back: description 2,365 characters with the line, 28 tags, still Unlisted (privacy not touched).
+
+## 2027-01-01: AA91 on YouTube, AA89 out of the playlist (server)
+
+*Not Built, Not Born* (AA91, 25:59, nine steps): the owner's upload `QD1_AWj1LCU` was found by size (291576343 bytes,
+exact) and length (26:00 on YouTube; uploaded 9:42 pm SGT). The server put on the texts from `youtube-bonus-aa91.md`
+(28 tags, read back; privacy still Unlisted). It is once in *Bonus Articles* (`PLCph_F1_eo6o`, last place, added from
+the owner's phone, so the server did not add it again). AA89 `GJ_4f-aHgc4` was taken out of that playlist; the video
+stays on YouTube, Unlisted. The two earlier AA91 files (22:05, 24:18) are not on the channel. Id recorded in the AA91
+README and texts file; the AA89 README notes the replacement. thusness-website
+`server/done/TASK-not-built-not-born-video-aa91.md`.
