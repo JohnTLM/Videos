@@ -392,6 +392,31 @@ export const PHRASES = [
   "Non-arising takes away nothing that appears",
   "What is examined is only the entity",
   "and the entity that was supposed to survive",
+  "The tradition states all this as twelve links",
+  "With ignorance, formations",
+  "That is how suffering comes about",
+  "And the release runs the other way",
+  "keeps every link",
+  "What changes is how they are read",
+  "Read with own-nature, the formula becomes a machine",
+  "Twelve things in a row",
+  "Release would mean breaking the machine",
+  "I do not say the tradition teaches this",
+  "Look again",
+  "Contact is called the coming together of three",
+  "But three self-standing things cannot meet",
+  "Seeing is vivid, and no three are found",
+  "Feeling is feeling only with contact",
+  "The links are named with one another",
+  "And ignorance is not a dark cause in the past",
+  "It is the reifying, now",
+  "So why can the chain be released at all",
+  "if suffering existed by its own nature, it could not cease",
+  "It can be released only because every link is empty",
+  "When the reifying ends",
+  "It has nothing to stand on",
+  "Seeing and feeling go on",
+  "What ends is the grasping, not the world",
   "One more step",
   "Hit a bell, and look for the sound",
   "It is vivid",
@@ -1884,6 +1909,81 @@ const N9: React.FC<{ a: number }> = ({ a }) => {
   );
 };
 
+// ---------------------------------------------------------------- scenes added for the twelve links (article Step 8), 1 Jan 2027
+const Q1: React.FC<{ a: number }> = ({ a }) => {
+  const { r } = useS();
+  return (
+    <>
+      <T y={180} size={22} caps color={STONE} o={r("The tradition states all this as twelve links")}>the tradition states it as</T>
+      <T y={270} size={64} italic color={GOLD_BRIGHT} o={r("The tradition states all this as twelve links")}>Twelve links</T>
+      <T y={390} size={30} italic o={r("With ignorance, formations")}>ignorance · formations · consciousness · name-and-form · six sense bases · contact</T>
+      <T y={450} size={30} italic o={r("With ignorance, formations")}>feeling · craving · grasping · becoming · birth · ageing and death</T>
+      <T y={550} size={24} caps color={STONE} o={r("That is how suffering comes about")}>forward · how suffering comes about</T>
+      <T y={610} size={24} caps color={GOLD} o={r("And the release runs the other way")}>reverse · the release</T>
+      <T y={740} size={52} italic color={GOLD_BRIGHT} o={r("keeps every link")}>Nāgārjuna keeps every link.</T>
+      <T y={830} size={34} italic o={r("What changes is how they are read")}>What changes is how they are read.</T>
+    </>
+  );
+};
+
+const Q2: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd } = useS();
+  const x = rd("I do not say the tradition teaches this", 0.3);
+  const o = r("Twelve things in a row");
+  return (
+    <>
+      <T y={180} size={22} caps color={STONE} o={r("Read with own-nature, the formula becomes a machine")}>read with own-nature</T>
+      <T y={270} size={52} italic o={r("Read with own-nature, the formula becomes a machine")}>The formula becomes a machine.</T>
+      <Box x={330} y={450} w={340} h={110} label="ignorance" size={32} o={o} cross={x} dim={x} />
+      <T x={540} y={450} w={80} size={40} color={STONE} o={o}>→</T>
+      <Box x={750} y={450} w={340} h={110} label="formations" size={32} o={o} cross={x} dim={x} />
+      <T x={960} y={450} w={80} size={40} color={STONE} o={o}>→</T>
+      <Box x={1170} y={450} w={340} h={110} label="… craving …" size={32} o={o} cross={x} dim={x} />
+      <T x={1380} y={450} w={80} size={40} color={STONE} o={o}>→</T>
+      <Box x={1590} y={450} w={340} h={110} label="ageing and death" size={32} o={o} cross={x} dim={x} />
+      <T y={620} size={36} italic color={STONE} o={r("Release would mean breaking the machine")}>release would mean breaking the machine</T>
+      <T y={750} size={40} italic o={r("I do not say the tradition teaches this")}>I do not say the tradition teaches this.</T>
+      <T y={830} size={28} italic color={STONE} o={r("I do not say the tradition teaches this")}>it is what the formula turns into under the default view</T>
+    </>
+  );
+};
+
+const Q3: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd, bt } = useS();
+  const o1 = bt("Look again", "And ignorance is not a dark cause in the past");
+  const x = rd("But three self-standing things cannot meet", 0.3);
+  return (
+    <>
+      <T y={180} size={22} caps color={STONE} o={o1 * r("Contact is called the coming together of three")}>contact · the coming together of three</T>
+      <Box x={480} y={340} w={380} h={110} label="form" size={34} o={o1 * r("Contact is called the coming together of three")} cross={x} dim={x} />
+      <Box x={960} y={340} w={380} h={110} label="eye" size={34} o={o1 * r("Contact is called the coming together of three")} cross={x} dim={x} />
+      <Box x={1440} y={340} w={380} h={110} label="consciousness" size={34} o={o1 * r("Contact is called the coming together of three")} cross={x} dim={x} />
+      <T y={520} size={52} italic color={GOLD_BRIGHT} o={o1 * r("Seeing is vivid, and no three are found")}>Seeing is vivid, and no three are found.</T>
+      <T y={650} size={32} italic color={STONE} o={o1 * r("Feeling is feeling only with contact")}>feeling only with contact · craving only of a feeling</T>
+      <T y={780} size={44} italic o={o1 * r("The links are named with one another")}>The links are named with one another.</T>
+      <T y={260} size={22} caps color={STONE} o={r("And ignorance is not a dark cause in the past")}>ignorance</T>
+      <T y={370} size={40} italic color={STONE} o={r("And ignorance is not a dark cause in the past")}>not a dark cause in the past</T>
+      <T y={530} size={76} italic color={GOLD_BRIGHT} o={r("It is the reifying, now")}>the reifying, now</T>
+      <T y={680} size={32} italic o={r("It is the reifying, now")}>each time a designation is forgotten</T>
+    </>
+  );
+};
+
+const Q4: React.FC<{ a: number }> = ({ a }) => {
+  const { r, rd } = useS();
+  const x = rd("It can be released only because every link is empty", 0.2);
+  return (
+    <>
+      <T y={170} size={22} caps color={STONE} o={r("So why can the chain be released at all")}>why can the chain be released at all?</T>
+      <Box x={960} y={320} w={1100} h={130} label="suffering, existing by its own nature" sub="it could not cease" size={38} o={r("if suffering existed by its own nature, it could not cease")} cross={x} dim={x} />
+      <T y={490} size={52} italic color={GOLD_BRIGHT} o={r("It can be released only because every link is empty")}>Only because every link is empty.</T>
+      <T y={620} size={32} italic color={STONE} o={r("When the reifying ends")}>not knocked down link by link · nothing to stand on</T>
+      <T y={730} size={40} italic o={r("Seeing and feeling go on")}>Seeing and feeling go on.</T>
+      <T y={840} size={48} italic color={GOLD_BRIGHT} o={r("What ends is the grasping, not the world")}>What ends is the grasping, not the world.</T>
+    </>
+  );
+};
+
 // ---------------------------------------------------------------- scenes added for Step 8 (the taste), 1 Jan 2027
 const P1: React.FC<{ a: number }> = ({ a }) => {
   const { r, rd, bt } = useS();
@@ -2055,6 +2155,10 @@ const SCENES: SceneDef[] = [
   { ph: "The first is cognitive", C: S55 },
   { ph: "A me from its own side", lead: 1.5, C: S56 },
   { ph: "I do not want to make any of this cheap", C: S57 },
+  { ph: "The tradition states all this as twelve links", C: Q1, tr: "dip" },
+  { ph: "Read with own-nature, the formula becomes a machine", C: Q2 },
+  { ph: "Look again", C: Q3 },
+  { ph: "So why can the chain be released at all", C: Q4, tr: "rack" },
   { ph: "One more step", C: P1, tr: "dip" },
   { ph: "The words stay", C: P2 },
   { ph: "I see two modes of practice", lead: 1.6, C: P3, tr: "rack" },
