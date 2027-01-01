@@ -2,12 +2,12 @@
 chapter: 91
 label: Bonus article
 title: "Not Built, Not Born: Dependent Arising as Non-Arising"
-source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (45-page version of 2027-01-01 with Step 8, EBooks #1560)
-script_words: 3889
+source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (46-page version of 2027-01-01 with nine steps, EBooks #1571)
+script_words: 4145
 intro: yes
 voice: female
 style: cinema
-status: approved by the owner 2026-12-30 ("Approved the script"); the Step 8 passage approved 2027-01-01 ("Approved the Step 8 passage for the video script").
+status: approved by the owner 2026-12-30 ("Approved the script"); the taste passage approved 2027-01-01 ("Approved the Step 8 passage for the video script"); the twelve-links passage approved 2027-01-01 ("approved the twelve-links passage").
 ---
 
 # Not Built, Not Born: Dependent Arising as Non-Arising
@@ -167,6 +167,22 @@ The second is emotional, and it follows from the first. Once there is a self-sta
 I was born. A me from its own side, with a me-shaped hole before it. I am the same person, growing old. A core that stays the same, and watches itself wear out. I will die. Either that me is wiped out, or something in it survives untouched. So there is terror, or a grasping at something undying. Both need the same self-standing me. That me is what is not found.
 
 I do not want to make any of this cheap. The body still fails. People I love still die, and grief functions validly. Non-arising takes away nothing that appears, death included. What is examined is only the entity that was supposed to be annihilated, and the entity that was supposed to survive.
+
+---
+
+The tradition states all this as twelve links. With ignorance, formations. Then consciousness, name-and-form, the six sense bases, contact, feeling, craving, grasping, becoming, birth, and ageing and death. That is how suffering comes about. And the release runs the other way: when ignorance ceases, formations cease, down to ageing and death.
+
+Nāgārjuna keeps every link. What changes is how they are read.
+
+Read with own-nature, the formula becomes a machine. Twelve things in a row, each producing the next. Release would mean breaking the machine, one thing after another. I do not say the tradition teaches this. It is what the formula turns into in a mind that still holds the default view.
+
+Look again. Contact is called the coming together of three: form, eye and consciousness. But three self-standing things cannot meet. Seeing is vivid, and no three are found. Feeling is feeling only with contact. Craving is craving only of a feeling. The links are named with one another.
+
+And ignorance is not a dark cause in the past. It is the reifying, now: each time a designation is forgotten and a thing is seen standing from its own side.
+
+So why can the chain be released at all? Nāgārjuna answers: if suffering existed by its own nature, it could not cease. It can be released only because every link is empty.
+
+When the reifying ends, the rest is not knocked down link by link. It has nothing to stand on. Seeing and feeling go on. What ends is the grasping, not the world.
 
 ---
 
