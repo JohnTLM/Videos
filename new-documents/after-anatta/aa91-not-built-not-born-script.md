@@ -2,12 +2,12 @@
 chapter: 91
 label: Bonus article
 title: "Not Built, Not Born: Dependent Arising as Non-Arising"
-source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (41-page version of 2026-12-30, EBooks #1524)
-script_words: 3529
+source: EBooks Bonus Articles/dependent-arising-as-non-arising/dependent-arising-as-non-arising-own-voice.md (45-page version of 2027-01-01 with Step 8, EBooks #1560)
+script_words: 3889
 intro: yes
 voice: female
 style: cinema
-status: approved by the owner 2026-12-30 ("Approved the script"). Revises the AA89 script (approved 2026-12-29) with the article's additions of 29 and 30 Dec.
+status: DRAFT, waiting for the owner's approval of the new Step 8 passage (added 2027-01-01 on his request: "Update the AA91 video script to include Step 8"). The rest was approved 2026-12-30 ("Approved the script").
 ---
 
 # Not Built, Not Born: Dependent Arising as Non-Arising
@@ -167,6 +167,28 @@ The second is emotional, and it follows from the first. Once there is a self-sta
 I was born. A me from its own side, with a me-shaped hole before it. I am the same person, growing old. A core that stays the same, and watches itself wear out. I will die. Either that me is wiped out, or something in it survives untouched. So there is terror, or a grasping at something undying. Both need the same self-standing me. That me is what is not found.
 
 I do not want to make any of this cheap. The body still fails. People I love still die, and grief functions validly. Non-arising takes away nothing that appears, death included. What is examined is only the entity that was supposed to be annihilated, and the entity that was supposed to survive.
+
+---
+
+One more step. It is about taste: what the practice leans on.
+
+Hit a bell, and look for the sound. It is vivid. It is not in the bell, the air, the ear or the mind. When what appears is vivid and no "it" is found, arising and ceasing, coming and going, have nothing to be said of. They are not refuted one by one. They do not get started.
+
+The words stay. The bell still rings, and a wet match does not light. This is the two truths, and nothing had to be added to reach it. No "it" is found: ultimately empty. The bell still rings and the word still works: conventionally designated.
+
+Among those who hold this view, I see two modes of practice. In the first, luminous clarity is in front: the brightness and vividness of what appears. In the second, the lack of essence is in front. Luminous clarity is important, but it is secondary. It is seen in how appearance can shift, open and respond.
+
+The difference matters for the path. If the wordless, luminous nature is what matters most, then concepts stand in the way, and the path becomes subtraction. I thought so too at first. Refining this took a great deal of time in practice.
+
+If the lack of essence is in front, nothing has to be removed. A thing is picked out, it works, and it is not found. What ends is the reifying, not the naming.
+
+And a wordless perception is not a given either. It depends on its conditions, as a thought does. So thought and perception are not two layers, a base and an overlay. They are finer than that, and seamless. There is no down.
+
+Over time the taste evens out. A thought is as essenceless as a sound. Mind or matter, it does not matter. Both are light, weightless and malleable. And yet, ironically, there is a taste of unfathomable depth, full and immeasurable. What has an essence has a bottom. What has none has no bottom to reach, and no edge where it stops.
+
+Even this depth is a taste. It is not a ground.
+
+---
 
 The acorn still grows. The debt is still repaid. The body still ages.
 
